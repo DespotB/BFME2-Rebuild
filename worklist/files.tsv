@@ -1,4 +1,4 @@
-# measured_utc=2026-12-12T19:34:52Z revision=99a8e8b4c9 finished_files=942
+# measured_utc=2026-12-12T20:25:45Z revision=77dda7990d finished_files=942
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
 src/Code/GameEngine/Source/Common/System/WatchdogThread.cpp	11	1	86	2	real	0
@@ -395,6 +395,7 @@ src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDChecklist
 src/Code/GameEngine/Source/GameLogic/System/ArmyPlacer.cpp	16	11	2089	0	real	0
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AIUpgrade/AIUpgradeScienceBuilder/AIUpgradeScienceBuilder.cpp	12	11	2384	0	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DBuffBuffer.cpp	20	11	5067	0	real	0
+src/Code/Libraries/Source/WWVegas/WW3D2/dxwrapper.cpp	134	12	10739	19	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Behavior/DynamicPortalBehaviour.cpp	29	12	2184	6	real	3
 src/Code/Libraries/Source/Apt/AptLoad.cpp	63	12	6214	6	real	0
 src/Code/GameEngine/Source/Common/RTS/UnitRevivalTracker.cpp	37	12	3235	4	real	0
@@ -407,7 +408,6 @@ src/Code/GameEngine/Source/GameClient/LivingWorld/InGameUI/StrategicInGameUIBatt
 src/Code/GameEngine/Source/GameClient/System/FXParticleSystem/fxpsstoragemodule.cpp	18	12	1997	0	real	0
 src/Code/Libraries/Source/VideoPlayer/VideoPlayer.cpp	22	12	3834	0	real	0
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/AITactic.cpp	37	13	2653	25	real	0
-src/Code/Libraries/Source/WWVegas/WW3D2/dxwrapper.cpp	134	13	10778	19	real	0
 src/Code/GameEngine/Source/Common/Thing/Module.cpp	14	13	1942	2	real	0
 src/fesl/source/gamebrowser/gamebrowserlobby.cpp	14	13	639	0	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMessageBoxMovieClip.cpp	21	13	1696	0	real	0
@@ -507,6 +507,7 @@ src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTerrainBackground.cpp	3
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTreeBuffer.cpp	44	23	12288	2	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/Common/System/W3DRadar.cpp	41	23	9484	1	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDRegionDetailsTerritoryMovieClip.cpp	27	23	873	0	real	0
+src/Code/GameEngine/Source/Common/System/UnicodeString.cpp	46	23	2648	0	real	0
 src/fesl/source/blobservice.cpp	23	23	4095	0	none	0
 src/Code/GameEngine/Source/GameLogic/System/InvisibilityManager.cpp	36	24	4833	12	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMyHero.cpp	53	24	6123	7	real	1
@@ -522,7 +523,6 @@ src/Code/Libraries/Source/ini/INI.cpp	115	25	3203	7	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDRegionDetailsStructuresMovieClip.cpp	43	25	1376	1	real	0
 src/Code/GameEngine/Source/GameLogic/Map/PolygonTrigger.cpp	42	25	1831	1	real	0
 src/Code/GameEngine/Source/GameLogic/System/TerrainResourceManager.cpp	31	25	4638	1	real	0
-src/Code/GameEngine/Source/Common/System/UnicodeString.cpp	46	25	2684	0	real	0
 src/Code/Libraries/Source/WWVegas/WWLib/TARGA.CPP	25	25	3571	0	real	0
 src/Code/GameEngine/Source/GameClient/MapUtil.cpp	53	26	10192	8	real	4
 src/Code/GameEngine/Source/Common/Thing/ThingFactory.cpp	49	26	2252	5	real	1
@@ -636,7 +636,7 @@ src/Code/Libraries/Source/core/source/proto/protossl.c	123	123	41517	0	none	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	167	132	16197	8	real	0
 src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp	494	132	43288	2	real	2
 src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	538	186	49369	54	real	7
-src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	313	199	75458	33	real	0
+src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	313	197	75335	33	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	452	202	41183	151	real	5
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DScriptedModelDraw.cpp	309	227	61218	24	real	0
 src/Code/GameEngine/Source/GameClient/System/FXParticleSystem.cpp	258	242	23433	20	real	0
@@ -985,6 +985,7 @@ src/unk/G000D1112.cpp	1	1	18	0	address-named	0
 src/unk/G0037ADA4.cpp	1	1	18	0	address-named	0
 src/unk/G00381440.cpp	1	1	18	0	address-named	0
 src/unk/O0002BA86.cpp	1	1	18	0	address-named	0
+src/unk/O0004D701.cpp	2	1	18	0	address-named	0
 src/unk/O00523D5A.cpp	1	1	18	0	address-named	0
 src/unk/G0040A15B.cpp	1	1	19	0	address-named	0
 src/unk/G004EF622.cpp	1	1	19	0	address-named	0
@@ -1412,7 +1413,6 @@ src/unk/O002654C8.cpp	4	2	38	0	address-named	0
 src/unk/G00360C06.cpp	3	2	39	0	address-named	0
 src/unk/O001433F0.cpp	6	2	39	0	address-named	0
 src/unk/G00149270.cpp	2	2	40	0	address-named	0
-src/unk/O0004D701.cpp	2	2	40	0	address-named	0
 src/unk/O001A0C30.cpp	25	2	40	0	address-named	0
 src/unk/O005D99E4.cpp	2	2	40	0	address-named	0
 src/unk/G0059E81F.cpp	2	2	41	0	address-named	0
@@ -2069,6 +2069,7 @@ src/unk/O005765D1.cpp	9	9	981	0	address-named	0
 src/unk/O005CB337.cpp	9	9	1025	0	address-named	0
 src/unk/O000F5AD4.cpp	15	9	3548	0	address-named	1
 src/unk/O004599DF.cpp	14	10	2047	2	address-named	0
+src/unk/G006DBB20.cpp	19	10	641	1	address-named	2
 src/unk/O00573A35.cpp	12	10	1112	1	address-named	0
 src/unk/G002E6AF3.cpp	12	10	112	0	address-named	0
 src/unk/O005EB77D.cpp	11	10	415	0	address-named	0
@@ -2106,7 +2107,6 @@ src/unk/O004AB897.cpp	20	12	1041	6	address-named	2
 src/unk/O004969E7.cpp	18	12	2771	4	address-named	0
 src/unk/O00452D52.cpp	17	12	389	1	address-named	0
 src/unk/G005C4AD9.cpp	17	12	529	1	address-named	0
-src/unk/G006DBB20.cpp	19	12	792	1	address-named	2
 src/unk/O00170999.cpp	21	12	2027	1	address-named	0
 src/unk/O001B21DE.cpp	16	12	2968	1	address-named	6
 src/unk/O00094C58.cpp	23	12	13244	1	address-named	0
