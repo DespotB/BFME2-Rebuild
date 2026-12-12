@@ -1,4 +1,4 @@
-# measured_utc=2026-12-12T00:18:48Z revision=ae93f792a162f674bd49270fc2fa5b6f27bb9c17
+# measured_utc=2026-12-12T19:34:52Z revision=99a8e8b4c9571c77c8f6f34253a57bdbd38e409c
 header	line	function	void_pointer_in
 include/Apt/AptActionInterpreter.h	92	rva006FD300	return
 include/Apt/AptActionInterpreter.h	103	PrepareForExecution	return
@@ -36,8 +36,8 @@ include/Apt/AptDisplayListState.h	41	rva006F6E00	parameter
 include/Apt/AptListFamily.h	112	AptDestroyShared	parameter
 include/Apt/AptListFamily.h	297	bfmeDropVGO	parameter
 include/Apt/AptListFamily.h	387	remove	parameter
-include/Apt/AptNativeHash.h	56	RegisterReferences	parameter
-include/Apt/AptNativeHash.h	61	UnsetAt	parameter
+include/Apt/AptNativeHash.h	58	RegisterReferences	parameter
+include/Apt/AptNativeHash.h	63	UnsetAt	parameter
 include/Apt/AptPseudoDisplayList.h	57	Destroy	return
 include/Apt/AptRenderingContext.h	57	bfmeApplyXS	parameter
 include/Apt/AptValue.h	115	rva006E04A0	return
