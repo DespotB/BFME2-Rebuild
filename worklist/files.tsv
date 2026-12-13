@@ -1,4 +1,4 @@
-# measured_utc=2026-12-13T13:41:09Z revision=4cec3df8a2 finished_files=956
+# measured_utc=2026-12-13T13:43:06Z revision=6599fc0a41 finished_files=958
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
 src/Code/GameEngine/Source/Common/System/WatchdogThread.cpp	11	1	86	2	real	0
@@ -679,7 +679,6 @@ src/lua-4.0.1/Lua/llex.c	13	2	1805	0	real	2
 src/Code/GameEngine/Source/GameNetwork/GameSpy/GSConfig.cpp	7	2	2884	0	real	2
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/TargetlessTactics/AIReturnTheRingTactic.cpp	13	3	168	0	real	3
 src/Code/GameEngine/Source/GameClient/Gui/GameWindowTransitions.cpp	46	3	416	0	real	3
-src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DRopeDraw.cpp	18	3	517	0	real	3
 src/Code/GameEngine/Source/GameLogic/Object/Update/BoredUpdate.cpp	7	3	519	0	real	3
 src/Code/Libraries/Source/WWVegas/WW3D2/aabtreebuilder.cpp	17	3	1795	0	real	3
 src/Code/Libraries/Source/WWVegas/WWMath/v3_rnd.cpp	17	4	190	0	real	4
@@ -2250,7 +2249,6 @@ src/unk/O0022576A.cpp	1	1	99	0	address-named	1
 src/unk/G00530F47.cpp	1	1	103	0	address-named	1
 src/unk/O004ACCB1.cpp	1	1	105	0	address-named	1
 src/unk/G0060D4C9.cpp	2	1	107	0	address-named	1
-src/unk/O00327287.cpp	3	1	107	0	address-named	1
 src/unk/O0055A914.cpp	8	1	110	0	address-named	1
 src/unk/G004C861E.cpp	2	1	123	0	address-named	1
 src/unk/G00200FE3.cpp	1	1	129	0	address-named	1
