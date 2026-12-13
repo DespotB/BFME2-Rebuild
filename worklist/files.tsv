@@ -1,4 +1,4 @@
-# measured_utc=2026-12-13T14:32:11Z revision=492fee181b finished_files=963
+# measured_utc=2026-12-13T14:34:06Z revision=6ad8ae61e4 finished_files=964
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
 src/Code/GameEngine/Source/Common/System/WatchdogThread.cpp	11	1	86	2	real	0
@@ -1601,6 +1601,7 @@ src/unk/G004D92E9.cpp	6	3	92	1	address-named	0
 src/unk/O0050B5CF.cpp	3	3	93	1	address-named	0
 src/unk/O00670370.cpp	3	3	181	1	address-named	0
 src/unk/O004C679A.cpp	5	3	191	1	address-named	2
+src/unk/O0049BFD7.cpp	11	3	245	1	address-named	2
 src/unk/O0030EFD5.cpp	3	3	269	1	address-named	0
 src/unk/O004A750A.cpp	21	3	338	1	address-named	2
 src/unk/O005DA7D9.cpp	3	3	406	1	address-named	0
@@ -1751,7 +1752,6 @@ src/unk/O004B6AB9.cpp	7	4	907	4	address-named	1
 src/unk/O005394F0.cpp	8	4	379	3	address-named	0
 src/unk/O004AD554.cpp	10	4	503	2	address-named	2
 src/unk/O0017FAFB.cpp	8	4	576	2	address-named	2
-src/unk/O0049BFD7.cpp	11	4	587	2	address-named	2
 src/unk/O004ACE11.cpp	13	4	597	2	address-named	2
 src/unk/G00380200.cpp	10	4	671	2	address-named	0
 src/unk/O0049B750.cpp	8	4	1371	2	address-named	0
@@ -2231,7 +2231,6 @@ src/unk/O001BD670.cpp	122	122	99434	2	address-named	0
 src/unk/G003389AC.cpp	3	1	17	0	address-named	1
 src/unk/O0014D3BB.cpp	1	1	17	0	address-named	1
 src/unk/O0040FD38.cpp	3	1	19	0	address-named	1
-src/unk/G004C1B80.cpp	1	1	43	0	address-named	1
 src/unk/O004C54AB.cpp	6	1	46	0	address-named	1
 src/unk/O004AE4DC.cpp	7	1	49	0	address-named	1
 src/unk/G004BD6DA.cpp	1	1	52	0	address-named	1

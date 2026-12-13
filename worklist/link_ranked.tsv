@@ -1,4 +1,4 @@
-# measured_utc=2026-12-13 revision=44057e44af4bdb25e7b689eb0e0520ce3c9ca826 body_checked_against=492fee181b left_out_written=45
+# measured_utc=2026-12-13 revision=44057e44af4bdb25e7b689eb0e0520ce3c9ca826 body_checked_against=6ad8ae61e4 left_out_written=46
 referrers	state	rva	file	symbol	first_referrer	body_check
 34	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -1199,7 +1199,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x0049BBB3	src/unk/O0049B750.cpp	?buildFieldParse@AttributeModifierAuraUpdateModuleData@@SAXAAVMultiIniFieldParse@@@Z	src/unk/G0024E36B.cpp	none-found
 1	owned:MISSING	0x0049BCA3	src/unk/O0049B750.cpp	?update@AttributeModifierAuraUpdate@@UAE?AW4UpdateSleepTime@@XZ	src/unk/G0049B517.cpp	none-found
 1	owned:MISSING	0x0049C06C	src/unk/O0049BFD7.cpp	??0RadiateFearUpdateModuleData@@QAE@XZ	src/unk/G0024E36B.cpp	none-found
-1	owned:MISSING	0x0049C21E	src/unk/O0049BFD7.cpp	?update@RadiateFearUpdate@@UAE?AW4UpdateSleepTime@@XZ	src/unk/O0049BFD7.cpp	none-found
 1	owned:MISSING	0x0049C73A	src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/GiveUpgradeUpdate.cpp	?GetDeliveryTarget@GiveUpgradeUpdate@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/GiveUpgradeUpdate.cpp	none-found
 1	owned:MISSING	0x0049DE6D	src/Code/GameEngine/Source/GameLogic/Object/Update/ProductionUpdate.cpp	?Rva0049DE6DParse@@YAXPAVINI@@PAX1PBX@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/ProductionUpdate.cpp	none-found
 1	owned:MISSING	0x0049DF62	src/Code/GameEngine/Source/GameLogic/Object/Update/ProductionUpdate.cpp	?parseFromINI@Rva0049DD83@@SAXPAVINI@@PAX1PBX@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/ProductionUpdate.cpp	none-found
