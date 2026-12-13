@@ -179,7 +179,7 @@ referrers	state	rva	file	symbol	first_referrer
 2	owned:MISSING	0x00333E5B	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngine.cpp	?RegisterObject@LuaScriptEngine@@QAEXPAVObject@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp
 2	owned:MISSING	0x00153565	src/Code/Libraries/Source/WWVegas/WW3D2/fxshaderparameterbinder.cpp	?Register_FX_Shader_Parameter_Source@@YAXPBDPAVFXShaderParameterSourceNamespace@@@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DVegetationBufferBase.cpp
 2	owned:MISSING	0x0010E87A	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DUtility.cpp	?Rva0010E87A_SetOpacity@@YA_NPAVRenderObjClass@@M@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTreeBuffer.cpp
-2	owned:MISSING	0x001E3679	src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp	?Rva001E3679@@YA_NH@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp
+2	owned:MATCH	0x001E3679	src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp	?Rva001E3679@@YA_NH@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp
 2	owned:MATCH	0x002C8C06	src/Code/GameEngine/Source/GameLogic/Object/WeaponSet.cpp	?Rva002C8C06Parse@@YAXPAVINI@@PAX1PBX@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/StealthUpdate.cpp
 2	owned:MATCH	0x002DBFAD	src/Code/GameEngine/Source/Common/System/SaveGame/GameState.cpp	?Rva002DBFAD@@YA?AVUnicodeString@@USYSTEMTIME@@@Z	src/Code/GameEngine/Source/Common/UserPreferences.cpp
 2	owned:MISSING	0x00300E42	src/Code/GameEngine/Source/GameClient/MapUtil.cpp	?Rva00300E42Check@@YA_NPAVGameInfo@@@Z	src/Code/GameEngine/Source/GameNetwork/LANAPI.cpp
@@ -524,7 +524,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x0060D565	src/Code/Libraries/Source/xfer/xfer_debug.cpp	??8XferSaveAsText@@UAEAAVXfer@@AAVSnapshot@@@Z	src/Code/Libraries/Source/xfer/xfer_debug.cpp
 1	owned:MISSING	0x007167C0	src/unk/O007166D0.cpp	??9@YAHABVMatrix4x4@@0@Z	src/Code/Libraries/Source/WWVegas/WW3D2/sortingrenderer.cpp
 1	owned:MISSING	0x0021C3F7	src/Code/GameEngine/Source/GameLogic/Object/CreateAHero.cpp	??BBFME2WideConcatPair@@QAE?AVUnicodeString@@XZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptSaveLoad.cpp
-1	owned:MISSING	0x000B49C5	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DScriptedModelDraw.cpp	??H@YA?AUAsciiStringPlusText@@ABVAsciiString@@PBD@Z	src/Code/GameEngine/Source/Common/GlobalData.cpp
+1	owned:MATCH	0x000B49C5	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DScriptedModelDraw.cpp	??H@YA?AUAsciiStringPlusText@@ABVAsciiString@@PBD@Z	src/Code/GameEngine/Source/Common/GlobalData.cpp
 1	owned:MISSING	0x005E4300	src/unk/O005E39F3.cpp	??RRva005E4300Cmp@@QBEDHH@Z	src/unk/O005E39F3.cpp
 1	owned:MATCH	0x006D4F00	src/Code/Libraries/Source/Apt/string/EAString.cpp	??YEAStringC@@QAEAAV0@ABV0@@Z	src/Code/Libraries/Source/Apt/AptCharacter.cpp
 1	owned:MATCH	0x006D50A0	src/Code/Libraries/Source/Apt/string/EAString.cpp	??YEAStringC@@QAEAAV0@PBD@Z	src/Code/Libraries/Source/Apt/AptDate.cpp

@@ -1,4 +1,4 @@
-# measured_utc=2026-12-12 revision=42ca7498fc181f19295a279c003e08802c702126 body_checked_against=77dda7990d left_out_written=55
+# measured_utc=2026-12-12 revision=42ca7498fc181f19295a279c003e08802c702126 body_checked_against=2c4615a06f left_out_written=56
 referrers	state	rva	file	symbol	first_referrer	body_check
 34	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 27	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -156,7 +156,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 2	owned:MISSING	0x00153565	src/Code/Libraries/Source/WWVegas/WW3D2/fxshaderparameterbinder.cpp	?Register_FX_Shader_Parameter_Source@@YAXPBDPAVFXShaderParameterSourceNamespace@@@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DVegetationBufferBase.cpp	none-found
 2	owned:MISSING	0x0017FC7C	src/unk/O0017FAFB.cpp	?Get_HTree@@YAPAVHTreeClass@@PBD@Z	src/Code/Libraries/Source/WWVegas/WW3D2/animobj.cpp	none-found
 2	owned:MISSING	0x001854E0	src/Code/Libraries/Source/WWVegas/WW3D2/mapper.cpp	?Calculate_Texture_Matrix@WSEnvMapperClass@@UAEXAAVMatrix4x4@@@Z	src/Code/Libraries/Source/WWVegas/WW3D2/vertmaterial.cpp	none-found
-2	owned:MISSING	0x001E3679	src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp	?Rva001E3679@@YA_NH@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp	none-found
 2	owned:MISSING	0x002034E9	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptEngine.cpp	?rva002034E9@GameLogic@@QBE_NXZ	src/Code/GameEngine/Source/Common/RTS/Player.cpp	none-found
 2	owned:MISSING	0x0021427A	src/Code/GameEngine/Source/GameClient/LivingWorld/LivingWorldManager.cpp	?rva0021427A@LivingWorldManager@@QAEXXZ	src/Code/GameEngine/Source/GameNetwork/GameSpy/StagingRoomGameInfo.cpp	none-found
 2	owned:MISSING	0x002197A6	src/Code/GameEngine/Source/GameLogic/Object/CreateAHero.cpp	?rva002197A6@CreateAHeroManager@@QAEPAVCreateAHeroData@@H@Z	src/Code/GameEngine/Source/Common/Thing/ThingTemplate.cpp	none-found
@@ -431,7 +430,7 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x000A6120	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DSmudge.cpp	?init@W3DSmudgeManager@@UAEXXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DSmudge.cpp	none-found
 1	owned:MISSING	0x000AC514	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/WorldHeightMap.cpp	?getTerrainColorAt@WorldHeightMap@@QAEXMMPAURGBColor@@@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTerrainVisual.cpp	none-found
 1	owned:MATCH	0x000B2214	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DDefaultDraw.cpp	?GetSnapshotName@W3DDefaultDraw@@MBEPBDXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DDefaultDraw.cpp	none-found
-1	owned:MISSING	0x000B49C5	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DScriptedModelDraw.cpp	??H@YA?AUAsciiStringPlusText@@ABVAsciiString@@PBD@Z	src/Code/GameEngine/Source/Common/GlobalData.cpp	unclear
+1	owned:MATCH	0x000B49C5	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DScriptedModelDraw.cpp	??H@YA?AUAsciiStringPlusText@@ABVAsciiString@@PBD@Z	src/Code/GameEngine/Source/Common/GlobalData.cpp	unclear
 1	owned:MATCH	0x000B937E	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DScriptedModelDraw.cpp	?parse@ModelConditionFlags@@QAEXPAVINI@@PAVAsciiString@@@Z	src/Code/GameEngine/Source/GameLogic/Object/WeaponSet.cpp	none-found
 1	owned:MATCH	0x000B9468	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DScriptedModelDraw.cpp	?Rva000B9468Parse@@YAXPAVINI@@PAX1PBX@Z	src/Code/GameEngine/Source/GameLogic/Object/Upgrade/ModelConditionUpgrade.cpp	none-found
 1	owned:MISSING	0x000BBD1C	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DScriptedModelDraw.cpp	?write@AsciiStringPlusString@@QAEHPAD@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptPlayerTribute.cpp	none-found
