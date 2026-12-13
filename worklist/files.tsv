@@ -1,4 +1,4 @@
-# measured_utc=2026-12-13T21:22:33Z revision=6e5da727cd finished_files=967
+# measured_utc=2026-12-13T21:25:01Z revision=0c6d791f73 finished_files=969
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
 src/Code/GameEngine/Source/Common/System/WatchdogThread.cpp	11	1	86	2	real	0
@@ -589,8 +589,8 @@ src/Code/GameEngine/Source/GameLogic/System/LinearCampaignManager.cpp	71	47	5181
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/FlatHeightMap.cpp	58	47	12026	0	real	0
 src/Code/Libraries/Source/shroudmanager/shroudmanager_data.cpp	66	48	6406	16	real	1
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineLogin.cpp	105	49	14226	18	real	0
+src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp	124	49	13370	6	real	2
 src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp	53	49	7705	1	real	0
-src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp	124	50	13783	6	real	2
 src/Code/GameEngine/Source/GameLogic/Map/FireLogicSystem.cpp	68	50	8565	4	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Tactical/InGameHeroSelectInterface.cpp	54	50	7002	0	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUD.cpp	73	51	7412	0	real	0
@@ -613,7 +613,7 @@ src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	135	65	17801	8	real	32
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldArmy.cpp	88	66	6079	9	real	0
 src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_zonemanager.cpp	101	68	10179	1	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp	274	71	22423	99	real	0
-src/Code/GameEngine/Source/GameLogic/Map/SidesList.cpp	123	73	15325	6	real	1
+src/Code/GameEngine/Source/GameLogic/Map/SidesList.cpp	123	71	14877	6	real	1
 src/Code/Libraries/Source/WWVegas/WW3D2/fxshadernamespacesas.cpp	74	73	11101	0	none	0
 src/Code/GameEngine/Source/GameLogic/System/GameLogic.cpp	114	77	38056	7	real	0
 src/fesl/source/gamebrowser/gamebrowsergame.cpp	83	81	3639	0	real	0
@@ -2244,11 +2244,9 @@ src/unk/O0022576A.cpp	1	1	99	0	address-named	1
 src/unk/G00530F47.cpp	1	1	103	0	address-named	1
 src/unk/O004ACCB1.cpp	1	1	105	0	address-named	1
 src/unk/G0060D4C9.cpp	2	1	107	0	address-named	1
-src/unk/O0055A914.cpp	8	1	110	0	address-named	1
 src/unk/G004C861E.cpp	2	1	123	0	address-named	1
 src/unk/G003304A4.cpp	1	1	132	0	address-named	1
 src/unk/O00492C8A.cpp	8	1	132	0	address-named	1
-src/unk/O0055AB41.cpp	1	1	134	0	address-named	1
 src/unk/G00477003.cpp	1	1	149	0	address-named	1
 src/unk/O0040A16E.cpp	11	1	193	0	address-named	1
 src/unk/G004BB547.cpp	1	1	327	0	address-named	1
