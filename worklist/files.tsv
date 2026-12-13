@@ -1,4 +1,4 @@
-# measured_utc=2026-12-13T15:08:18Z revision=0318033fd5 finished_files=966
+# measured_utc=2026-12-13T15:14:55Z revision=f5bbc82601 finished_files=966
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
 src/Code/GameEngine/Source/Common/System/WatchdogThread.cpp	11	1	86	2	real	0
@@ -366,6 +366,7 @@ src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptScoreScreen.cpp	26
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDRegionStatsTrayMovieClip.cpp	23	10	441	1	real	0
 src/Code/Libraries/Source/debug/debug_debug.cpp	75	10	2349	1	real	3
 src/Code/GameEngine/Source/GameClient/Credits.cpp	12	10	2578	1	real	0
+src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DSnow.cpp	18	10	5195	1	real	5
 src/Code/GameEngine/Source/GameClient/Gui/InGame/InGameHelpBoxMovieClip.cpp	16	10	606	0	real	0
 src/Code/GameEngine/Source/GameClient/BuffManager.cpp	34	10	615	0	real	5
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/AutoResolve/LivingWorldAutoResolveWeapon.cpp	14	10	782	0	real	0
@@ -389,7 +390,6 @@ src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDSelection
 src/Code/GameEngine/Source/GameLogic/AI/GroupOrders/MoveToFormationGroupOrder.cpp	17	11	1396	1	real	1
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AIWallBuilder/AIWallBuilder.cpp	12	11	1693	1	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/ControlBarPopupDescription.cpp	14	11	4237	1	real	0
-src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DSnow.cpp	18	11	5375	1	real	6
 src/Code/Libraries/Source/WWVegas/WW3D2/seglinerenderer.cpp	15	11	214	0	none	0
 src/fesl/source/debug.cpp	12	11	725	0	real	0
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/SkirmishAIManager.cpp	21	11	1297	0	real	1
@@ -562,6 +562,7 @@ src/Code/GameEngine/Source/Common/MapObject.cpp	41	34	3015	2	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/GUI/W3DAptAux.cpp	48	34	7089	0	real	0
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldCampaign.cpp	38	35	2716	1	real	0
 src/Code/GameEngine/Source/GameLogic/Object/CreateAHeroHero.cpp	90	36	9374	3	real	3
+src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldScoreKeeper.cpp	40	36	4520	1	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DHordeModelDraw.cpp	51	36	6672	1	real	0
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldScenario.cpp	36	36	2359	0	real	0
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldBuilding.cpp	41	37	3056	3	real	0
@@ -569,7 +570,6 @@ src/Code/GameEngine/Source/GameLogic/Object/Contain/OpenContain.cpp	110	39	7667	
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AIWallBuilder/AIWall.cpp	46	39	7320	4	real	0
 src/Code/Libraries/Source/partitionmanager/partitionmanager_impl.cpp	41	39	6338	3	real	0
 src/Code/GameEngine/Source/GameLogic/ScriptEngine/Scripts.cpp	161	39	3459	2	real	3
-src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldScoreKeeper.cpp	40	39	4588	1	real	3
 src/Code/Libraries/Source/assetmanager/assetmanager_impl.cpp	48	40	17606	1	real	0
 src/Code/GameEngine/Source/GameClient/LivingWorld/InGameUI/StrategicInGameUIPlanningPhaseArmySelection.cpp	40	40	2564	0	none	0
 src/Code/Libraries/Source/geometry/Geometry.cpp	66	42	9189	8	real	2
