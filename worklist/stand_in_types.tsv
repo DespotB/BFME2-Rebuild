@@ -1,4 +1,4 @@
-# measured_utc=2026-12-13T20:06:59Z revision=ccd3b6580a3923e661903f86e76873a17dd436c0
+# measured_utc=2026-12-13T20:31:48Z revision=79a925f15cbae57fc0d63198247390bf84d5f46b
 header	line	function	void_pointer_in
 include/Apt/AptActionInterpreter.h	92	rva006FD300	return
 include/Apt/AptActionInterpreter.h	103	PrepareForExecution	return
@@ -258,6 +258,7 @@ include/GameLogic/AIPathfind.h	400	IsLinePassableForOptimize	parameter
 include/GameLogic/AIPathfind.h	401	IsHordeMeleeLinePassable	parameter
 include/GameLogic/AIPathfind.h	421	AdjustHordeMeleeDestination	parameter
 include/GameLogic/AutoResolveArmorEntry.h	16	Rva00427294Parse	parameter
+include/GameLogic/CarryoverUnit.h	20	GetThingTemplate	return
 include/GameLogic/CreateAHeroManager.h	71	GetBling	return
 include/GameLogic/CreateAHeroManager.h	101	GetFactionMaskType	return
 include/GameLogic/CreateAHeroManager.h	113	GetBlingBinder	return
