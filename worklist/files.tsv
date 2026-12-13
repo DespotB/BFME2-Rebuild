@@ -1,4 +1,4 @@
-# measured_utc=2026-12-13T13:59:33Z revision=9ea55a27ba finished_files=958
+# measured_utc=2026-12-13T14:07:48Z revision=c92173df96 finished_files=963
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
 src/Code/GameEngine/Source/Common/System/WatchdogThread.cpp	11	1	86	2	real	0
@@ -355,13 +355,13 @@ src/Code/GameEngine/Source/GameLogic/Object/Update/ReplaceObjectUpdate.cpp	12	9	
 src/Code/GameEngine/Source/GameNetwork/GameSpy/MainMenuUtils.cpp	21	9	3553	2	none	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDArmyUnitSwapperMovieClip.cpp	33	9	247	1	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp	63	9	1911	1	real	0
+src/Code/GameEngine/Source/GameLogic/Object/Behavior/SpawnBehavior.cpp	38	9	1974	1	real	5
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/AutoResolve/LivingWorldAutoResolveBattleBonus.cpp	12	9	406	0	real	1
 src/Code/GameEngine/Source/GameLogic/System/ArmySummaryEntry.cpp	20	9	854	0	real	1
 src/Code/GameEngine/Source/GameLogic/System/LightPointSystem.cpp	10	9	867	0	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineQuickMatch.cpp	28	9	6919	0	real	0
 src/Code/GameEngine/Source/Common/INI/inihelp.cpp	47	10	1260	6	real	1
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCreateAHero.cpp	27	10	2911	3	real	1
-src/Code/GameEngine/Source/GameLogic/Object/Behavior/SpawnBehavior.cpp	38	10	2650	2	real	5
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptScoreScreen.cpp	26	10	5108	2	real	2
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDRegionStatsTrayMovieClip.cpp	23	10	441	1	real	0
 src/Code/Libraries/Source/debug/debug_debug.cpp	75	10	2349	1	real	3
@@ -463,6 +463,7 @@ src/Code/GameEngine/Source/GameClient/Gui/ChatWindowsOnline.cpp	20	17	3465	0	rea
 src/Code/GameEngine/Source/GameLogic/Object/Behavior/BezierProjectileBehavior.cpp	24	18	5953	8	real	0
 src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_path.cpp	54	18	8801	2	real	0
 src/Code/Libraries/Source/WWVegas/WW3D2/fxshadergeometry.cpp	22	18	3506	1	real	0
+src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDRegionDetailsArmiesMovieClip.cpp	35	18	1479	0	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GameWindowTransitionsStyles.cpp	70	18	1529	0	real	2
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/AITacticsGenerator.cpp	21	18	3867	0	real	0
 src/Code/Libraries/Source/Apt/AptActionInterpreter.cpp	212	19	7794	7	real	0
@@ -473,7 +474,6 @@ src/Code/Libraries/Source/Apt/Apt.cpp	113	19	7362	3	real	3
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DRoadBuffer.cpp	63	19	13334	3	real	10
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/SkirmishAI.cpp	38	19	2158	1	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDBattlePromptPlayerPageMovieClip.cpp	28	19	940	0	real	0
-src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDRegionDetailsArmiesMovieClip.cpp	35	19	1583	0	real	1
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldAISupport/LivingWorldAIInformation.cpp	19	19	1946	0	real	0
 src/Code/GameEngine/Source/GameClient/LivingWorld/LivingWorldEyeTower.cpp	21	19	2329	0	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeTransportContain.cpp	25	19	2988	0	real	0
@@ -646,7 +646,6 @@ src/Code/Libraries/Source/GameSpy/GameSpy/peer/peerMain.c	52	1	7	0	real	1
 src/Code/GameEngine/Source/GameNetwork/NetCommandMsg.cpp	52	1	17	0	real	1
 src/Code/Libraries/Source/WWVegas/WW3D2/shader.cpp	15	1	18	0	real	1
 src/Code/GameEngine/Source/GameLogic/Object/Upgrade/ObjectCreationUpgrade.cpp	20	1	25	0	real	1
-src/Code/GameEngine/Source/GameClient/Input/Mouse.cpp	37	1	30	0	real	1
 src/Code/GameEngine/Source/GameLogic/Object/Update/ProneUpdate.cpp	9	1	46	0	real	1
 src/Code/GameEngine/Source/GameLogic/Object/Die/CreateObjectDie.cpp	18	1	55	0	real	1
 src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/ToggleHiddenSpecialAbilityUpdate.cpp	8	1	56	0	real	1
@@ -2251,17 +2250,14 @@ src/unk/O004ACCB1.cpp	1	1	105	0	address-named	1
 src/unk/G0060D4C9.cpp	2	1	107	0	address-named	1
 src/unk/O0055A914.cpp	8	1	110	0	address-named	1
 src/unk/G004C861E.cpp	2	1	123	0	address-named	1
-src/unk/G00200FE3.cpp	1	1	129	0	address-named	1
 src/unk/G003304A4.cpp	1	1	132	0	address-named	1
 src/unk/O00492C8A.cpp	8	1	132	0	address-named	1
 src/unk/O0055AB41.cpp	1	1	134	0	address-named	1
 src/unk/G00477003.cpp	1	1	149	0	address-named	1
 src/unk/O0040A16E.cpp	11	1	193	0	address-named	1
-src/unk/O0056BDC8.cpp	1	1	255	0	address-named	1
 src/unk/G004BB547.cpp	1	1	327	0	address-named	1
 src/unk/G0030F14C.cpp	3	1	351	0	address-named	1
 src/unk/G004DD489.cpp	1	1	400	0	address-named	1
-src/unk/O005B2446.cpp	2	2	249	1	address-named	2
 src/unk/O000CEE5D.cpp	3	2	71	0	address-named	2
 src/unk/O004CE037.cpp	7	2	81	0	address-named	2
 src/unk/O00004FC8.cpp	4	2	117	0	address-named	2
@@ -2275,7 +2271,6 @@ src/unk/O001810D0.cpp	3	2	156	0	address-named	2
 src/unk/O00050B2A.cpp	3	2	189	0	address-named	2
 src/unk/G00326F9B.cpp	5	2	221	0	address-named	2
 src/unk/O00452F9F.cpp	2	2	277	0	address-named	2
-src/unk/O004C7F5C.cpp	2	2	414	0	address-named	2
 src/unk/O0008E187.cpp	2	2	430	0	address-named	2
 src/unk/O004C1866.cpp	6	2	437	0	address-named	2
 src/unk/O00596389.cpp	6	3	114	0	address-named	3

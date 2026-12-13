@@ -1,4 +1,4 @@
-# measured_utc=2026-12-13 revision=44057e44af4bdb25e7b689eb0e0520ce3c9ca826 body_checked_against=9ea55a27ba left_out_written=43
+# measured_utc=2026-12-13 revision=44057e44af4bdb25e7b689eb0e0520ce3c9ca826 body_checked_against=c92173df96 left_out_written=44
 referrers	state	rva	file	symbol	first_referrer	body_check
 34	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -1124,7 +1124,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x0045E293	src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp	?parseDeathFlags@SlowDeathBehaviorModuleData@@SAXPAVINI@@PAX1PBX@Z	src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp	none-found
 1	owned:MISSING	0x0045EF80	src/unk/O0045ED9D.cpp	??0StancesBehavior@@QAE@PAVThing@@PBVModuleData@@@Z	src/unk/G0024A7B0.cpp	none-found
 1	owned:MATCH	0x0045F6CD	src/Code/GameEngine/Source/GameLogic/Object/Behavior/SpawnBehavior.cpp	?GetSnapshotName@SpawnBehavior@@UBEPBDXZ	src/Code/GameEngine/Source/GameLogic/Object/Behavior/SpawnBehavior.cpp	none-found
-1	owned:MISSING	0x0045FA57	src/Code/GameEngine/Source/GameLogic/Object/Behavior/SpawnBehavior.cpp	?createSpawn@SpawnBehavior@@IAE_NXZ	src/Code/GameEngine/Source/GameLogic/Object/Behavior/SpawnBehavior.cpp	none-found
 1	owned:MISSING	0x004602F4	src/Code/GameEngine/Source/GameLogic/Object/Behavior/SpawnBehavior.cpp	?update@SpawnBehavior@@UAE?AW4UpdateSleepTime@@XZ	src/Code/GameEngine/Source/GameLogic/Object/Behavior/SpawnBehavior.cpp	none-found
 1	owned:MISSING	0x00460804	src/unk/O00460827.cpp	??0WargBehavior@@QAE@PAVThing@@PBVModuleData@@@Z	src/unk/G0024A7B0.cpp	none-found
 1	owned:MISSING	0x00460F90	src/Code/GameEngine/Source/GameLogic/Object/Behavior/DynamicPortalBehaviour.cpp	?createWaypoints@DynamicPortalBehaviour@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Behavior/DynamicPortalBehaviour.cpp	none-found

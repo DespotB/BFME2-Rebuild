@@ -810,7 +810,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x0056EDE8	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineLogin.cpp	?Rva0056EDE8Pick@@YAXPAH0@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineLogin.cpp
 1	owned:MISSING	0x00583015	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptFileTransferPopup.cpp	?Rva00583015Destroy@@YAXXZ	src/unk/O0044C5C7.cpp
 1	owned:MISSING	0x00598052	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AIUnitBuilder/AIUnitBuilder.cpp	?Rva00598052@AIUnitBuilder@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AIUnitBuilder/AIUnitBuilder.cpp
-1	owned:WRONG_REFERENCE	0x005B24CD	src/unk/O005B2446.cpp	?Rva005B24CDHeroPowerText@@YAXPAXPBDH@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMyHero.cpp
+1	owned:MATCH	0x005B24CD	src/unk/O005B2446.cpp	?Rva005B24CDHeroPowerText@@YAXPAXPBDH@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMyHero.cpp
 1	owned:MISSING	0x006CDF60	src/Code/Libraries/Source/Apt/Apt.cpp	?Rva006CDF60@@YAXXZ	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp
 1	owned:MISSING	0x006CFAB0	src/Code/Libraries/Source/Apt/Apt.cpp	?Rva006CFAB0@@YAXH@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp
 1	owned:MISSING	0x006EFBC0	src/Code/Libraries/Source/Apt/AptCharacter.cpp	?Rva006EFBC0ObjectMemberLookup@@YAPAVAptValue@@PAV1@PBVEAStringC@@@Z	src/Code/Libraries/Source/Apt/AptCIH.cpp
@@ -973,7 +973,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x00489F7D	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/DozerAIUpdate.cpp	?createPhantomStructure@DozerAIUpdate@@UAEXPBVThingTemplate@@PAVPlayer@@PBVCoord3D@@M@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/DozerAIUpdate.cpp
 1	owned:MISSING	0x00457737	src/Code/GameEngine/Source/GameLogic/Object/Behavior/BridgeBehavior.cpp	?createScaffolding@BridgeBehavior@@UAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Behavior/BridgeBehavior.cpp
 1	owned:MISSING	0x0037DCE8	src/Code/GameEngine/Source/GameLogic/System/CarryoverUnit.cpp	?createSingleObject@CarryoverUnit@@QAEPAVObject@@PAVPlayer@@@Z	src/Code/GameEngine/Source/GameLogic/System/ArmySummaryEntry.cpp
-1	owned:MISSING	0x0045FA57	src/Code/GameEngine/Source/GameLogic/Object/Behavior/SpawnBehavior.cpp	?createSpawn@SpawnBehavior@@IAE_NXZ	src/Code/GameEngine/Source/GameLogic/Object/Behavior/SpawnBehavior.cpp
+1	owned:MATCH	0x0045FA57	src/Code/GameEngine/Source/GameLogic/Object/Behavior/SpawnBehavior.cpp	?createSpawn@SpawnBehavior@@IAE_NXZ	src/Code/GameEngine/Source/GameLogic/Object/Behavior/SpawnBehavior.cpp
 1	owned:MISSING	0x003738F6	src/Code/GameEngine/Source/GameLogic/Object/Behavior/MineshaftPortalBehaviour.cpp	?createWaypoint@MineshaftPortalBehaviour@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Behavior/MineshaftPortalBehaviour.cpp
 1	owned:MISSING	0x00460F90	src/Code/GameEngine/Source/GameLogic/Object/Behavior/DynamicPortalBehaviour.cpp	?createWaypoints@DynamicPortalBehaviour@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Behavior/DynamicPortalBehaviour.cpp
 1	owned:MISSING	0x001B2210	src/unk/O001B21DE.cpp	?decompress@BFME2Encoding1MotionChannel@@QAEXPAIIIPAM1@Z	src/unk/O001B21DE.cpp
