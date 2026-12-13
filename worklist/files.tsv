@@ -1,4 +1,4 @@
-# measured_utc=2026-12-13T13:57:57Z revision=76ee664898 finished_files=958
+# measured_utc=2026-12-13T13:59:33Z revision=9ea55a27ba finished_files=958
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
 src/Code/GameEngine/Source/Common/System/WatchdogThread.cpp	11	1	86	2	real	0
@@ -538,13 +538,13 @@ src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCreateAHeroPowers.
 src/Code/GameEngine/Source/GameClient/Eva.cpp	52	28	4652	9	real	4
 src/Code/GameEngine/Source/GameLogic/Object/Behavior/MineshaftPortalBehaviour.cpp	34	28	2957	3	real	3
 src/Code/Libraries/Source/WWVegas/WW3D2/fxshaderasset.cpp	44	28	3250	2	real	0
+src/Code/GameEngine/Source/GameClient/Gui/AptComponents.cpp	36	29	5396	12	real	0
 src/Code/GameEngine/Source/GameNetwork/GameSpy/PeerDefs.cpp	114	29	6548	8	real	6
 src/Code/GameEngine/Source/GameLogic/Object/Update/ProductionUpdate.cpp	62	29	8831	4	real	1
 src/fesl/source/servicehub.cpp	40	29	2521	0	real	0
 src/Code/GameEngine/Source/GameLogic/Object/VictorySystem.cpp	32	29	3678	0	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DShroud.cpp	45	29	6109	0	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DFloorBuffer.cpp	31	29	6174	0	none	0
-src/Code/GameEngine/Source/GameClient/Gui/AptComponents.cpp	36	30	5717	12	real	1
 src/Code/GameEngine/Source/GameClient/GameClient.cpp	61	30	10341	1	real	2
 src/Code/GameEngine/Source/GameClient/LivingWorld/InGameUI/StrategicInGameUIBattleResolver.cpp	34	30	2655	0	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDChecklistUIImpl.cpp	48	30	3881	0	real	3
