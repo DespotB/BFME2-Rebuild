@@ -1,4 +1,4 @@
-# measured_utc=2026-12-13T12:08:26Z revision=b6cb5a9e6b finished_files=954
+# measured_utc=2026-12-13T12:22:27Z revision=da2c788f9f finished_files=954
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
 src/Code/GameEngine/Source/Common/System/WatchdogThread.cpp	11	1	86	2	real	0
@@ -194,6 +194,7 @@ src/Code/GameEngine/Source/GameLogic/Object/Update/BattlePlanUpdate.cpp	21	3	161
 src/Code/GameEngine/Source/GameLogic/AI/TurretAI.cpp	73	3	1709	1	real	2
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/GUI/W3DAptComponentView3D.cpp	7	3	1841	1	real	0
 src/Code/Libraries/Source/WWVegas/WW3D2/hlod.cpp	87	3	2977	1	real	1
+src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DSmudge.cpp	10	3	3812	1	real	0
 src/Code/GameEngine/Source/GameClient/MessageStream/SelectionXlat.cpp	7	3	4404	1	real	2
 src/Code/GameEngine/Source/GameClient/Gui/Shell/ShellMenuScheme.cpp	12	3	82	0	real	1
 src/Code/GameEngine/Source/GameLogic/Object/PartitionManager.cpp	14	3	136	0	real	2
@@ -229,7 +230,6 @@ src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCreateAHeroClass.c
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Menus/WOLLoginMenu.cpp	14	4	1410	1	real	0
 src/Code/GameEngine/Source/Common/GameLOD.cpp	27	4	2149	1	real	0
 src/Code/Libraries/Source/xfer/xfer_debug.cpp	37	4	4518	1	real	0
-src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DSmudge.cpp	10	4	4742	1	real	1
 src/Code/GameEngine/Source/Common/GlobalData.cpp	68	4	7080	1	real	1
 src/Code/Libraries/Source/WWVegas/WW3D2/streakRender.cpp	23	4	14064	1	real	0
 src/Code/GameEngine/Source/GameClient/Drawable/Behavior/RandomSoundSelectorClientBehavior.cpp	10	4	186	0	real	0
