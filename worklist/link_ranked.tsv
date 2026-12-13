@@ -1,4 +1,4 @@
-# measured_utc=2026-12-13 revision=44057e44af4bdb25e7b689eb0e0520ce3c9ca826 body_checked_against=cfd431eb2e left_out_written=46
+# measured_utc=2026-12-13 revision=44057e44af4bdb25e7b689eb0e0520ce3c9ca826 body_checked_against=24bfe383b2 left_out_written=47
 referrers	state	rva	file	symbol	first_referrer	body_check
 34	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -822,7 +822,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x0031D85D	src/Code/GameEngine/Source/GameClient/Gui/ControlBar/ControlBar.cpp	?populateSpecialPowerShortcut@ControlBar@@IAEXPAVPlayer@@@Z	src/Code/GameEngine/Source/GameClient/Gui/ControlBar/ControlBar.cpp	none-found
 1	owned:MISSING	0x0031E94C	src/Code/GameEngine/Source/GameClient/Gui/ControlBar/ControlBar.cpp	??0ControlBar@@QAE@XZ	src/Code/GameEngine/Source/GameClient/InGameUI.cpp	none-found
 1	owned:MISSING	0x0031ED2C	src/Code/GameEngine/Source/GameClient/Gui/ControlBar/ControlBarScheme.cpp	?init@ControlBarScheme@@QAEXXZ	src/Code/GameEngine/Source/GameClient/Gui/ControlBar/ControlBarScheme.cpp	none-found
-1	owned:MISSING	0x00322A49	src/Code/GameEngine/Source/GameClient/Gui/Gadget/GadgetComboBox.cpp	?OnComboBoxClick@@YAXPAVGameWindow@@@Z	src/Code/GameEngine/Source/GameClient/Gui/Gadget/GadgetComboBox.cpp	none-found
 1	owned:MISSING	0x00325FBF	src/Code/GameEngine/Source/GameClient/Gui/Gadget/GadgetListBox.cpp	?GadgetListBoxSystem@@YA?AW4WindowMsgHandledType@@PAVGameWindow@@III@Z	src/unk/G000A262E.cpp	none-found
 1	owned:MATCH	0x00326CF0	src/Code/GameEngine/Source/GameClient/Gui/Gadget/GadgetListBox.cpp	?Rva00326CF0AddLines@@YAHPAVGameWindow@@VUnicodeString@@HHH_N@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMapPreview.cpp	none-found
 1	owned:MATCH	0x00327DF6	src/Code/GameEngine/Source/GameClient/Gui/Gadget/GadgetPushButton.cpp	?bfmeGoEBNb@@YADPAVBfmeObjEBN@@@Z	src/Code/GameEngine/Source/GameClient/Gui/Gadget/GadgetListBox.cpp	none-found

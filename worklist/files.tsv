@@ -1,4 +1,4 @@
-# measured_utc=2026-12-13T16:27:05Z revision=cfd431eb2e finished_files=966
+# measured_utc=2026-12-13T17:18:05Z revision=24bfe383b2 finished_files=966
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
 src/Code/GameEngine/Source/Common/System/WatchdogThread.cpp	11	1	86	2	real	0
@@ -102,6 +102,7 @@ src/Code/GameEngine/Source/GameClient/MessageStream/MetaEvent.cpp	8	1	790	0	real
 src/Code/GameEngine/Source/GameClient/LivingWorld/LivingWorldSound.cpp	2	1	827	0	draft	0
 src/Code/GameEngine/Source/GameLogic/Object/Update/NotifyTargetsOfImminentProbableCrushingMux.cpp	1	1	910	0	none	0
 src/Code/Libraries/Source/WWVegas/WW3D2/dx8fvf.cpp	6	1	1705	0	real	0
+src/Code/GameEngine/Source/GameClient/Gui/Gadget/GadgetComboBox.cpp	30	1	1803	0	real	0
 src/Code/Libraries/Source/debug/debug_cmd.cpp	1	1	3476	0	none	0
 src/Code/Libraries/Source/Apt/AptDisplayList.cpp	60	2	1914	3	real	0
 src/Code/GameEngine/Source/Common/RTS/TunnelTracker.cpp	20	2	205	2	real	1
@@ -112,6 +113,7 @@ src/Code/GameEngine/Source/GameNetwork/LANAPI.cpp	40	2	2192	2	real	0
 src/Code/Libraries/Source/WWVegas/WW3D2/dx8caps.cpp	25	2	2270	2	real	0
 src/Code/GameEngine/Source/GameClient/Gui/ControlBar/ControlBarCommandProcessing.cpp	4	2	5779	2	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptFileTransferPopup.cpp	7	2	115	1	real	0
+src/Code/GameEngine/Source/GameLogic/Object/Contain/CaveContain.cpp	24	2	180	1	real	0
 src/Code/Libraries/Source/profile/profile_highlevel.cpp	28	2	208	1	real	0
 src/Code/GameEngine/Source/GameLogic/Object/BuffLogic.cpp	4	2	296	1	real	1
 src/Code/GameEngine/Source/GameLogic/Object/FiringTracker.cpp	12	2	313	1	real	1
@@ -129,7 +131,6 @@ src/Code/GameEngine/Source/GameLogic/Object/Update/ProductionExitUpdate/QueuePro
 src/Code/Libraries/Source/profile/profile_result.cpp	16	2	1294	1	real	0
 src/Code/GameEngine/Source/GameClient/MessageStream/GUICommandTranslator.cpp	8	2	1344	1	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Menus/MapSelectMenu.cpp	10	2	1685	1	none	0
-src/Code/GameEngine/Source/GameClient/Gui/Gadget/GadgetComboBox.cpp	30	2	2279	1	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/AnimalAIUpdate.cpp	10	2	3017	1	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DFileSystem.cpp	20	2	11	0	real	0
 src/Code/GameEngine/Source/Common/RTS/SpecialPower.cpp	11	2	12	0	real	0
@@ -266,7 +267,6 @@ src/Code/GameEngine/Source/GameLogic/Object/Update/DetachableRiderUpdate.cpp	11	
 src/Code/Libraries/Source/WWVegas/WW3D2/part_emt.cpp	32	5	3155	2	real	3
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Water/W3DWaterTracks.cpp	22	5	6503	2	real	1
 src/Code/GameEngine/Source/GameClient/MessageStream/CommandXlat.cpp	21	5	9237	2	real	0
-src/Code/GameEngine/Source/GameLogic/Object/Contain/CaveContain.cpp	24	5	406	1	real	2
 src/Code/Libraries/Source/WWVegas/WW3D2/dx8webbrowser.cpp	16	5	843	1	real	2
 src/Code/GameEngine/Source/GameLogic/Object/Damage/TransitionDamageFX.cpp	23	5	846	1	real	2
 src/Code/GameEngine/Source/GameNetwork/NAT.cpp	36	5	997	1	real	2
