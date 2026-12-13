@@ -468,7 +468,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x0051268C	src/unk/G00512678.cpp	??0_bfme_AptGameWindow@@QAE@PAX@Z	src/unk/G002D1E55.cpp
 1	owned:MISSING	0x004EC59A	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AIWallBuilder/AIWall.cpp	??1AIBuilder@@QAE@XZ	src/Code/GameEngine/Source/GameLogic/SkirmishAI/SkirmishAI.cpp
 1	owned:MISSING	0x005AA55D	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/OffensiveTactics/AIFlankAttackTactic.cpp	??1AIFlankAttackTactic@@UAE@XZ	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/OffensiveTactics/AIFlankAttackTactic.cpp
-1	owned:MISSING	0x004B0802	src/unk/O004B0876.cpp	??1AIGateUpdate@@UAE@XZ	src/unk/O004B0876.cpp
+1	owned:MATCH	0x004B0802	src/unk/O004B0876.cpp	??1AIGateUpdate@@UAE@XZ	src/unk/O004B0876.cpp
 1	owned:MISSING	0x0047B563	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/AODHordeContain.cpp	??1AODHordeContain@@UAE@XZ	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/AODHordeContain.cpp
 1	owned:MISSING	0x00432FEF	src/unk/O00432FEF.cpp	??1AnimationSoundModuleManager@@UAE@XZ	src/unk/O00432FEF.cpp
 1	owned:MISSING	0x005125ED	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMessenger.cpp	??1AptMessenger@@UAE@XZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMessengerOnline.cpp
