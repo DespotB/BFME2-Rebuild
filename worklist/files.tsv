@@ -1,4 +1,4 @@
-# measured_utc=2026-12-13T15:14:55Z revision=f5bbc82601 finished_files=966
+# measured_utc=2026-12-13T16:14:13Z revision=a1818158fc finished_files=966
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
 src/Code/GameEngine/Source/Common/System/WatchdogThread.cpp	11	1	86	2	real	0
@@ -560,8 +560,8 @@ src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldTutorial.cpp	
 src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp	178	34	9146	22	real	1
 src/Code/GameEngine/Source/Common/MapObject.cpp	41	34	3015	2	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/GUI/W3DAptAux.cpp	48	34	7089	0	real	0
+src/Code/GameEngine/Source/GameLogic/Object/CreateAHeroHero.cpp	90	35	8955	3	real	3
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldCampaign.cpp	38	35	2716	1	real	0
-src/Code/GameEngine/Source/GameLogic/Object/CreateAHeroHero.cpp	90	36	9374	3	real	3
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldScoreKeeper.cpp	40	36	4520	1	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DHordeModelDraw.cpp	51	36	6672	1	real	0
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldScenario.cpp	36	36	2359	0	real	0

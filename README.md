@@ -2,7 +2,7 @@
 
 How much of the original game (version 1.06) has been rebuilt as source code that compiles back to the same machine code. Measured automatically after every change; nobody edits this page.
 
-Measured **13 December 2026**. The code figures describe commit [`f5bbc826015d`](https://github.com/Open-BFME/BFME2-Rebuild/commit/f5bbc826015d193373d0ff6067b6ff10ac2448dc) (13 December 2026, 15:14 UTC); the build checks run every day.
+Measured **13 December 2026**. The code figures describe commit [`a1818158fca5`](https://github.com/Open-BFME/BFME2-Rebuild/commit/a1818158fca581c2d17f360ff73fb247850b684f) (13 December 2026, 16:14 UTC); the build checks run every day.
 
 ![Progress](progress.svg)
 
@@ -10,7 +10,7 @@ Measured **13 December 2026**. The code figures describe commit [`f5bbc826015d`]
 
 ![The four figures](detail.svg)
 
-**Byte match**: `█████████░░░░░░░░░░░` 42.6% (2,699,495 of 6,333,397 bytes)  
+**Byte match**: `█████████░░░░░░░░░░░` 42.6% (2,699,914 of 6,333,397 bytes)  
 How much of the original game's code, by size, our source code compiles back to byte for byte.
 
 **Linking**: `█████████████░░░░░░░` 65.1% (8,409 of 12,914 names)  
@@ -39,7 +39,7 @@ Byte match, by size, in each part of the source tree, largest part first.
 
 | Part | Byte match | Bar |
 | --- | ---: | --- |
-| Game engine: GameLogic | 38.9% (592,070 of 1,520,457 bytes) | `████████░░░░░░░░░░░░` |
+| Game engine: GameLogic | 39.0% (592,489 of 1,520,457 bytes) | `████████░░░░░░░░░░░░` |
 | Game libraries | 64.1% (701,827 of 1,094,874 bytes) | `█████████████░░░░░░░` |
 | Game engine: GameClient | 35.0% (297,921 of 851,114 bytes) | `███████░░░░░░░░░░░░░` |
 | Platform layer: W3DDevice | 31.6% (167,990 of 531,547 bytes) | `██████░░░░░░░░░░░░░░` |
@@ -66,6 +66,7 @@ Provisional class declarations still in use (files under `include/Draft/` that s
 
 | Commit | Date | Byte match | Linking | Proven | Finished |
 | --- | --- | ---: | ---: | ---: | ---: |
+| [`a1818158fca5`](https://github.com/Open-BFME/BFME2-Rebuild/commit/a1818158fca581c2d17f360ff73fb247850b684f) | 13 December 2026, 16:14 UTC | 42.63% | 65.12% (build `44057e4`) | 31.30% | 33.27% |
 | [`f5bbc826015d`](https://github.com/Open-BFME/BFME2-Rebuild/commit/f5bbc826015d193373d0ff6067b6ff10ac2448dc) | 13 December 2026, 15:14 UTC | 42.62% | 65.12% (build `44057e4`) | 31.30% | 33.27% |
 | [`0318033fd539`](https://github.com/Open-BFME/BFME2-Rebuild/commit/0318033fd539eca26c787249094e959e9adb2545) | 13 December 2026, 15:08 UTC | 42.62% | 65.12% (build `44057e4`) | 31.30% | 33.27% |
 | [`31703b6b47d6`](https://github.com/Open-BFME/BFME2-Rebuild/commit/31703b6b47d66b974f42c2465fba00556c46bf12) | 13 December 2026, 14:54 UTC | 42.61% | 65.12% (build `44057e4`) | 31.29% | 33.26% |
@@ -95,6 +96,5 @@ Provisional class declarations still in use (files under `include/Draft/` that s
 | [`2c4615a06f98`](https://github.com/Open-BFME/BFME2-Rebuild/commit/2c4615a06f982096113e0bd23c4e5fb03369621b) | 13 December 2026, 04:54 UTC | 42.35% | 65.01% (build `42ca749`) | 31.12% | 33.21% |
 | [`77dda7990dbc`](https://github.com/Open-BFME/BFME2-Rebuild/commit/77dda7990dbc7af944dfb100c80073ab2563f9af) | 12 December 2026, 20:25 UTC | 42.33% | 65.01% (build `42ca749`) | 31.11% | 33.21% |
 | [`99a8e8b4c957`](https://github.com/Open-BFME/BFME2-Rebuild/commit/99a8e8b4c9571c77c8f6f34253a57bdbd38e409c) | 12 December 2026, 19:34 UTC | 42.33% | 65.01% (build `42ca749`) | 31.10% | 33.21% |
-| [`ae93f792a162`](https://github.com/Open-BFME/BFME2-Rebuild/commit/ae93f792a162f674bd49270fc2fa5b6f27bb9c17) | 12 December 2026, 00:18 UTC | 42.17% | 65.01% (build `42ca749`) | 31.07% | 33.17% |
 
 How each figure is computed, with its exact formula: [ci/progress/README.md](https://github.com/Open-BFME/BFME2-Rebuild/blob/main/ci/progress/README.md).
