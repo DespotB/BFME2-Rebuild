@@ -1,4 +1,4 @@
-# measured_utc=2026-12-13T05:11:01Z revision=46a5d9558f finished_files=951
+# measured_utc=2026-12-13T05:37:31Z revision=d72b9550c7 finished_files=951
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
 src/Code/GameEngine/Source/Common/System/WatchdogThread.cpp	11	1	86	2	real	0
@@ -377,6 +377,7 @@ src/Code/GameEngine/Source/Common/Thing/ThingFactoryIniStatsHelper.cpp	14	10	187
 src/Code/GameEngine/Source/GameClient/Gui/LoadScreen.cpp	21	10	2016	0	real	2
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AIBaseBuilder/AIBase.cpp	10	10	2083	0	draft	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DBuffBuffer.cpp	20	10	5056	0	real	0
+src/Code/GameEngine/Source/GameLogic/Object/Behavior/DynamicPortalBehaviour.cpp	29	11	1894	6	real	3
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/TargetlessTactics/AIStructureCreepTactic.cpp	16	11	3558	5	real	0
 src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_cell.cpp	26	11	995	3	real	0
 src/Code/GameEngine/Source/GameLogic/ScriptEngine/VictoryConditions.cpp	22	11	2169	3	real	5
@@ -396,7 +397,6 @@ src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDChecklist
 src/Code/GameEngine/Source/GameLogic/System/ArmyPlacer.cpp	16	11	2089	0	real	0
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AIUpgrade/AIUpgradeScienceBuilder/AIUpgradeScienceBuilder.cpp	12	11	2384	0	real	0
 src/Code/Libraries/Source/WWVegas/WW3D2/dxwrapper.cpp	134	12	10739	19	real	0
-src/Code/GameEngine/Source/GameLogic/Object/Behavior/DynamicPortalBehaviour.cpp	29	12	2184	6	real	3
 src/Code/Libraries/Source/Apt/AptLoad.cpp	63	12	6214	6	real	0
 src/Code/GameEngine/Source/Common/RTS/UnitRevivalTracker.cpp	37	12	3235	4	real	0
 src/Code/GameEngine/Source/Common/RTS/ScoreKeeper.cpp	66	12	2940	3	real	3
