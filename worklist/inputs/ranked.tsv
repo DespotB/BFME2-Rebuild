@@ -1108,7 +1108,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x0030529C	src/Code/GameEngine/Source/GameClient/MapUtil.cpp	?loadUserMaps@MapCache@@QAE_NXZ	src/Code/GameEngine/Source/GameClient/MapUtil.cpp
 1	owned:MISSING	0x00377613	src/Code/GameEngine/Source/GameLogic/System/GameLogicDispatch.cpp	?logicMessageDispatcher@GameLogic@@QAEXPAVGameMessage@@PAX@Z	src/unk/O0023C8DA.cpp
 1	owned:MISSING	0x005433FA	src/Code/GameEngine/Source/GameLogic/AI/AIGuard.cpp	?lookForInnerTarget@AIGuardMachine@@QAE_NXZ	src/Code/GameEngine/Source/GameLogic/AI/AIGuard.cpp
-1	owned:MISSING	0x005461A2	src/Code/GameEngine/Source/GameLogic/AI/AITNGuard.cpp	?lookForInnerTarget@AITNGuardMachine@@QAE_NXZ	src/Code/GameEngine/Source/GameLogic/AI/AITNGuard.cpp
+1	owned:MATCH	0x005461A2	src/Code/GameEngine/Source/GameLogic/AI/AITNGuard.cpp	?lookForInnerTarget@AITNGuardMachine@@QAE_NXZ	src/Code/GameEngine/Source/GameLogic/AI/AITNGuard.cpp
 1	owned:MISSING	0x0038A63C	src/Code/GameEngine/Source/GameNetwork/GameSpy/Thread/PeerThread.cpp	?lookupStatForPlayer@PeerThreadClass@@QAEHW4RoomType@@PBD1@Z	src/Code/GameEngine/Source/GameNetwork/GameSpy/Thread/PeerThread.cpp
 1	owned:MISSING	0x007584C0	src/Code/Libraries/Source/collisionmanager/collisionmanager_data.cpp	?makeDirty@Data@CollisionManager@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp
 1	owned:MISSING	0x00625840	src/Code/Libraries/Source/partitionmanager/partitionmanager_impl.cpp	?makeDirty@Data@PartitionManager@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp

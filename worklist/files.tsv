@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14T14:33:03Z revision=c14fe4a1e4 finished_files=987
+# measured_utc=2026-12-14T15:38:50Z revision=cdf1cd255c finished_files=988
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
 src/Code/GameEngine/Source/Common/System/WatchdogThread.cpp	11	1	86	2	real	0
@@ -19,7 +19,6 @@ src/Code/Libraries/Source/Apt/AptDate.cpp	46	1	273	1	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Behavior/FireWeaponWhenDeadBehavior.cpp	8	1	310	1	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Behavior/PropagandaTowerBehavior.cpp	13	1	320	1	real	0
 src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/CloudBreakSpecialPower.cpp	5	1	377	1	real	0
-src/Code/GameEngine/Source/GameLogic/AI/AITNGuard.cpp	30	1	395	1	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Update/ProductionExitUpdate/DefaultProductionExitUpdate.cpp	8	1	463	1	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Update/ProductionExitUpdate/SupplyCenterProductionExitUpdate.cpp	6	1	561	1	real	0
 src/Code/GameEngine/Source/GameNetwork/LANAPICallbacks.cpp	23	1	574	1	real	0

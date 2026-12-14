@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=c14fe4a1e4 left_out_written=65
+# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=cdf1cd255c left_out_written=66
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -1399,7 +1399,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x005433FA	src/Code/GameEngine/Source/GameLogic/AI/AIGuard.cpp	?lookForInnerTarget@AIGuardMachine@@QAE_NXZ	src/Code/GameEngine/Source/GameLogic/AI/AIGuard.cpp	none-found
 1	owned:MISSING	0x00544FC6	src/Code/GameEngine/Source/GameLogic/AI/AIHarvest.cpp	?update@AIHarvestPrepareSiteState@@UAE?AW4StateReturnType@@XZ	src/Code/GameEngine/Source/GameLogic/AI/AIHarvest.cpp	none-found
 1	owned:MATCH	0x0054521C	src/Code/GameEngine/Source/GameLogic/AI/AIGuardRetaliate.cpp	?GetSnapshotName@AIGuardRetaliateMachine@@MBEPBDXZ	src/Code/GameEngine/Source/GameLogic/AI/AIGuardRetaliate.cpp	none-found
-1	owned:MISSING	0x005461A2	src/Code/GameEngine/Source/GameLogic/AI/AITNGuard.cpp	?lookForInnerTarget@AITNGuardMachine@@QAE_NXZ	src/Code/GameEngine/Source/GameLogic/AI/AITNGuard.cpp	none-found
 1	owned:MISSING	0x00547A18	src/Code/GameEngine/Source/GameLogic/AI/GroupOrders/MoveToGroupOrder.cpp	??0MoveToGroupOrder@@QAE@ABV0@@Z	src/Code/GameEngine/Source/GameLogic/AI/GroupOrders/MoveToGroupOrder.cpp	none-found
 1	owned:MISSING	0x0054804C	src/Code/GameEngine/Source/GameLogic/AI/GroupOrders/MoveToFormationGroupOrder.cpp	??0MoveToFormationGroupOrder@@QAE@ABV0@@Z	src/Code/GameEngine/Source/GameLogic/AI/GroupOrders/MoveToFormationGroupOrder.cpp	none-found
 1	owned:MISSING	0x00548948	src/unk/G005480E8.cpp	??1GroupOrder@@UAE@XZ	src/unk/G005480E8.cpp	none-found
