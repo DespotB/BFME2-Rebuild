@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14T10:48:41Z revision=6e623a9a7a09c18470631b2ec79207d886a603a8
+# measured_utc=2026-12-14T12:02:22Z revision=ebe3e9430ae388f41d02391bded36c3170fae1b0
 header	line	function	void_pointer_in
 include/Apt/AptActionInterpreter.h	92	rva006FD300	return
 include/Apt/AptActionInterpreter.h	103	PrepareForExecution	return
@@ -508,8 +508,8 @@ include/WW3D2/TexturePacker.h	69	previousPayload	return
 include/WW3D2/TexturePacker.h	89	rva00170AE4	parameter
 include/WW3D2/VertexBufferClass.h	64	Get_Vertex_Array	return
 include/WW3D2/VertexBufferClass.h	77	Get_Vertex_Array	return
-include/WW3D2/WW3D.h	74	Init	parameter
-include/WW3D2/WW3D.h	77	Get_Window	return
+include/WW3D2/WW3D.h	75	Init	parameter
+include/WW3D2/WW3D.h	78	Get_Window	return
 include/WW3D2/dxwrapper.h	138	Init	parameter
 include/WW3D2/dxwrapper.h	262	Create_Additional_Swap_Chain	parameter
 include/WW3D2/dxwrapper.h	271	Set_Vertex_Shader_Constant	parameter
