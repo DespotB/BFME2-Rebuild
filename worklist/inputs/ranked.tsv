@@ -746,7 +746,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x0030F099	src/unk/O0030EFD5.cpp	?Rva0030F099@@YAI_N@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DView.cpp
 1	owned:MATCH	0x00326CF0	src/Code/GameEngine/Source/GameClient/Gui/Gadget/GadgetListBox.cpp	?Rva00326CF0AddLines@@YAHPAVGameWindow@@VUnicodeString@@HHH_N@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMapPreview.cpp
 1	owned:MISSING	0x00339D74	src/Code/GameEngine/Source/Common/INI/inihelp.cpp	?Rva00339D74ParseCurve@@YAXPAVINI@@PAX1PBX@Z	src/unk/O004AC93C.cpp
-1	owned:MISSING	0x0037747C	src/Code/GameEngine/Source/GameLogic/System/GameLogicDispatch.cpp	?Rva0037747CSetGlobalRallyPoint@@YAHPAVObject@@PAX@Z	src/Code/GameEngine/Source/GameLogic/System/GameLogicDispatch.cpp
+1	owned:MATCH	0x0037747C	src/Code/GameEngine/Source/GameLogic/System/GameLogicDispatch.cpp	?Rva0037747CSetGlobalRallyPoint@@YAHPAVObject@@PAX@Z	src/Code/GameEngine/Source/GameLogic/System/GameLogicDispatch.cpp
 1	owned:MATCH	0x0037D55E	src/Code/GameEngine/Source/Common/Recorder.cpp	?Rva0037D55EGet@@YA?AVUnicodeString@@XZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptSaveLoad.cpp
 1	owned:MISSING	0x0037D96B	src/Code/GameEngine/Source/Common/Recorder.cpp	?Rva0037D96B@@YA_NABVUnicodeString@@00@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptSaveLoad.cpp
 1	owned:MISSING	0x00381618	src/unk/O003814F9.cpp	?Rva00381618@@YAXPAVGameWindow@@I@Z	src/Code/GameEngine/Source/GameClient/Gui/ChatWindowsInGame.cpp

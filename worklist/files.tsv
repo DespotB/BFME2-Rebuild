@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14T02:47:20Z revision=9db64571f4 finished_files=987
+# measured_utc=2026-12-14T03:05:15Z revision=d9bcbb4a6a finished_files=987
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
 src/Code/GameEngine/Source/Common/System/WatchdogThread.cpp	11	1	86	2	real	0
@@ -215,7 +215,9 @@ src/Code/GameEngine/Source/GameClient/Gui/AptUtils.cpp	26	3	1552	0	real	1
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DShader/W3DScreenGlowFilter.cpp	11	3	2797	0	real	0
 src/Code/Libraries/Source/Apt/AptCIH.cpp	54	3	3136	0	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Body/ActiveBody.cpp	53	4	2739	11	real	3
+src/Code/GameEngine/Source/GameLogic/System/GameLogicDispatch.cpp	8	4	15276	8	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DShaderManager.cpp	29	4	3274	4	real	0
+src/Code/GameEngineDevice/Source/W3DDevice/GameLogic/W3DGhostObject.cpp	35	4	1159	3	real	1
 src/Code/Libraries/Source/Compression/CompressionManager.cpp	13	4	1131	2	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCreateAHeroManager.cpp	38	4	1134	2	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Update/StealthUpdate.cpp	30	4	1929	2	real	0
@@ -254,7 +256,6 @@ src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCreateAHeroAppeara
 src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HorseHordeContain.cpp	11	4	2206	0	real	2
 src/Code/GameEngine/Source/GameLogic/AI/AerialPathfind.cpp	4	4	3288	0	none	0
 src/Code/GameEngine/Source/GameLogic/Object/Contain/GarrisonContain.cpp	39	5	1724	10	real	0
-src/Code/GameEngine/Source/GameLogic/System/GameLogicDispatch.cpp	8	5	15323	9	real	0
 src/stlport-4.6/STLport-4.6/src/ios.cpp	15	5	277	4	draft	0
 src/Code/GameEngine/Source/GameClient/Gui/ChatWindowsInGame.cpp	14	5	1080	4	real	0
 src/Code/Libraries/Source/debug/debug_stack.cpp	12	5	3123	4	real	0
@@ -286,7 +287,6 @@ src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DShader/W3DScreenSmokeGl
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLoadScreen.cpp	11	5	3447	0	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Menus/SkirmishGameOptionsMenu.cpp	21	6	1251	4	real	1
 src/Code/GameEngine/Source/GameNetwork/GameSpy/Thread/BuddyThread.cpp	27	6	5384	4	real	0
-src/Code/GameEngineDevice/Source/W3DDevice/GameLogic/W3DGhostObject.cpp	35	6	1191	3	real	1
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptQuitMenu.cpp	22	6	3223	3	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptInGameChat.cpp	16	6	1949	2	real	1
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptStrategicPlayerStatus.cpp	12	6	2134	2	real	0
@@ -318,6 +318,7 @@ src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOptions.cpp	28	7	7
 src/Code/GameEngine/Source/Common/RTS/playeraitype.cpp	8	7	617	1	real	0
 src/Code/Libraries/Source/assetmanager/assetmanager.cpp	12	7	673	1	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Behavior/SpawnBehavior.cpp	38	7	1900	1	real	5
+src/Code/Libraries/Source/WWVegas/WW3D2/matinfo.cpp	25	7	2799	1	real	3
 src/Code/Libraries/Source/WWVegas/WW3D2/render2d.cpp	28	7	11902	1	real	0
 src/Code/GameEngine/Source/GameClient/View.cpp	31	7	539	0	real	3
 src/Code/GameEngine/Source/Common/RTS/Science.cpp	23	7	591	0	real	1
@@ -337,7 +338,6 @@ src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeMeleeSwarm
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptScoreScreen.cpp	26	8	4800	2	real	2
 src/Code/Libraries/Source/WWVegas/WW3D2/pointgr.cpp	32	8	18961	2	real	1
 src/Code/GameEngine/Source/Common/CommandLine.cpp	51	8	728	1	real	0
-src/Code/Libraries/Source/WWVegas/WW3D2/matinfo.cpp	25	8	2862	1	real	3
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDCommandButtonMovieClip.cpp	30	8	320	0	real	1
 src/stlport-4.6/STLport-4.6/src/fstream.cpp	26	8	508	0	none	0
 src/Code/GameEngine/Source/Common/System/DataChunk.cpp	50	8	643	0	real	0

@@ -1,4 +1,4 @@
-# measured_utc=2026-12-13 revision=44057e44af4bdb25e7b689eb0e0520ce3c9ca826 body_checked_against=9db64571f4 left_out_written=54
+# measured_utc=2026-12-13 revision=44057e44af4bdb25e7b689eb0e0520ce3c9ca826 body_checked_against=d9bcbb4a6a left_out_written=55
 referrers	state	rva	file	symbol	first_referrer	body_check
 34	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -899,7 +899,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x00373F59	src/Code/GameEngine/Source/GameLogic/Object/Update/StealthUpdate.cpp	?rva00373F59@StealthUpdate@@QAE_NPBVCoord3D@@0@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/StealthUpdate.cpp	none-found
 1	owned:MISSING	0x00374BC8	src/Code/GameEngine/Source/GameLogic/Object/Update/StealthUpdate.cpp	?changeVisualDisguise@StealthUpdate@@QAEXXZ	src/unk/O00374FD5.cpp	none-found
 1	owned:MISSING	0x00374FD5	src/unk/O00374FD5.cpp	?rva00374FD5@StealthUpdate@@QAE?AW4UpdateSleepTime@@XZ	src/unk/O00374FD5.cpp	none-found
-1	owned:MISSING	0x0037747C	src/Code/GameEngine/Source/GameLogic/System/GameLogicDispatch.cpp	?Rva0037747CSetGlobalRallyPoint@@YAHPAVObject@@PAX@Z	src/Code/GameEngine/Source/GameLogic/System/GameLogicDispatch.cpp	none-found
 1	owned:MISSING	0x00377613	src/Code/GameEngine/Source/GameLogic/System/GameLogicDispatch.cpp	?logicMessageDispatcher@GameLogic@@QAEXPAVGameMessage@@PAX@Z	src/unk/O0023C8DA.cpp	none-found
 1	owned:MISSING	0x0037BD64	src/Code/GameEngine/Source/Common/Recorder.cpp	?readCRC@CRCInfo@@QAEIXZ	src/Code/GameEngine/Source/Common/Recorder.cpp	none-found
 1	owned:MISSING	0x0037C57E	src/Code/GameEngine/Source/Common/Recorder.cpp	?startRecording@RecorderClass@@IAEXHHHH@Z	src/Code/GameEngine/Source/Common/Recorder.cpp	none-found
