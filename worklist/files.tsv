@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14T06:28:05Z revision=8f89b4aaf7 finished_files=987
+# measured_utc=2026-12-14T07:27:54Z revision=2ce8523461 finished_files=987
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
 src/Code/GameEngine/Source/Common/System/WatchdogThread.cpp	11	1	86	2	real	0
@@ -561,6 +561,7 @@ src/Code/GameEngine/Source/GameLogic/Object/CreateAHeroHero.cpp	90	35	8955	3	rea
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldCampaign.cpp	38	35	2716	1	real	0
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldScoreKeeper.cpp	40	36	4520	1	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DHordeModelDraw.cpp	51	36	6672	1	real	0
+src/Code/GameEngineDevice/Source/W3DDevice/GameClient/WorldHeightMap.cpp	84	36	9012	1	real	0
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldScenario.cpp	36	36	2359	0	real	0
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldBuilding.cpp	41	37	3056	3	real	0
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AIWallBuilder/AIWall.cpp	46	39	7320	4	real	0
@@ -602,7 +603,6 @@ src/Code/GameEngine/Source/GameClient/LivingWorld/LivingWorld.cpp	62	59	5791	2	r
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptPlayerTribute.cpp	69	60	6072	1	real	0
 src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	101	61	6658	42	real	2
 src/Code/GameEngine/Source/Common/RTS/Team.cpp	181	61	12194	34	real	1
-src/Code/GameEngineDevice/Source/W3DDevice/GameClient/WorldHeightMap.cpp	84	61	12879	1	real	0
 src/ppmalloc-1.26.11/source/cmn/EAGeneralAllocatorDebug.cpp	66	61	14298	1	real	0
 src/stlport-4.6/STLport-4.6/src/dll_main.cpp	64	63	3304	1	none	0
 src/Code/GameEngine/Source/GameLogic/System/ArmySummary.cpp	88	64	8336	6	real	1
