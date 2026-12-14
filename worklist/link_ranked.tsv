@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=59aeb9ae19 left_out_written=62
+# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=c14fe4a1e4 left_out_written=65
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -18,7 +18,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 11	owned:MISSING	0x004BFE07	src/Code/GameEngine/Source/GameLogic/Object/Body/ActiveBody.cpp	?attemptDamage@ActiveBody@@UAEXPAVDamageInfo@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Body/ActiveBody.cpp	none-found
 11	owned:MISSING	0x004EDA8C	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/AITactic.cpp	?xfer@AITactic@@UAEXPAVXfer@@@Z	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/AITacticDefensive.cpp	none-found
 11	owned:MATCH	0x004F5F92	src/unk/O004F5F92.cpp	?getHealth@ActiveBody@@UBEMXZ	src/Code/GameEngine/Source/GameLogic/Object/Body/ActiveBody.cpp	none-found
-10	owned:MISSING	0x001FCBD7	src/Code/GameEngine/Source/GameClient/System/FXParticleSystem.cpp	?Make001FCBD7@@YAPAVParticleSystem@@XZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DTankDraw.cpp	none-found
 10	owned:MATCH	0x0023CAD2	src/unk/O0023C8DA.cpp	?getLastDamageTimestamp@ActiveBody@@UBEIXZ	src/Code/GameEngine/Source/GameLogic/Object/Body/ActiveBody.cpp	none-found
 10	owned:MISSING	0x0026E9BD	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp	??0AIUpdateInterface@@QAE@PAVThing@@PBVModuleData@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/AnimalAIUpdate.cpp	none-found
 10	owned:MISSING	0x00274176	src/Code/GameEngine/Source/GameClient/Drawable.cpp	?rva00274176@Drawable@@QAEX_N@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DScriptedModelDraw.cpp	none-found
@@ -65,7 +64,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 4	owned:MISSING	0x0004D664	src/unk/O0004D664.cpp	?rva0004D664@W3DDisplay@@QAEXMMMMMH@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DView.cpp	none-found
 4	owned:MISSING	0x000B6E28	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DScriptedModelDraw.cpp	?getBestModelNameForWB@W3DModelDrawModuleData@@UBE?AVAsciiString@@ABVModelConditionFlags@@@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DSupplyDraw.cpp	none-found
 4	owned:MISSING	0x00130FCE	src/unk/G00130FCE.cpp	?IsLoaded@AssetFactoryBase@@UAE_NXZ	src/Code/Libraries/Source/WWVegas/WW3D2/fxshaderasset.cpp	none-found
-4	owned:MISSING	0x001F462C	src/Code/GameEngine/Source/GameClient/System/FXParticleSystem.cpp	?destroy@ParticleSystem@@QAEXXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DTankDraw.cpp	none-found
 4	owned:MISSING	0x001F5B79	src/Code/GameEngine/Source/GameClient/System/FXParticleSystem.cpp	?destroyParticleSystemByID@ParticleSystemManager@@QAEXW4ParticleSystemID@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Damage/TransitionDamageFX.cpp	none-found
 4	owned:MISSING	0x00268EB8	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp	?getNextMoodTarget@AIUpdateInterface@@QAEPAVObject@@_N0@Z	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	none-found
 4	owned:MISSING	0x00275DCE	src/Code/GameEngine/Source/GameClient/Drawable.cpp	?rva00275DCE@Drawable@@QAEXHMMM@Z	src/Code/GameEngine/Source/GameLogic/Object/Body/SymbioticStructureBody.cpp	none-found
@@ -560,7 +558,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x001F0AD4	src/Code/GameEngine/Source/GameLogic/Object/ObjectCreationList.cpp	?create@AttackNugget@@UBEXPBVObject@@PBVCoord3D@@1I@Z	src/Code/GameEngine/Source/GameLogic/Object/ObjectCreationList.cpp	none-found
 1	owned:MISSING	0x001F1010	src/Code/GameEngine/Source/GameLogic/Object/ObjectCreationList.cpp	?canCreate@GenericObjectCreationNugget@@UAE_NPAVObject@@PBVCoord3D@@@Z	src/Code/GameEngine/Source/GameLogic/Object/ObjectCreationList.cpp	none-found
 1	owned:MISSING	0x001F131F	src/Code/GameEngine/Source/GameLogic/Object/ObjectCreationList.cpp	?GetAssetList@GenericObjectCreationNugget@@UBEXAAVAssetList@@PAX@Z	src/Code/GameEngine/Source/GameLogic/Object/ObjectCreationList.cpp	none-found
-1	owned:MISSING	0x001F5AA4	src/Code/GameEngine/Source/GameClient/System/FXParticleSystem.cpp	?rva001F5AA4@ParticleSystemManager@@QAEHPAVParticleSystemTemplate@@PBVObject@@H@Z	src/unk/O004A750A.cpp	none-found
 1	owned:MISSING	0x001FC404	src/Code/GameEngine/Source/GameClient/System/FXParticleSystem.cpp	??4ParticleSystemTemplateTail@FXParticleSystem@@QAEAAV01@ABV01@@Z	src/Code/GameEngine/Source/GameClient/System/FXParticleSystem.cpp	unclear
 1	owned:MISSING	0x00200084	src/unk/G00200084.cpp	?rva00200084@GameLogic@@QAE_NXZ	src/Code/GameEngine/Source/GameLogic/System/RankInfo.cpp	none-found
 1	owned:MISSING	0x00200BD9	src/unk/O00200BBA.cpp	?getEditableInstance@WaterTransparencySetting@@UAEPAXXZ	src/Code/GameEngine/Source/Common/INI/INIWater.cpp	none-found

@@ -19,7 +19,7 @@ referrers	state	rva	file	symbol	first_referrer
 11	owned:MATCH	0x00101CBE	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DRopeDraw.cpp	?setHealth@ActiveBody@@UAEXM@Z	src/Code/GameEngine/Source/GameLogic/Object/Body/ActiveBody.cpp
 11	owned:MISSING	0x004EDA8C	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/AITactic.cpp	?xfer@AITactic@@UAEXPAVXfer@@@Z	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/AITacticDefensive.cpp
 10	owned:MISSING	0x0026E9BD	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp	??0AIUpdateInterface@@QAE@PAVThing@@PBVModuleData@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/AnimalAIUpdate.cpp
-10	owned:MISSING	0x001FCBD7	src/Code/GameEngine/Source/GameClient/System/FXParticleSystem.cpp	?Make001FCBD7@@YAPAVParticleSystem@@XZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DTankDraw.cpp
+10	owned:MATCH	0x001FCBD7	src/Code/GameEngine/Source/GameClient/System/FXParticleSystem.cpp	?Make001FCBD7@@YAPAVParticleSystem@@XZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DTankDraw.cpp
 10	owned:MISSING	0x00291CAC	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?clearDisabled@Object@@QAE_NW4DisabledType@@@Z	src/Code/GameEngine/Source/Common/RTS/Player.cpp
 10	owned:MATCH	0x00314046	src/Code/GameEngine/Source/GameClient/Gui/GameWindow.cpp	?getLastDamageInfo@ActiveBody@@UBEPBVDamageInfo@@XZ	src/Code/GameEngine/Source/GameLogic/Object/Body/ActiveBody.cpp
 10	owned:MATCH	0x0023CAD2	src/unk/O0023C8DA.cpp	?getLastDamageTimestamp@ActiveBody@@UBEIXZ	src/Code/GameEngine/Source/GameLogic/Object/Body/ActiveBody.cpp
@@ -81,7 +81,7 @@ referrers	state	rva	file	symbol	first_referrer
 4	owned:MISSING	0x00437E9C	src/unk/O00437E72.cpp	?Rva00437E9C@@YAXH@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp
 4	owned:MISSING	0x00516E92	src/unk/G00516D09.cpp	?Rva00516E92Enable@@YAXXZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineLogin.cpp
 4	owned:MISSING	0x0045DE65	src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp	?beginSlowDeath@SlowDeathBehavior@@UAEXPBVDamageInfo@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Behavior/ShipSlowDeathBehavior.cpp
-4	owned:MISSING	0x001F462C	src/Code/GameEngine/Source/GameClient/System/FXParticleSystem.cpp	?destroy@ParticleSystem@@QAEXXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DTankDraw.cpp
+4	owned:MATCH	0x001F462C	src/Code/GameEngine/Source/GameClient/System/FXParticleSystem.cpp	?destroy@ParticleSystem@@QAEXXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DTankDraw.cpp
 4	owned:MISSING	0x001F5B79	src/Code/GameEngine/Source/GameClient/System/FXParticleSystem.cpp	?destroyParticleSystemByID@ParticleSystemManager@@QAEXW4ParticleSystemID@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Damage/TransitionDamageFX.cpp
 4	owned:MISSING	0x00439E0C	src/Code/GameEngine/Source/GameLogic/System/InvisibilityManager.cpp	?detected@InvisibilityManager@@QAE_NPAVObject@@0HH@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/OpenContain.cpp
 4	owned:MISSING	0x0047983A	src/Code/GameEngine/Source/GameLogic/Object/Contain/GarrisonContain.cpp	?exitObjectViaDoor@GarrisonContain@@UAEXPAVObject@@W4ExitDoorType@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/GarrisonContain.cpp
@@ -1261,7 +1261,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x001DDAE1	src/Code/GameEngine/Source/GameClient/Eva.cpp	?rva001DDAE1@Eva@@QAEXPAVCoord3D@@@Z	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp
 1	owned:MISSING	0x001E7ECA	src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp	?rva001E7ECA@Locomotor@@QAE_NPAVObject@@PBVCoord3D@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp
 1	owned:MISSING	0x001E9083	src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp	?rva001E9083@Locomotor@@QAEXPAVObject@@PBVCoord3D@@MM@Z	src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp
-1	owned:MISSING	0x001F5AA4	src/Code/GameEngine/Source/GameClient/System/FXParticleSystem.cpp	?rva001F5AA4@ParticleSystemManager@@QAEHPAVParticleSystemTemplate@@PBVObject@@H@Z	src/unk/O004A750A.cpp
+1	owned:MATCH	0x001F5AA4	src/Code/GameEngine/Source/GameClient/System/FXParticleSystem.cpp	?rva001F5AA4@ParticleSystemManager@@QAEHPAVParticleSystemTemplate@@PBVObject@@H@Z	src/unk/O004A750A.cpp
 1	owned:MISSING	0x00200084	src/unk/G00200084.cpp	?rva00200084@GameLogic@@QAE_NXZ	src/Code/GameEngine/Source/GameLogic/System/RankInfo.cpp
 1	owned:MISSING	0x002022E9	src/Code/GameEngine/Source/Common/GameLOD.cpp	?rva002022E9@GameLODManager@@QAEXH@Z	src/Code/GameEngine/Source/Common/GameLOD.cpp
 1	owned:MISSING	0x0020A586	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptEngine.cpp	?rva0020A586@ScriptEngine@@QAEXPAX0@Z	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptEngine.cpp
