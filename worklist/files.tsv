@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14T07:27:54Z revision=2ce8523461 finished_files=987
+# measured_utc=2026-12-14T07:50:07Z revision=7d6f3f258c finished_files=987
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
 src/Code/GameEngine/Source/Common/System/WatchdogThread.cpp	11	1	86	2	real	0
@@ -454,6 +454,7 @@ src/Code/GameEngine/Source/GameLogic/Object/ObjectCreationList.cpp	52	17	5965	4	
 src/Code/Libraries/Source/WWVegas/WW3D2/ww3d.cpp	59	17	2411	3	real	0
 src/Code/GameEngine/Source/Common/RTS/ActionManager.cpp	48	17	5088	3	real	0
 src/Code/Libraries/Source/file/FileSystem.cpp	25	17	1693	1	real	0
+src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTreeBuffer.cpp	44	17	10581	1	real	0
 src/Code/GameEngine/Source/GameLogic/System/DOTManager.cpp	19	17	1295	0	real	2
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDBattlePromptArmyPanelMovieClip.cpp	35	17	1298	0	real	0
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/BuildingNuggets/LivingWorldBuildingNuggetSpawnArmy.cpp	25	17	1878	0	real	1
@@ -488,7 +489,6 @@ src/Code/GameEngine/Source/GameLogic/Object/partitionfilter.cpp	64	21	1210	2	rea
 src/Code/GameEngine/Source/Common/Thing/ModuleFactory.cpp	62	21	18351	2	real	0
 src/Code/GameEngine/Source/GameLogic/LargeGroupAudio/LargeGroupAudio.cpp	23	21	2351	1	real	1
 src/Code/Libraries/Source/WWVegas/WW3D2/texture.cpp	55	21	5300	1	real	1
-src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTreeBuffer.cpp	44	21	11969	1	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DVideoBuffer.cpp	21	21	916	0	none	0
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/GameTeams.cpp	23	22	1869	3	real	0
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldCampaignManager.cpp	23	22	1329	2	real	0
