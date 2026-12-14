@@ -1,11 +1,11 @@
-# measured_utc=2026-12-14T06:19:47Z revision=5aed9057f7 total_unmatched_tus=2255 top_unmatched_bytes=2507695 total_unmatched_bytes=3506444
+# measured_utc=2026-12-14T06:28:05Z revision=8f89b4aaf7 total_unmatched_tus=2255 top_unmatched_bytes=2505747 total_unmatched_bytes=3504496
 rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_bytes	has_zh_counterpart	category
 1	src/unk/O001BD670.cpp	99434	99434	0.0	122	11476	no	unk
 2	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	75335	89546	15.9	197	4605	yes	named
 3	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DScriptedModelDraw.cpp	59347	70307	15.6	221	3553	yes	named
 4	src/Code/GameEngineDevice/Source/MilesAudioDevice/MilesAudioManager.cpp	54955	58601	6.2	335	1622	yes	named
 5	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	49369	79584	38.0	179	3805	yes	named
-6	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp	43288	82321	47.4	130	18589	yes	named
+6	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp	42535	82321	48.3	122	18589	yes	named
 7	src/Code/Libraries/Source/core/source/proto/protossl.c	41517	41517	0.0	123	3803	no	named
 8	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	41183	59205	30.4	197	3525	yes	named
 9	src/Code/GameEngine/Source/GameLogic/System/GameLogic.cpp	38050	41397	8.1	76	2437	yes	named
@@ -38,18 +38,18 @@ rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_byt
 36	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Shadow/W3DProjectedShadow.cpp	14924	23106	35.4	25	4656	yes	named
 37	src/Code/GameEngine/Source/GameLogic/Map/SidesList.cpp	14904	20398	26.9	70	1199	yes	named
 38	src/ppmalloc-1.26.11/source/cmn/EAGeneralAllocatorDebug.cpp	14298	14445	1.0	61	934	no	named
-39	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTerrainBackground.cpp	14278	15585	8.4	23	3083	yes	named
-40	src/unk/O001B55E0.cpp	14243	14399	1.1	62	1156	no	unk
-41	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineLogin.cpp	14226	17987	20.9	49	2260	no	named
-42	src/Code/Libraries/Source/WWVegas/WW3D2/streakRender.cpp	14039	16160	13.1	2	14036	yes	named
-43	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	13996	19818	29.4	56	1041	no	named
-44	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Shadow/W3DVolumetricShadow.cpp	13972	15412	9.3	14	4116	yes	named
-45	src/Code/GameEngine/Source/Common/GameEngine.cpp	13733	16532	16.9	47	8808	yes	named
-46	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpGameSetup.cpp	13575	25071	45.9	43	1723	no	named
-47	src/Code/GameEngine/Source/GameLogic/Object/CreateAHero.cpp	13521	18891	28.4	99	978	no	named
-48	src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp	13370	26458	49.5	47	2389	yes	named
-49	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DRoadBuffer.cpp	13334	31025	57.0	9	3139	yes	named
-50	src/unk/O00094C58.cpp	13244	14170	6.5	12	10940	no	unk
+39	src/unk/O001B55E0.cpp	14243	14399	1.1	62	1156	no	unk
+40	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineLogin.cpp	14226	17987	20.9	49	2260	no	named
+41	src/Code/Libraries/Source/WWVegas/WW3D2/streakRender.cpp	14039	16160	13.1	2	14036	yes	named
+42	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	13996	19818	29.4	56	1041	no	named
+43	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Shadow/W3DVolumetricShadow.cpp	13972	15412	9.3	14	4116	yes	named
+44	src/Code/GameEngine/Source/Common/GameEngine.cpp	13733	16532	16.9	47	8808	yes	named
+45	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpGameSetup.cpp	13575	25071	45.9	43	1723	no	named
+46	src/Code/GameEngine/Source/GameLogic/Object/CreateAHero.cpp	13521	18891	28.4	99	978	no	named
+47	src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp	13370	26458	49.5	47	2389	yes	named
+48	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DRoadBuffer.cpp	13334	31025	57.0	9	3139	yes	named
+49	src/unk/O00094C58.cpp	13244	14170	6.5	12	10940	no	unk
+50	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTerrainBackground.cpp	13083	15585	16.1	16	3083	yes	named
 51	src/Code/GameEngine/Source/GameClient/Gui/InGame/Tactical/Palantir.cpp	12946	13830	6.4	102	2777	no	named
 52	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/WorldHeightMap.cpp	12879	19845	35.1	61	2048	yes	named
 53	src/unk/O0012639E.cpp	12322	12322	0.0	4	11984	no	unk

@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14T06:19:47Z revision=5aed9057f754cd344ea6e22c4412aa85e6de23b0
+# measured_utc=2026-12-14T06:28:05Z revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6
 header	line	function	void_pointer_in
 include/Apt/AptActionInterpreter.h	92	rva006FD300	return
 include/Apt/AptActionInterpreter.h	103	PrepareForExecution	return
@@ -93,9 +93,9 @@ include/Common/StateMachine.h	80	StateTransFunc	parameter
 include/Common/StateMachine.h	166	rva004D73AD	parameter
 include/Common/StateMachine.h	167	rva004D7427	parameter
 include/Common/SubsystemInterfaceList.h	39	initSubsystem	parameter
-include/Common/Team.h	112	rva0039DB31	parameter
-include/Common/Team.h	116	rva0039DD12	parameter
-include/Common/Team.h	392	rva0039ED9C	parameter
+include/Common/Team.h	113	rva0039DB31	parameter
+include/Common/Team.h	117	rva0039DD12	parameter
+include/Common/Team.h	393	rva0039ED9C	parameter
 include/Common/TunnelTracker.h	60	iterateContained	parameter
 include/Common/TunnelTracker.h	68	healObject	parameter
 include/Common/UnitRevivalEntry.h	25	getThingTemplate	return
@@ -243,8 +243,8 @@ include/GameClient/W3DScriptedModelDraw.h	166	vslot44	parameter
 include/GameClient/W3DScriptedModelDraw.h	169	vslot47	parameter
 include/GameClient/W3DScriptedModelDraw.h	183	setModelState	parameter
 include/GameClient/W3DShaderManager.h	111	createGaussianVector	parameter
-include/GameClient/W3DTerrainBackground.h	37	rva00113399	parameter
-include/GameClient/W3DTerrainBackground.h	38	rva00113C07	parameter
+include/GameClient/W3DTerrainBackground.h	39	rva00113399	parameter
+include/GameClient/W3DTerrainBackground.h	40	rva00113C07	parameter
 include/GameClient/Water.h	63	getEditableInstance	return
 include/GameClient/WaterRenderBox.h	29	rva0007E02A	return+parameter
 include/GameClient/WeatherSetting.h	23	getEditableInstance	return
