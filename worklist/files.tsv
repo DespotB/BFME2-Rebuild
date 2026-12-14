@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14T16:23:12Z revision=a1a5ab09c4 finished_files=988
+# measured_utc=2026-12-14T16:36:05Z revision=6d822ae746 finished_files=988
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
 src/Code/GameEngine/Source/Common/System/WatchdogThread.cpp	11	1	86	2	real	0
@@ -172,6 +172,7 @@ src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeGarrisonCo
 src/Code/Libraries/Source/Apt/AptValue.cpp	75	3	5285	4	real	0
 src/Code/GameEngine/Source/GameClient/Gui/Shell/Shell.cpp	29	3	893	3	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpClans.cpp	9	3	1134	3	real	0
+src/Code/Libraries/Source/WWVegas/WW3D2/statistics.cpp	36	3	1134	3	real	1
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DUtility.cpp	3	3	1495	3	none	0
 src/Code/GameEngine/Source/GameLogic/Object/WeaponEffects/MetaImpactNugget.cpp	5	3	1872	3	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/DozerAIUpdate.cpp	73	3	2705	3	real	0
@@ -186,7 +187,6 @@ src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDArmyUnitI
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticalNavy/AINavyUnitBattleShip.cpp	4	3	575	1	draft	0
 src/Code/GameEngine/Source/GameLogic/Object/Update/LargeGroupBonusUpdate.cpp	10	3	736	1	real	2
 src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/GiveUpgradeUpdate.cpp	16	3	801	1	real	1
-src/Code/Libraries/Source/WWVegas/WW3D2/statistics.cpp	36	3	1134	1	real	1
 src/Code/GameEngine/Source/GameLogic/Object/Behavior/AutoHealBehavior.cpp	16	3	1460	1	real	2
 src/Code/GameEngine/Source/GameLogic/Object/Update/BattlePlanUpdate.cpp	21	3	1618	1	real	2
 src/Code/GameEngine/Source/GameLogic/AI/TurretAI.cpp	73	3	1709	1	real	2
@@ -293,6 +293,7 @@ src/Code/GameEngine/Source/GameNetwork/GameSpy/BuddyDefs.cpp	15	6	4452	2	real	1
 src/Code/GameEngine/Source/GameLogic/Object/WeaponEffects/ProjectileNugget.cpp	9	6	1361	1	real	1
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/TargetlessTactics/AIFarmKillSquad.cpp	17	6	1417	1	real	0
 src/Code/Libraries/Source/debug/debug_except.cpp	22	6	1995	1	real	0
+src/Code/Libraries/Source/WWVegas/WW3D2/matinfo.cpp	25	6	2776	1	real	2
 src/Code/GameEngine/Source/Common/System/SaveGame/GameStateMap.cpp	8	6	2808	1	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Update/SlavedUpdate.cpp	21	6	3116	1	real	1
 src/Code/GameEngine/Source/GameNetwork/GameSpy/StagingRoomGameInfo.cpp	21	6	4481	1	real	2
@@ -317,7 +318,6 @@ src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOptions.cpp	28	7	7
 src/Code/GameEngine/Source/Common/RTS/playeraitype.cpp	8	7	617	1	real	0
 src/Code/Libraries/Source/assetmanager/assetmanager.cpp	12	7	673	1	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Behavior/SpawnBehavior.cpp	38	7	1900	1	real	5
-src/Code/Libraries/Source/WWVegas/WW3D2/matinfo.cpp	25	7	2799	1	real	3
 src/Code/Libraries/Source/WWVegas/WW3D2/render2d.cpp	28	7	11902	1	real	0
 src/Code/GameEngine/Source/GameClient/View.cpp	31	7	539	0	real	3
 src/Code/GameEngine/Source/Common/RTS/Science.cpp	23	7	591	0	real	1
@@ -502,7 +502,7 @@ src/Code/GameEngine/Source/GameClient/Gui/InGame/Tactical/AptInGameSpellBookInte
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Shadow/W3DShadowMapManager.cpp	32	22	6546	0	real	0
 src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	78	23	8363	21	real	2
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMessengerOnline.cpp	26	23	4766	7	real	1
-src/Code/Libraries/Source/WWVegas/WW3D2/render2dsentence.cpp	56	23	11364	3	real	0
+src/Code/Libraries/Source/WWVegas/WW3D2/render2dsentence.cpp	56	23	11364	4	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/Common/System/W3DRadar.cpp	41	23	9484	1	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDRegionDetailsTerritoryMovieClip.cpp	27	23	873	0	real	0
 src/fesl/source/blobservice.cpp	23	23	4095	0	none	0
@@ -592,7 +592,7 @@ src/Code/GameEngine/Source/GameLogic/Map/FireLogicSystem.cpp	68	50	8565	4	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Tactical/InGameHeroSelectInterface.cpp	54	50	7002	0	real	0
 src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	135	51	15125	5	real	32
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUD.cpp	73	51	7412	0	real	0
-src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	118	52	12469	5	real	3
+src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	118	52	12469	6	real	3
 src/Code/Libraries/Source/core/source/dirtysock/pc/dirtynetwin.c	52	52	9548	0	none	0
 src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/GiantBirdAIUpdate.cpp	115	53	15246	11	real	1
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/AutoResolve/LivingWorldAutoResolveBattle.cpp	58	54	5755	0	real	0
@@ -632,7 +632,7 @@ src/fesl/source/gamebrowser/gamebrowser.cpp	129	118	11189	0	real	0
 src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp	494	123	42535	2	real	1
 src/Code/Libraries/Source/core/source/proto/protossl.c	123	123	41517	0	none	0
 src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	313	176	66860	22	real	0
-src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	538	186	49369	54	real	7
+src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	538	181	47475	52	real	7
 src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	452	202	41183	152	real	5
 src/Code/GameEngine/Source/GameClient/System/FXParticleSystem.cpp	258	202	19129	5	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DScriptedModelDraw.cpp	309	220	59279	23	real	0
@@ -668,11 +668,11 @@ src/Code/GameEngineDevice/Source/Win32Device/GameClient/Win32DIKeyboard.cpp	7	2	
 src/Code/GameEngine/Source/GameLogic/Object/Behavior/BridgeTowerBehavior.cpp	10	2	124	0	real	2
 src/Code/GameEngine/Source/Common/System/xferhelp.cpp	26	2	204	0	none	2
 src/Code/Libraries/Source/subsystem/SubsystemInterface.cpp	16	2	320	0	real	2
+src/Code/GameEngine/Source/GameClient/Gui/GameWindowTransitions.cpp	46	2	349	0	real	2
 src/Code/GameEngine/Source/GameNetwork/GameSpy/Chat.cpp	8	2	719	0	real	2
 src/lua-4.0.1/Lua/llex.c	13	2	1805	0	real	2
 src/Code/GameEngine/Source/GameNetwork/GameSpy/GSConfig.cpp	7	2	2884	0	real	2
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/TargetlessTactics/AIReturnTheRingTactic.cpp	13	3	168	0	real	3
-src/Code/GameEngine/Source/GameClient/Gui/GameWindowTransitions.cpp	46	3	416	0	real	3
 src/Code/GameEngine/Source/GameLogic/Object/Update/BoredUpdate.cpp	7	3	519	0	real	3
 src/Code/Libraries/Source/WWVegas/WWMath/v3_rnd.cpp	17	4	190	0	real	4
 src/stlport-4.6/STLport-4.6/src/stdio_streambuf.cpp	8	4	287	0	draft	4

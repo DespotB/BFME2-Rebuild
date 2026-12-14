@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=a1a5ab09c4 left_out_written=66
+# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=6d822ae746 left_out_written=68
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -149,6 +149,7 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 2	owned:MATCH	0x00101CDA	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DRopeDraw.cpp	?setVolume@AudioEventInfo@@QAEXM@Z	src/Code/GameEngine/Source/Common/Audio/DynamicAudioEventInfo.cpp	none-found
 2	owned:MISSING	0x0010E87A	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DUtility.cpp	?Rva0010E87A_SetOpacity@@YA_NPAVRenderObjClass@@M@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTreeBuffer.cpp	none-found
 2	owned:MISSING	0x001171B0	src/Code/Libraries/Source/WWVegas/WW3D2/ww3d.cpp	?_Invalidate_Textures@WW3D@@SAXXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DDisplay.cpp	none-found
+2	owned:MISNAMED	0x00129D30	src/Code/Libraries/Source/WWVegas/WW3D2/statistics.cpp	?Get_Texture_Name@TextureAsset@@QBE?AVStringClass@@XZ	src/Code/Libraries/Source/WWVegas/WW3D2/matinfo.cpp	none-found
 2	owned:MISSING	0x0014CF5F	src/unk/O0014CD63.cpp	?GetAnim@AnimationAsset@@SAPAVHAnimClass@@PBD@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DMouse.cpp	none-found
 2	owned:MISSING	0x001532E1	src/Code/Libraries/Source/WWVegas/WW3D2/fxshaderparameterbinder.cpp	?Unregister_FX_Shader_Parameter_Source@@YAXPBD@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DVegetationBufferBase.cpp	none-found
 2	owned:MISSING	0x00153565	src/Code/Libraries/Source/WWVegas/WW3D2/fxshaderparameterbinder.cpp	?Register_FX_Shader_Parameter_Source@@YAXPBDPAVFXShaderParameterSourceNamespace@@@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DVegetationBufferBase.cpp	none-found
@@ -500,6 +501,7 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x0014C470	src/Code/Libraries/Source/WWVegas/WW3D2/mesh.cpp	?RecolorHouseColor@MeshClass@@UAEXABVRecolorColor@@PBD@Z	src/Code/Libraries/Source/WWVegas/WW3D2/mesh.cpp	none-found
 1	owned:MISSING	0x00151744	src/Code/Libraries/Source/WWVegas/WW3D2/fxshaderasset.cpp	?Unload@Impl@FXShaderAsset@@QAEXXZ	src/Code/Libraries/Source/WWVegas/WW3D2/fxshaderasset.cpp	none-found
 1	owned:MISSING	0x00153F08	src/Code/Libraries/Source/WWVegas/WW3D2/fxshaderparameterbinder.cpp	?Init@FXShaderParameterBinder@@QAEXPAUID3DXEffect@@@Z	src/Code/Libraries/Source/WWVegas/WW3D2/fxshaderparameterbinder.cpp	none-found
+1	owned:MISSING	0x00157FF0	src/Code/Libraries/Source/WWVegas/WW3D2/render2dsentence.cpp	?Store_Thai_GDI_Glyph@FontCharsClass@@AAEPBUFontCharsClassCharDataStruct@@G@Z	src/Code/Libraries/Source/WWVegas/WW3D2/render2dsentence.cpp	none-found
 1	owned:MISSING	0x00159700	src/Code/Libraries/Source/WWVegas/WW3D2/render2dsentence.cpp	?Build_Sentence_Not_Centered@Render2DSentenceClass@@QAE?AVVector2@@PBGPAH1_N@Z	src/Code/Libraries/Source/WWVegas/WW3D2/render2dsentence.cpp	none-found
 1	owned:MISSING	0x0015B8C0	src/Code/Libraries/Source/WWVegas/WW3D2/meshmatdesc.cpp	?rva0015B8C0@MeshMatDescClass@@QAEXXZ	src/Code/Libraries/Source/WWVegas/WW3D2/meshmdl.cpp	none-found
 1	owned:MISSING	0x0015CAE0	src/Code/Libraries/Source/WWVegas/WW3D2/meshmatdesc.cpp	?Compute_Ram_Size@MeshMatDescClass@@QAEHXZ	src/unk/G00188030.cpp	none-found
@@ -837,14 +839,12 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x00344EB2	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?rva00344EB2Gate@@YA_NPAVObject@@PAVThing@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp	none-found
 1	owned:MISSING	0x00344F57	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?onEnter@AIAttackMeleeHordeWaitState@@UAE?AW4StateReturnType@@XZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	none-found
 1	owned:MISSING	0x00348356	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?updateInternal@AIAttackApproachTargetState@@IAE?AW4StateReturnType@@XZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	none-found
-1	owned:MISSING	0x003492BD	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?update@AIAttackMeleeHordeWaitState@@UAE?AW4StateReturnType@@XZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	none-found
 1	owned:MISSING	0x0034939E	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?updateInternal@AIAttackPursueTargetState@@IAE?AW4StateReturnType@@XZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	none-found
 1	owned:MISSING	0x0034A570	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?updateInternal@AIAttackPositionAimAtTargetState@@QAE?AW4StateReturnType@@_N@Z	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	none-found
 1	owned:MATCH	0x0034B167	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?isGuardIdle@AIAttackAreaState@@UBE_NXZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	none-found
 1	owned:MATCH	0x0034B167	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?isGuardIdle@AIAttackSquadState@@UBE_NXZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	none-found
 1	owned:MATCH	0x0034B167	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?isGuardIdle@AIHuntState@@UBE_NXZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	none-found
 1	owned:MISSING	0x0034B1E9	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?createAttackMachine@AIAttackState@@IAEXPAVObject@@@Z	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	none-found
-1	owned:MISSING	0x0034B502	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?onEnter@AIAttackState@@UAE?AW4StateReturnType@@XZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	none-found
 1	owned:MISSING	0x0034B889	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?onExit@AIAttackState@@UAEXW4StateExitType@@@Z	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	none-found
 1	owned:MISSING	0x0034C7BD	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?onEnter@AIMoveToState@@UAE?AW4StateReturnType@@XZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	none-found
 1	owned:MISSING	0x0034E5B5	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?update@AIFollowPathAsTeamState@@UAE?AW4StateReturnType@@XZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	none-found
@@ -922,6 +922,7 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x0039585A	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	?mapLoadPostProcess@CastleBehavior@@UAEXPBVDict@@@Z	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	none-found
 1	owned:MISSING	0x00396311	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	?buildCastleStructure@CastleBehavior@@QAEPAVObject@@PAVBuildListInfo@@_N@Z	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	none-found
 1	owned:MISSING	0x00397E50	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	?clearPackedList@CastleBehavior@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	none-found
+1	owned:MISSING	0x00397FEB	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	?buildOnFoundation@CastleBehavior@@SAPAVObject@@W4ObjectID@@0PBVThingTemplate@@_N@Z	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	none-found
 1	owned:MISSING	0x00398E4A	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	?rva00398E4A@CastleBehavior@@QAEXPAVDamageInfo@@@Z	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	none-found
 1	owned:MISSING	0x0039A027	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	??0CastleBehaviorModuleData@@QAE@XZ	src/unk/G0024A7B0.cpp	none-found
 1	owned:MISSING	0x0039C2B5	src/Code/GameEngine/Source/Common/RTS/ScoreKeeper.cpp	??1ScoreKeeper@@UAE@XZ	src/Code/GameEngine/Source/Common/RTS/ScoreKeeper.cpp	none-found

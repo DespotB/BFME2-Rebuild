@@ -173,6 +173,7 @@ referrers	state	rva	file	symbol	first_referrer
 2	owned:MISSING	0x00559FAC	src/Code/GameEngine/Source/Common/RTS/MpGameRules.cpp	?GetDefaults@MpGameRules@@SAXHPAX@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpGameRules.cpp
 2	owned:MISSING	0x00032A20	src/unk/O00030D10.cpp	?GetUsableSize@GeneralAllocator@Allocator@EA@@QAEIPBX@Z	src/Code/GameEngine/Source/Common/System/GameMemory.cpp
 2	owned:MISSING	0x0017FC7C	src/unk/O0017FAFB.cpp	?Get_HTree@@YAPAVHTreeClass@@PBD@Z	src/Code/Libraries/Source/WWVegas/WW3D2/animobj.cpp
+2	owned:MISNAMED	0x00129D30	src/Code/Libraries/Source/WWVegas/WW3D2/statistics.cpp	?Get_Texture_Name@TextureAsset@@QBE?AVStringClass@@XZ	src/Code/Libraries/Source/WWVegas/WW3D2/matinfo.cpp
 2	owned:MISSING	0x0035D20C	src/Code/GameEngine/Source/GameClient/Gui/Transitions/SoundFadeTransition.cpp	?LookupFocusChannelVolume@@YAMH@Z	src/Code/GameEngine/Source/GameClient/Gui/Transitions/SoundFadeTransition.cpp
 2	owned:MISSING	0x004ED6D2	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/AITactic.cpp	?NotifyTeamCreated@AITactic@@QAEXPAVTeam@@@Z	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/AITacticsGenerator.cpp
 2	owned:MISSING	0x0057F5ED	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpClans.cpp	?OnGameInfoChange@AptMpClans@@QAEXXZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpClans.cpp
@@ -843,6 +844,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x003B8C06	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldCampaignManager.cpp	?StartNewCampaign@LivingWorldCampaignManager@@QAEXH@Z	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldCampaignManager.cpp
 1	owned:MISSING	0x005BD82E	src/Code/GameEngine/Source/GameNetwork/GameSpy/MainMenuUtils.cpp	?StartPatchCheck@@YAXXZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineShell.cpp
 1	owned:MISSING	0x0015D5B0	src/Code/Libraries/Source/WWVegas/WW3D2/meshmatdesc.cpp	?Store_Pass0_State@MeshMatDescClass@@QAEX_N@Z	src/unk/G00199FA5.cpp
+1	owned:MISSING	0x00157FF0	src/Code/Libraries/Source/WWVegas/WW3D2/render2dsentence.cpp	?Store_Thai_GDI_Glyph@FontCharsClass@@AAEPBUFontCharsClassCharDataStruct@@G@Z	src/Code/Libraries/Source/WWVegas/WW3D2/render2dsentence.cpp
 1	owned:MISSING	0x003EF08B	src/Code/GameEngine/Source/GameClient/LivingWorld/LivingWorldRegionEffectsManager.cpp	?SyncRegion@LivingWorldRegionEffectsManager@@QAEXH@Z	src/Code/GameEngine/Source/GameClient/LivingWorld/LivingWorldRegionEffectsManager.cpp
 1	owned:MISSING	0x000FF8FA	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Water/W3DWaterTracks.cpp	?TestWaterUpdate@@YAXXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Water/W3DWaterTracks.cpp
 1	owned:MISSING	0x006C5EF0	src/Code/Libraries/Source/profile/profile_highlevel.cpp	?ThreadSafeSetFlag@ProfileFastCS@@AAEXXZ	src/Code/Libraries/Source/profile/profile_highlevel.cpp
@@ -924,6 +926,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x00396311	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	?buildCastleStructure@CastleBehavior@@QAEPAVObject@@PAVBuildListInfo@@_N@Z	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp
 1	owned:MISSING	0x0049BBB3	src/unk/O0049B750.cpp	?buildFieldParse@AttributeModifierAuraUpdateModuleData@@SAXAAVMultiIniFieldParse@@@Z	src/unk/G0024E36B.cpp
 1	owned:MISSING	0x003952D8	src/Code/GameEngine/Source/Common/System/BuildAssistant.cpp	?buildObjectNow@BuildAssistant@@UAEPAVObject@@PAV2@PBVThingTemplate@@PBVCoord3D@@MPAVPlayer@@@Z	src/Code/GameEngine/Source/Common/System/BuildAssistant.cpp
+1	owned:MISSING	0x00397FEB	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	?buildOnFoundation@CastleBehavior@@SAPAVObject@@W4ObjectID@@0PBVThingTemplate@@_N@Z	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp
 1	owned:MISSING	0x000F2963	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Shadow/W3DVolumetricShadow.cpp	?buildPolygonNeighbors@W3DShadowGeometryMesh@@QAEXXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Shadow/W3DVolumetricShadow.cpp
 1	owned:MISSING	0x000F28C3	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Shadow/W3DVolumetricShadow.cpp	?buildPolygonNormals@W3DShadowGeometryMesh@@QAEXXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Shadow/W3DVolumetricShadow.cpp
 1	owned:MISSING	0x0004FAFF	src/Code/GameEngineDevice/Source/W3DDevice/Common/System/W3DRadar.cpp	?buildTerrainTexture@W3DRadar@@IAEXPAVTerrainLogic@@@Z	src/Code/GameEngineDevice/Source/W3DDevice/Common/System/W3DRadar.cpp
@@ -1147,7 +1150,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x00298517	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?onDie@Object@@QAEXPAVDamageInfo@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Body/InactiveBody.cpp
 1	owned:MISSING	0x00344F57	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?onEnter@AIAttackMeleeHordeWaitState@@UAE?AW4StateReturnType@@XZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
 1	owned:MISSING	0x00351951	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?onEnter@AIAttackSquadState@@UAE?AW4StateReturnType@@XZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
-1	owned:MISSING	0x0034B502	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?onEnter@AIAttackState@@UAE?AW4StateReturnType@@XZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
+1	owned:MATCH	0x0034B502	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?onEnter@AIAttackState@@UAE?AW4StateReturnType@@XZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
 1	owned:MISSING	0x00344598	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?onEnter@AICowerState@@UAE?AW4StateReturnType@@XZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
 1	owned:MISSING	0x0034ED7B	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?onEnter@AIFollowWaypointPathState@@UAE?AW4StateReturnType@@XZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
 1	owned:MISSING	0x003699CA	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/GiantBirdAIUpdate.cpp	?onEnter@AIGiantBirdAttackState@@UAE?AW4StateReturnType@@XZ	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/GiantBirdAIUpdate.cpp
@@ -1581,7 +1584,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x0073D810	src/Code/Libraries/Source/shroudmanager/shroudmanager_impl.cpp	?undoRevealMapForPlayerPermanently@ShroudManager@@QAEXH@Z	src/Code/Libraries/Source/shroudmanager/shroudmanager_data.cpp
 1	owned:MISSING	0x0033F504	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?unknownQuery15@AIAttackSquadState@@UBE_NXZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
 1	owned:MISSING	0x006D0D70	src/Code/Libraries/Source/Apt/AptLoad.cpp	?unload@AptNamedList@@QAEXABVEAStringC@@@Z	src/Code/Libraries/Source/Apt/Apt.cpp
-1	owned:MISSING	0x003492BD	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?update@AIAttackMeleeHordeWaitState@@UAE?AW4StateReturnType@@XZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
+1	owned:MATCH	0x003492BD	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?update@AIAttackMeleeHordeWaitState@@UAE?AW4StateReturnType@@XZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
 1	owned:MISSING	0x003519F3	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?update@AIAttackSquadState@@UAE?AW4StateReturnType@@XZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
 1	owned:MISSING	0x005AD5DD	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/TargetlessTactics/AIFarmKillSquad.cpp	?update@AIFarmKillSquad@@UAEXXZ	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/TargetlessTactics/AIFarmKillSquad.cpp
 1	owned:MISSING	0x005AA1EA	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/OffensiveTactics/AIFlankAttackTactic.cpp	?update@AIFlankAttackTactic@@UAEXXZ	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/OffensiveTactics/AIFlankAttackTactic.cpp
