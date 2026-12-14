@@ -70,7 +70,7 @@ referrers	state	rva	file	symbol	first_referrer
 4	owned:MISSING	0x004649F8	src/Code/GameEngine/Source/GameLogic/Object/Contain/OpenContain.cpp	??0OpenContain@@QAE@PAVThing@@PBVModuleData@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/CaveContain.cpp
 4	owned:MISSING	0x0001C220	src/stlport-4.6/STLport-4.6/src/ios.cpp	??1ios_base@_STL@@UAE@XZ	src/stlport-4.6/STLport-4.6/src/fstream.cpp
 4	owned:MISSING	0x0061EF90	src/unk/G0061ED80.cpp	?Add_Prototype@@YAXPAX@Z	src/Code/Libraries/Source/WWVegas/WW3D2/fxshaderasset.cpp
-4	owned:MISSING	0x002FCFCF	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	?AdjustDestination@Pathfinder@@QAE_NPAVObject@@ABVLocomotorSet@@PAVCoord3D@@PBV4@@Z	src/Code/GameEngine/Source/GameLogic/AI/AIGuard.cpp
+4	owned:MATCH	0x002FCFCF	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	?AdjustDestination@Pathfinder@@QAE_NPAVObject@@ABVLocomotorSet@@PAVCoord3D@@PBV4@@Z	src/Code/GameEngine/Source/GameLogic/AI/AIGuard.cpp
 4	owned:MISSING	0x006BEB80	src/Code/Libraries/Source/geometry/Geometry.cpp	?CollidesWith@GeometryInfo@@QBE_NABVCoord3D@@MABV1@0M@Z	src/Code/GameEngine/Source/GameLogic/Object/GhostObject.cpp
 4	owned:MISSING	0x00362255	src/Code/GameEngine/Source/GameLogic/System/ObjectFilter.cpp	?DoXfer@ObjectFilter@@QAEXPAVXfer@@@Z	src/Code/GameEngine/Source/GameLogic/Map/TerrainLogic.cpp
 4	owned:MISSING	0x00548C59	src/unk/O00548B70.cpp	?GSMessageBoxOk@@YAXVUnicodeString@@0P6AXXZ@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineCustomMatch.cpp
@@ -112,7 +112,7 @@ referrers	state	rva	file	symbol	first_referrer
 3	owned:MISSING	0x006D1F80	src/Code/Libraries/Source/Apt/AptLoad.cpp	?Load@AptLinker@@QAEXABVEAStringC@@V2@@Z	src/Code/Libraries/Source/Apt/Apt.cpp
 3	owned:MISSING	0x0061EE20	src/unk/G0061ED80.cpp	?LoadNow@AssetFactoryBase@@UAEXXZ	src/Code/Libraries/Source/WWVegas/WW3D2/fxshaderasset.cpp
 3	owned:MISSING	0x00440BDF	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpGameSetup.cpp	?OnHostStartGame@AptMpGameSetup@@QAE_N_N@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp
-3	owned:MISSING	0x002F4B33	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	?QuickDoesPathExistToStructure@Pathfinder@@QAE_NPAVObject@@PBVCoord3D@@0H@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeGarrisonContain.cpp
+3	owned:MATCH	0x002F4B33	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	?QuickDoesPathExistToStructure@Pathfinder@@QAE_NPAVObject@@PBVCoord3D@@0H@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeGarrisonContain.cpp
 3	owned:MISSING	0x00191C10	src/unk/O00191140.cpp	?Render@SegLineRendererClass@@QAEXAAVRenderInfoClass@@ABVMatrix3D@@IPAVVector3@@ABVSphereClass@@PAVVector4@@@Z	src/Code/Libraries/Source/WWVegas/WW3D2/part_buf.cpp
 3	owned:MISSING	0x003393DF	src/Code/GameEngine/Source/Common/INI/inihelp.cpp	?Rva003393DFParse@@YAXPAVINI@@PAX1PBX@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/StealthUpdate.cpp
 3	owned:MISSING	0x0055AED6	src/unk/O0055AFBF.cpp	?Rva0055AED6@AIBuildable@@UAEXPAVXfer@@PAX@Z	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AIUnitBuilder/AIBuildableUnit.cpp
@@ -200,7 +200,7 @@ referrers	state	rva	file	symbol	first_referrer
 2	owned:MISSING	0x00225C12	src/unk/O00225AD5.cpp	?_bfme_updateClientSubsystems@GameEngine@@UAEXXZ	src/Code/GameEngineDevice/Source/Win32Device/Common/Win32GameEngine.cpp
 2	owned:MISSING	0x0022634F	src/Code/GameEngine/Source/Common/GameEngine.cpp	?_bfme_updateNetworkAndLogic@GameEngine@@UAEXH@Z	src/Code/GameEngineDevice/Source/Win32Device/Common/Win32GameEngine.cpp
 2	owned:MISSING	0x0009A8D3	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Shadow/W3DShadow.cpp	?addShadow@W3DShadowManager@@QAEPAVShadow@@PAVRenderObjClass@@PAUShadowTypeInfo@2@PAVDrawable@@@Z	src/Code/Libraries/Source/WWVegas/WWMath/matrix3.cpp
-2	owned:MISSING	0x002F287A	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	?adjustToPossibleDestination@Pathfinder@@QAE_NPAVObject@@ABVLocomotorSet@@PAVCoord3D@@@Z	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp
+2	owned:MATCH	0x002F287A	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	?adjustToPossibleDestination@Pathfinder@@QAE_NPAVObject@@ABVLocomotorSet@@PAVCoord3D@@@Z	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp
 2	owned:MISSING	0x00352F9D	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?aiAttackFollowWaypointPathAsTeam@AICommandInterface@@QAEXPBVWaypoint@@HW4CommandSourceType@@@Z	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp
 2	owned:MISSING	0x00471FFA	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp	?attackTargetNow@HordeContain@@UAEXPAVObject@@H@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/AODHordeContain.cpp
 2	owned:MISSING	0x004756C9	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp	?backAwaySomeMembersFrom@HordeContain@@UAEXPAVObject@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/AODHordeContain.cpp
@@ -529,7 +529,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x00366AE3	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_path.cpp	?AddWallConnectCell@PathfindLayer@@QAEXPBUICoord2D@@@Z	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_classify.cpp
 1	owned:MISSING	0x00148180	src/Code/Libraries/Source/WWVegas/WW3D2/dx8renderer.cpp	?Add_Mesh@DX8RigidFVFCategoryContainer@@UAEXPAVMeshModelClass@@@Z	src/Code/Libraries/Source/WWVegas/WW3D2/dx8renderer.cpp
 1	owned:MISSING	0x002EE4DE	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	?AdjustFlingDestination@Pathfinder@@QAEXPAVObject@@PBVCoord3D@@PAV3@@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/PhysicsUpdate.cpp
-1	owned:MISSING	0x002F3BB3	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	?AdjustTargetDestination@Pathfinder@@QAE_NPAVObject@@HHHPBVCoord3D@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Weapon.cpp
+1	owned:MATCH	0x002F3BB3	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	?AdjustTargetDestination@Pathfinder@@QAE_NPAVObject@@HHHPBVCoord3D@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Weapon.cpp
 1	owned:MISSING	0x00162BB0	src/Code/Libraries/Source/WWVegas/WW3D2/htree.cpp	?Anim_Update@HTreeClass@@QAEXABVMatrix3D@@PAVHAnimClass@@M@Z	src/Code/Libraries/Source/WWVegas/WW3D2/animobj.cpp
 1	owned:MISSING	0x00163A80	src/Code/Libraries/Source/WWVegas/WW3D2/htree.cpp	?Anim_Update@HTreeClass@@QAEXABVMatrix3D@@PAVHRawAnimClass@@M@Z	src/Code/Libraries/Source/WWVegas/WW3D2/animobj.cpp
 1	owned:MATCH	0x00184AD0	src/Code/Libraries/Source/WWVegas/WW3D2/mapper.cpp	?Apply@ClassicEnvironmentMapperClass@@UAEXH@Z	src/unk/G0013C5D0.cpp
@@ -995,7 +995,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x003B89C9	src/Code/GameEngine/Source/GameLogic/ScriptEngine/Scripts.cpp	?doTakeGroup@ScriptList@@QAEXPAV1@PAPAUScriptGroupLink@@1@Z	src/Code/GameEngine/Source/GameLogic/ScriptEngine/Scripts.cpp
 1	owned:MISSING	0x001149EB	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTerrainBackground.cpp	?doTesselatedUpdate@W3DTerrainBackground@@QAEXABUIRegion2D@@PAVWorldHeightMap@@_N@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTerrainBackground.cpp
 1	owned:MISSING	0x000992B0	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DMouse.cpp	?draw@W3DMouse@@UAEXXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DMouse.cpp
-1	owned:MISSING	0x002796D9	src/Code/GameEngine/Source/GameClient/Drawable.cpp	?drawIconLayer@Drawable@@QAEXH@Z	src/Code/GameEngine/Source/GameClient/GameClient.cpp
+1	owned:MATCH	0x002796D9	src/Code/GameEngine/Source/GameClient/Drawable.cpp	?drawIconLayer@Drawable@@QAEXH@Z	src/Code/GameEngine/Source/GameClient/GameClient.cpp
 1	owned:MISSING	0x00278DFE	src/Code/GameEngine/Source/GameClient/Drawable.cpp	?drawIconUI@Drawable@@QAEXXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DView.cpp
 1	owned:MISSING	0x0004A1B8	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DDisplay.cpp	?drawSkirmishAIStats@W3DDisplay@@QAEXXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DDisplay.cpp
 1	owned:MISSING	0x002ADD75	src/Code/GameEngine/Source/Common/RTS/Player.cpp	?equalFilterNameLists@@YAHPBV?$vector@VAsciiString@@V?$allocator@VAsciiString@@@_STL@@@_STL@@0@Z	src/Code/GameEngine/Source/GameLogic/System/ObjectFilter.cpp
@@ -1242,10 +1242,10 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x00045213	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DDisplay.cpp	?rva00045213@W3DDisplay@@AAEXPADI@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DDisplay.cpp
 1	owned:MISSING	0x00047BC0	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DDisplay.cpp	?rva00047BC0@W3DDisplay@@AAEXPADIIPBD@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DDisplay.cpp
 1	owned:MISSING	0x00063082	src/Code/GameEngineDevice/Source/W3DDevice/GameLogic/W3DTerrainLogic.cpp	?rva00063082@W3DTerrainLogic@@UBE_NPBVCoord3D@@@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameLogic/W3DTerrainLogic.cpp
-1	owned:MISSING	0x00067225	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	?rva00067225@BaseHeightMapRenderObjClass@@QAEEMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameLogic/W3DTerrainLogic.cpp
+1	owned:MATCH	0x00067225	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	?rva00067225@BaseHeightMapRenderObjClass@@QAEEMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameLogic/W3DTerrainLogic.cpp
 1	owned:MISSING	0x00067298	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	?rva00067298@BaseHeightMapRenderObjClass@@QAE_NMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameLogic/W3DTerrainLogic.cpp
-1	owned:MISSING	0x0006730B	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	?rva0006730B@BaseHeightMapRenderObjClass@@QAEEMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameLogic/W3DTerrainLogic.cpp
-1	owned:MISSING	0x000677CA	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	?rva000677CA@Rva000677CAHost@@QAE_NHHM@Z	src/unk/G0006DC8E.cpp
+1	owned:MATCH	0x0006730B	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	?rva0006730B@BaseHeightMapRenderObjClass@@QAEEMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameLogic/W3DTerrainLogic.cpp
+1	owned:MATCH	0x000677CA	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	?rva000677CA@Rva000677CAHost@@QAE_NHHM@Z	src/unk/G0006DC8E.cpp
 1	owned:MISSING	0x0006ABE7	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	?rva0006ABE7@BaseHeightMapRenderObjClass@@QAEXVAsciiString@@_N@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/WorldHeightMap.cpp
 1	owned:MISSING	0x0006ACBD	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	?rva0006ACBD@BaseHeightMapRenderObjClass@@QAEXVAsciiString@@@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/WorldHeightMap.cpp
 1	owned:MISSING	0x0006B187	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	?rva0006B187@BaseHeightMapRenderObjClass@@QAEEMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameLogic/W3DTerrainLogic.cpp
@@ -1320,7 +1320,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x002D96D3	src/Code/GameEngine/Source/Common/Audio/AudioEventRTS.cpp	?rva002D96D3@AudioEventRTS@@QAEXABUOpaqueRefElement4@@@Z	src/Code/GameEngine/Source/Common/Audio/AudioEventRTS.cpp
 1	owned:MISSING	0x002DD282	src/Code/GameEngine/Source/Common/System/SaveGame/GameState.cpp	?rva002DD282@GameState@@QAE?AVUnicodeString@@H@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptSaveLoad.cpp
 1	owned:MISSING	0x002E3AA8	src/Code/GameEngine/Source/GameLogic/Map/PolygonTrigger.cpp	?rva002E3AA8@PolygonTrigger@@QAE_NPBVCoord3D@@0PAV2@_N@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DRopeDraw.cpp
-1	owned:MISSING	0x002E9442	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	?rva002E9442@Pathfinder@@QAE_NABVVector3@@0PAV2@@Z	src/Code/GameEngine/Source/GameLogic/Map/TerrainLogic.cpp
+1	owned:MATCH	0x002E9442	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	?rva002E9442@Pathfinder@@QAE_NABVVector3@@0PAV2@@Z	src/Code/GameEngine/Source/GameLogic/Map/TerrainLogic.cpp
 1	owned:MISSING	0x002FF8DD	src/Code/GameEngine/Source/GameLogic/AI/ai.cpp	?rva002FF8DD@AI@@QAEPAVObject@@PBVPolygonTrigger@@PAV2@PBVAttackPriorityInfo@@@Z	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
 1	owned:MISSING	0x0030B72C	src/Code/GameEngine/Source/Common/AreaPolygon.cpp	?rva0030B72C@AreaPolygonBase@@QBE?AURva0030B72CPoint@@XZ	src/Code/GameEngine/Source/GameLogic/Map/PolygonTrigger.cpp
 1	owned:MISSING	0x00318EC0	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldArmy.cpp	?rva00318EC0@LivingWorldArmy@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldArmy.cpp

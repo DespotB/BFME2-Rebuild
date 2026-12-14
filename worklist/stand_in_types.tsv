@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14T09:07:42Z revision=abb7f1e4fe012c6b2110deffb692a93bf1b1f906
+# measured_utc=2026-12-14T09:43:05Z revision=c20577ecad066dd4cbf3642dcbbe7bbfaf26948b
 header	line	function	void_pointer_in
 include/Apt/AptActionInterpreter.h	92	rva006FD300	return
 include/Apt/AptActionInterpreter.h	103	PrepareForExecution	return
@@ -184,9 +184,9 @@ include/GameClient/AptStrategicPlayerStatus.h	43	AptStrategicPlayerStatus	parame
 include/GameClient/AptWindowLayout.h	17	runUpdate	parameter
 include/GameClient/AptWindowLayout.h	18	runShutdown	parameter
 include/GameClient/ArmyDetailsPanel.h	63	Rva005E3E8A	parameter
-include/GameClient/BaseHeightMapRenderObjClass.h	77	vslot134	parameter
-include/GameClient/BaseHeightMapRenderObjClass.h	83	vslot140	parameter
-include/GameClient/BaseHeightMapRenderObjClass.h	84	vslot141	parameter
+include/GameClient/BaseHeightMapRenderObjClass.h	81	vslot134	parameter
+include/GameClient/BaseHeightMapRenderObjClass.h	87	vslot140	parameter
+include/GameClient/BaseHeightMapRenderObjClass.h	88	vslot141	parameter
 include/GameClient/BfmeAptGameWindow.h	40	_bfme_AptGameWindow	parameter
 include/GameClient/BfmeQuickMatchScreenBase.h	12	runInit	parameter
 include/GameClient/BfmeQuickMatchScreenBase.h	14	runUpdate	parameter
@@ -206,9 +206,9 @@ include/GameClient/DrawModule.h	120	vslot44	parameter
 include/GameClient/DrawModule.h	123	vslot47	parameter
 include/GameClient/DrawModule.h	147	vslot26	parameter
 include/GameClient/DrawModule.h	180	vslot59	parameter
-include/GameClient/Drawable.h	246	rva00272414	parameter
-include/GameClient/Drawable.h	381	rva0027295B	parameter
-include/GameClient/Drawable.h	384	rva00273648	parameter
+include/GameClient/Drawable.h	260	rva00272414	parameter
+include/GameClient/Drawable.h	395	rva0027295B	parameter
+include/GameClient/Drawable.h	398	rva00273648	parameter
 include/GameClient/FontLibrary.h	105	rva002186A6	return
 include/GameClient/GameClient.h	102	rva002391AA	parameter
 include/GameClient/GameClient.h	103	rva00238EBF	parameter
@@ -253,12 +253,11 @@ include/GameClient/WindowLayout.h	19	runUpdate	parameter
 include/GameClient/WindowLayout.h	20	runShutdown	parameter
 include/GameLogic/AIDock.h	42	ableToAdvance	parameter
 include/GameLogic/AIGuardRetaliate.h	63	shouldAttackAggressor	parameter
-include/GameLogic/AIPathfind.h	340	getObstacleID	return
-include/GameLogic/AIPathfind.h	350	AddPortal	parameter
-include/GameLogic/AIPathfind.h	374	GetCellType	parameter
-include/GameLogic/AIPathfind.h	400	IsLinePassableForOptimize	parameter
-include/GameLogic/AIPathfind.h	401	IsHordeMeleeLinePassable	parameter
-include/GameLogic/AIPathfind.h	421	AdjustHordeMeleeDestination	parameter
+include/GameLogic/AIPathfind.h	395	getObstacleID	return
+include/GameLogic/AIPathfind.h	405	AddPortal	parameter
+include/GameLogic/AIPathfind.h	429	GetCellType	parameter
+include/GameLogic/AIPathfind.h	455	IsLinePassableForOptimize	parameter
+include/GameLogic/AIPathfind.h	456	IsHordeMeleeLinePassable	parameter
 include/GameLogic/AutoResolveArmorEntry.h	16	Rva00427294Parse	parameter
 include/GameLogic/CarryoverUnit.h	20	GetThingTemplate	return
 include/GameLogic/CreateAHeroManager.h	71	GetBling	return
