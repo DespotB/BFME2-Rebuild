@@ -1,4 +1,4 @@
-# measured_utc=2026-12-13 revision=44057e44af4bdb25e7b689eb0e0520ce3c9ca826 body_checked_against=2e4174beef left_out_written=53
+# measured_utc=2026-12-13 revision=44057e44af4bdb25e7b689eb0e0520ce3c9ca826 body_checked_against=e6f072dca4 left_out_written=54
 referrers	state	rva	file	symbol	first_referrer	body_check
 34	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -457,7 +457,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x000E65B1	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DVegetationBufferBase.cpp	?rva000E65B1@W3DVegetationBufferBase@@QAEXXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTreeBuffer.cpp	none-found
 1	owned:MISSING	0x000E67E3	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DVegetationBufferBase.cpp	?ResolveBindings@VegetationFXShaderParameterSourceNamespace@@UAEXPBD0PAVFXShaderParameterBinder@@@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DVegetationBufferBase.cpp	none-found
 1	owned:MISSING	0x000E8C2D	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DShrubBuffer.cpp	?startMorph@W3DShrubBuffer@@QAEXHH@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DShrubBuffer.cpp	none-found
-1	owned:MISSING	0x000EB0E6	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTreeBuffer.cpp	?rva000EB0E6@W3DTreeBuffer@@QAEXH@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTreeBuffer.cpp	none-found
 1	owned:MISSING	0x000ECA4D	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTreeBuffer.cpp	?startMorph@W3DTreeBuffer@@QAEXHH@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTreeBuffer.cpp	none-found
 1	owned:MISSING	0x000EFA4E	src/unk/G000EF7B8.cpp	?initialize@ShadowBase@@QAEXXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Shadow/W3DProjectedShadow.cpp	none-found
 1	owned:MISSING	0x000EFDBB	src/unk/O000EFB68.cpp	?addSilhouetteIndices@W3DVolumetricShadow@@IAEXHFF@Z	src/unk/O000F0F98.cpp	none-found
