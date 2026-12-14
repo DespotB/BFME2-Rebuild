@@ -1,4 +1,4 @@
-# measured_utc=2026-12-13T22:15:04Z revision=f6273a520c0495ede208ccd317f2c3613ba1c661
+# measured_utc=2026-12-14T01:55:51Z revision=2e4174beef9f5d6557aa91caab4420c72b81cbc3
 header	line	function	void_pointer_in
 include/Apt/AptActionInterpreter.h	92	rva006FD300	return
 include/Apt/AptActionInterpreter.h	103	PrepareForExecution	return
@@ -184,14 +184,16 @@ include/GameClient/AptStrategicPlayerStatus.h	43	AptStrategicPlayerStatus	parame
 include/GameClient/AptWindowLayout.h	17	runUpdate	parameter
 include/GameClient/AptWindowLayout.h	18	runShutdown	parameter
 include/GameClient/ArmyDetailsPanel.h	63	Rva005E3E8A	parameter
-include/GameClient/BaseHeightMapRenderObjClass.h	76	vslot134	parameter
-include/GameClient/BaseHeightMapRenderObjClass.h	82	vslot140	parameter
-include/GameClient/BaseHeightMapRenderObjClass.h	83	vslot141	parameter
+include/GameClient/BaseHeightMapRenderObjClass.h	77	vslot134	parameter
+include/GameClient/BaseHeightMapRenderObjClass.h	83	vslot140	parameter
+include/GameClient/BaseHeightMapRenderObjClass.h	84	vslot141	parameter
 include/GameClient/BfmeAptGameWindow.h	40	_bfme_AptGameWindow	parameter
 include/GameClient/BfmeQuickMatchScreenBase.h	12	runInit	parameter
 include/GameClient/BfmeQuickMatchScreenBase.h	14	runUpdate	parameter
 include/GameClient/BfmeQuickMatchScreenBase.h	15	runShutdown	parameter
 include/GameClient/BfmeQuickMatchScreenBase.h	30	bfmeAttach	parameter
+include/GameClient/BuildQueueDetailsMovieClip.h	31	OnBackButtonRollOver	parameter
+include/GameClient/BuildQueueDetailsMovieClip.h	32	OnBackButtonRollOut	parameter
 include/GameClient/CommandSet.h	20	parseCommandButton	parameter
 include/GameClient/ControlBar.h	157	switchToContext	parameter
 include/GameClient/ControlBar.h	216	rva004C1B60	parameter
@@ -205,8 +207,8 @@ include/GameClient/DrawModule.h	123	vslot47	parameter
 include/GameClient/DrawModule.h	147	vslot26	parameter
 include/GameClient/DrawModule.h	180	vslot59	parameter
 include/GameClient/Drawable.h	246	rva00272414	parameter
-include/GameClient/Drawable.h	380	rva0027295B	parameter
-include/GameClient/Drawable.h	383	rva00273648	parameter
+include/GameClient/Drawable.h	381	rva0027295B	parameter
+include/GameClient/Drawable.h	384	rva00273648	parameter
 include/GameClient/FontLibrary.h	105	rva002186A6	return
 include/GameClient/GameClient.h	102	rva002391AA	parameter
 include/GameClient/GameClient.h	103	rva00238EBF	parameter
@@ -278,8 +280,8 @@ include/GameLogic/LivingWorldRegion.h	127	rva003F0F48	parameter
 include/GameLogic/LivingWorldRegion.h	131	rva003F0FA3	parameter
 include/GameLogic/LivingWorldRegionManager.h	97	GetRegionUiPopupPoint	parameter
 include/GameLogic/LivingWorldScoreKeeper.h	13	event7_3	parameter
-include/GameLogic/LuaScriptEngine.h	135	DispatchEvent	parameter
 include/GameLogic/LuaScriptEngine.h	136	DispatchEvent	parameter
+include/GameLogic/LuaScriptEngine.h	137	DispatchEvent	parameter
 include/GameLogic/Map/PolygonTrigger.h	35	rva00285B66	parameter
 include/GameLogic/Module/AIUpdate.h	274	processSpies	parameter
 include/GameLogic/Module/AIUpdate.h	412	vslot036	parameter
@@ -422,7 +424,7 @@ include/GameLogic/ScriptActions.h	413	doObjectRadarCreateEvent	parameter
 include/GameLogic/ScriptActions.h	414	doTeamRadarCreateEvent	parameter
 include/GameLogic/ScriptEngine.h	138	executeActions	parameter
 include/GameLogic/ScriptEngine.h	215	rva0020A586	parameter
-include/GameLogic/ScriptEngine.h	279	rva002086C5	return
+include/GameLogic/ScriptEngine.h	280	rva002086C5	return
 include/GameLogic/SkirmishAI/AIBasePenetrationTroopsTactic.h	13	canRun	parameter
 include/GameLogic/SkirmishAI/AIBasePenetrationTroopsTactic.h	15	initializeTeamTemplate	parameter
 include/GameLogic/SkirmishAI/AIBuildable.h	51	Rva0055AED6	parameter
