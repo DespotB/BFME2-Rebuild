@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14T04:55:31Z revision=857dd577d6 total_unmatched_tus=2255 top_unmatched_bytes=2509920 total_unmatched_bytes=3508669
+# measured_utc=2026-12-14T06:07:57Z revision=4f858f2f96 total_unmatched_tus=2255 top_unmatched_bytes=2508363 total_unmatched_bytes=3507112
 rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_bytes	has_zh_counterpart	category
 1	src/unk/O001BD670.cpp	99434	99434	0.0	122	11476	no	unk
 2	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	75335	89546	15.9	197	4605	yes	named
@@ -10,7 +10,7 @@ rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_byt
 8	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	41183	59205	30.4	197	3525	yes	named
 9	src/Code/GameEngine/Source/GameLogic/System/GameLogic.cpp	38050	41397	8.1	76	2437	yes	named
 10	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp	36918	49427	25.3	101	2966	no	named
-11	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldLogic.cpp	35943	40123	10.4	290	3058	no	named
+11	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldLogic.cpp	34542	40123	13.9	265	3058	no	named
 12	src/Code/GameEngine/Source/GameClient/InGameUI.cpp	33579	44678	24.8	95	4212	yes	named
 13	src/Code/GameEngine/Source/GameClient/Drawable.cpp	33419	48746	31.4	99	3955	yes	named
 14	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DDisplay.cpp	29114	36047	19.2	92	4101	yes	named
@@ -102,13 +102,13 @@ rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_byt
 100	src/Code/Libraries/Source/WWVegas/WW3D2/meshgeometry.cpp	7677	16653	53.9	12	2960	yes	named
 101	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptSaveLoad.cpp	7632	11995	36.4	31	1519	no	named
 102	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_classify.cpp	7581	12102	37.4	5	3381	no	named
-103	src/Code/GameEngine/Source/GameLogic/Object/Weapon.cpp	7452	18664	60.1	13	2315	yes	named
-104	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptTimeLine.cpp	7415	8642	14.2	24	2048	no	named
-105	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUD.cpp	7412	7835	5.4	51	1801	no	named
-106	src/Code/Libraries/Source/Apt/Apt.cpp	7362	14067	47.7	16	2046	no	named
-107	src/Code/GameEngine/Source/Common/System/SaveGame/GameState.cpp	7342	15060	51.2	13	2137	yes	named
-108	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMainMenu.cpp	7324	9310	21.3	24	2802	no	named
-109	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AIWallBuilder/AIWall.cpp	7320	8082	9.4	39	790	no	named
+103	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptTimeLine.cpp	7415	8642	14.2	24	2048	no	named
+104	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUD.cpp	7412	7835	5.4	51	1801	no	named
+105	src/Code/Libraries/Source/Apt/Apt.cpp	7362	14067	47.7	16	2046	no	named
+106	src/Code/GameEngine/Source/Common/System/SaveGame/GameState.cpp	7342	15060	51.2	13	2137	yes	named
+107	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMainMenu.cpp	7324	9310	21.3	24	2802	no	named
+108	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AIWallBuilder/AIWall.cpp	7320	8082	9.4	39	790	no	named
+109	src/Code/GameEngine/Source/GameLogic/Object/Weapon.cpp	7296	18664	60.9	12	2315	yes	named
 110	src/unk/O00025140.cpp	7284	7284	0.0	52	848	no	unk
 111	src/Code/GameEngine/Source/GameClient/Gui/Gadget/GadgetListBox.cpp	7214	12775	43.5	7	3071	yes	named
 112	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/GUI/W3DAptAux.cpp	7089	8538	17.0	34	1471	no	named
