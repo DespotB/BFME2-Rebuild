@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=ebe3e9430a left_out_written=59
+# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=9d26990029 left_out_written=62
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -880,10 +880,7 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x0036C201	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/GiantBirdAIUpdate.cpp	?update@AIGiantBirdSwoopState@@UAE?AW4StateReturnType@@XZ	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/GiantBirdAIUpdate.cpp	none-found
 1	owned:MISSING	0x0036C6AF	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/GiantBirdAIUpdate.cpp	?onEnter@AIGiantBirdFollowThruState@@UAE?AW4StateReturnType@@XZ	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/GiantBirdAIUpdate.cpp	none-found
 1	owned:MISNAMED	0x0036E346	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	?rva0036E346@AIGroup@@QAEHXZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	none-found
-1	owned:MISSING	0x0036E357	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	?rva0036E357@AIGroup@@QAE_NXZ	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	none-found
 1	owned:MISSING	0x003724B8	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	?privateGatherAndMoveInFormationToPosition@AIGroup@@QAE_NPBVCoord3D@@W4CommandSourceType@@HPAVObject@@_N@Z	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	none-found
-1	owned:MISSING	0x00372BB9	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	?rva00372BB9@AIGroup@@QAEXPAVObject@@H@Z	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/AITactic.cpp	none-found
-1	owned:MISSING	0x00372C05	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	?rva00372C05@AIGroup@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/AITactic.cpp	none-found
 1	owned:MISSING	0x00373373	src/Code/GameEngine/Source/GameLogic/Object/Behavior/MineshaftPortalBehaviour.cpp	?Init@MineshaftPortalBehaviour@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Behavior/MineshaftPortalBehaviour.cpp	none-found
 1	owned:MISSING	0x003738F6	src/Code/GameEngine/Source/GameLogic/Object/Behavior/MineshaftPortalBehaviour.cpp	?createWaypoint@MineshaftPortalBehaviour@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Behavior/MineshaftPortalBehaviour.cpp	none-found
 1	owned:MISSING	0x00373A0F	src/Code/GameEngine/Source/GameLogic/Object/Behavior/MineshaftPortalBehaviour.cpp	?xfer@MineshaftPortalBehaviour@@UAEXPAVXfer@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Behavior/MineshaftPortalBehaviour.cpp	none-found

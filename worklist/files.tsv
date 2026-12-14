@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14T12:02:22Z revision=ebe3e9430a finished_files=987
+# measured_utc=2026-12-14T12:42:50Z revision=9d26990029 finished_files=987
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
 src/Code/GameEngine/Source/Common/System/WatchdogThread.cpp	11	1	86	2	real	0
@@ -591,6 +591,7 @@ src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp	124	49	13370	6	real	2
 src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp	53	49	7705	1	real	0
 src/Code/GameEngine/Source/GameLogic/Map/FireLogicSystem.cpp	68	50	8565	4	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Tactical/InGameHeroSelectInterface.cpp	54	50	7002	0	real	0
+src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	135	51	15125	5	real	32
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUD.cpp	73	51	7412	0	real	0
 src/Code/Libraries/Source/core/source/dirtysock/pc/dirtynetwin.c	52	52	9548	0	none	0
 src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/GiantBirdAIUpdate.cpp	115	53	15246	11	real	1
@@ -607,7 +608,6 @@ src/ppmalloc-1.26.11/source/cmn/EAGeneralAllocatorDebug.cpp	66	61	14298	1	real	0
 src/Code/GameEngine/Source/GameLogic/Map/TerrainLogic.cpp	145	62	16955	27	real	0
 src/stlport-4.6/STLport-4.6/src/dll_main.cpp	64	63	3304	1	none	0
 src/Code/GameEngine/Source/GameLogic/System/ArmySummary.cpp	88	64	8336	6	real	1
-src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	135	65	17801	8	real	32
 src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_zonemanager.cpp	101	65	10004	1	real	0
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldArmy.cpp	88	66	6079	9	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp	274	71	22423	101	real	0

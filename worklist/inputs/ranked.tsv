@@ -1336,9 +1336,9 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x0035519E	src/unk/O00354EF6.cpp	?rva0035519E@AiOrdersManager@@QAEXH@Z	src/Code/GameEngine/Source/Common/RTS/Player.cpp
 1	owned:MISSING	0x0035C2B9	src/Code/GameEngine/Source/GameClient/Gui/Shell/Shell.cpp	?rva0035C2B9@Shell@@QAEXXZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMainMenu.cpp
 1	owned:MISNAMED	0x0036E346	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	?rva0036E346@AIGroup@@QAEHXZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
-1	owned:MISSING	0x0036E357	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	?rva0036E357@AIGroup@@QAE_NXZ	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp
-1	owned:MISSING	0x00372BB9	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	?rva00372BB9@AIGroup@@QAEXPAVObject@@H@Z	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/AITactic.cpp
-1	owned:MISSING	0x00372C05	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	?rva00372C05@AIGroup@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/AITactic.cpp
+1	owned:MATCH	0x0036E357	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	?rva0036E357@AIGroup@@QAE_NXZ	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp
+1	owned:MATCH	0x00372BB9	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	?rva00372BB9@AIGroup@@QAEXPAVObject@@H@Z	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/AITactic.cpp
+1	owned:MATCH	0x00372C05	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	?rva00372C05@AIGroup@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/AITactic.cpp
 1	owned:MISSING	0x00373F59	src/Code/GameEngine/Source/GameLogic/Object/Update/StealthUpdate.cpp	?rva00373F59@StealthUpdate@@QAE_NPBVCoord3D@@0@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/StealthUpdate.cpp
 1	owned:MISSING	0x00374FD5	src/unk/O00374FD5.cpp	?rva00374FD5@StealthUpdate@@QAE?AW4UpdateSleepTime@@XZ	src/unk/O00374FD5.cpp
 1	owned:MISSING	0x0037DF8D	src/Code/GameEngine/Source/GameLogic/System/CarryoverUnit.cpp	?rva0037DF8D@Rva0037DCA5@@QAEHPAVRva002206F9Sink@@@Z	src/unk/G002206F9.cpp
