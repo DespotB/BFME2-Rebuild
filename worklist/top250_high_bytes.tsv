@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14T10:24:33Z revision=515a3f8ac0 total_unmatched_tus=2255 top_unmatched_bytes=2486300 total_unmatched_bytes=3485049
+# measured_utc=2026-12-14T10:48:41Z revision=6e623a9a7a total_unmatched_tus=2255 top_unmatched_bytes=2479079 total_unmatched_bytes=3477828
 rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_bytes	has_zh_counterpart	category
 1	src/unk/O001BD670.cpp	99434	99434	0.0	122	11476	no	unk
 2	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	66860	89546	25.3	176	4605	yes	named
@@ -13,18 +13,18 @@ rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_byt
 11	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldLogic.cpp	34542	40123	13.9	265	3058	no	named
 12	src/Code/GameEngine/Source/GameClient/InGameUI.cpp	32531	44678	27.2	89	4212	yes	named
 13	src/Code/GameEngine/Source/GameClient/Drawable.cpp	30491	48746	37.4	86	3955	yes	named
-14	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DDisplay.cpp	29114	36047	19.2	92	4101	yes	named
+14	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DDisplay.cpp	27000	36047	25.1	77	4101	yes	named
 15	src/Code/GameEngine/Source/GameClient/System/FXParticleSystem.cpp	23433	25635	8.6	242	1704	yes	named
 16	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineCustomMatch.cpp	22952	31377	26.9	25	9218	no	named
 17	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp	22423	48893	54.1	71	3018	yes	named
-18	src/Code/GameEngine/Source/GameLogic/Map/TerrainLogic.cpp	22062	33071	33.3	85	1335	yes	named
-19	src/Code/GameEngine/Source/Common/RTS/Player.cpp	19446	31241	37.8	93	3080	yes	named
-20	src/Code/Libraries/Source/WWVegas/WW3D2/pointgr.cpp	18961	23550	19.5	7	11952	yes	named
-21	src/Code/GameEngine/Source/Common/Thing/ModuleFactory.cpp	18351	21842	16.0	21	17032	yes	named
-22	src/Code/GameEngine/Source/GameNetwork/GameSpy/Thread/PersistentStorageThread.cpp	17995	18980	5.2	78	3090	yes	named
-23	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	17801	24553	27.5	33	2518	yes	named
-24	src/Code/Libraries/Source/assetmanager/assetmanager_impl.cpp	17606	17920	1.8	40	3244	no	named
-25	src/unk/O00030D10.cpp	17449	17740	1.6	105	1495	no	unk
+18	src/Code/GameEngine/Source/Common/RTS/Player.cpp	19446	31241	37.8	93	3080	yes	named
+19	src/Code/Libraries/Source/WWVegas/WW3D2/pointgr.cpp	18961	23550	19.5	7	11952	yes	named
+20	src/Code/GameEngine/Source/Common/Thing/ModuleFactory.cpp	18351	21842	16.0	21	17032	yes	named
+21	src/Code/GameEngine/Source/GameNetwork/GameSpy/Thread/PersistentStorageThread.cpp	17995	18980	5.2	78	3090	yes	named
+22	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	17801	24553	27.5	33	2518	yes	named
+23	src/Code/Libraries/Source/assetmanager/assetmanager_impl.cpp	17606	17920	1.8	40	3244	no	named
+24	src/unk/O00030D10.cpp	17449	17740	1.6	105	1495	no	unk
+25	src/Code/GameEngine/Source/GameLogic/Map/TerrainLogic.cpp	16955	33071	48.7	62	1335	yes	named
 26	src/Code/Libraries/Source/WWVegas/WW3D2/htree.cpp	16043	22966	30.1	7	4715	yes	named
 27	src/unk/O00191140.cpp	16018	18699	14.3	1	16018	yes	unk
 28	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptEngine.cpp	15909	31675	49.8	82	6131	yes	named
