@@ -1,8 +1,8 @@
-# measured_utc=2026-12-14T09:57:48Z revision=5587a0c375 total_unmatched_tus=2255 top_unmatched_bytes=2486368 total_unmatched_bytes=3485117
+# measured_utc=2026-12-14T10:24:33Z revision=515a3f8ac0 total_unmatched_tus=2255 top_unmatched_bytes=2486300 total_unmatched_bytes=3485049
 rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_bytes	has_zh_counterpart	category
 1	src/unk/O001BD670.cpp	99434	99434	0.0	122	11476	no	unk
 2	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	66860	89546	25.3	176	4605	yes	named
-3	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DScriptedModelDraw.cpp	59347	70307	15.6	221	3553	yes	named
+3	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DScriptedModelDraw.cpp	59279	70307	15.7	220	3553	yes	named
 4	src/Code/GameEngineDevice/Source/MilesAudioDevice/MilesAudioManager.cpp	54770	58601	6.5	333	1622	yes	named
 5	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	49369	79584	38.0	179	3805	yes	named
 6	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp	42535	82321	48.3	122	18589	yes	named
