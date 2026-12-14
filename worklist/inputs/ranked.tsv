@@ -261,7 +261,7 @@ referrers	state	rva	file	symbol	first_referrer
 2	owned:MISSING	0x00474BDA	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp	?performReform@HordeContain@@UAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/AODHordeContain.cpp
 2	owned:MISSING	0x002CF5FF	src/Code/GameEngine/Source/Common/Thing/ThingFactory.cpp	?postProcessLoad@ThingFactory@@UAEXXZ	src/Code/GameEngineDevice/Source/W3DDevice/Common/Thing/W3DThingFactory.cpp
 2	owned:MISSING	0x00539A65	src/Code/GameEngine/Source/GameClient/Gui/ControlBar/ControlBarCommandProcessing.cpp	?processCommandUI@ControlBar@@QAE?AW4CBCommandStatus@@PBVCommandButton@@_N1@Z	src/Code/GameEngine/Source/GameClient/Gui/InGame/Tactical/AptInGameSpellBookInterface.cpp
-2	owned:MISSING	0x004F288C	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	?queueDozer@AIPlayer@@MAEXXZ	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp
+2	owned:MATCH	0x004F288C	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	?queueDozer@AIPlayer@@MAEXXZ	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp
 2	owned:MISSING	0x004F46A9	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	?queueUnits@AIPlayer@@IAEXXZ	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp
 2	owned:MISSING	0x00470717	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp	?removeMemberFromHorde@HordeContain@@UAEXPAVObject@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/AODHordeContain.cpp
 2	owned:MISSING	0x002D05CF	src/Code/GameEngine/Source/Common/Thing/ThingFactory.cpp	?reset@ThingFactory@@UAEXXZ	src/Code/GameEngineDevice/Source/W3DDevice/Common/Thing/W3DThingFactory.cpp
@@ -926,7 +926,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x00396311	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	?buildCastleStructure@CastleBehavior@@QAEPAVObject@@PAVBuildListInfo@@_N@Z	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp
 1	owned:MISSING	0x0049BBB3	src/unk/O0049B750.cpp	?buildFieldParse@AttributeModifierAuraUpdateModuleData@@SAXAAVMultiIniFieldParse@@@Z	src/unk/G0024E36B.cpp
 1	owned:MISSING	0x003952D8	src/Code/GameEngine/Source/Common/System/BuildAssistant.cpp	?buildObjectNow@BuildAssistant@@UAEPAVObject@@PAV2@PBVThingTemplate@@PBVCoord3D@@MPAVPlayer@@@Z	src/Code/GameEngine/Source/Common/System/BuildAssistant.cpp
-1	owned:MISSING	0x00397FEB	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	?buildOnFoundation@CastleBehavior@@SAPAVObject@@W4ObjectID@@0PBVThingTemplate@@_N@Z	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp
+1	owned:MATCH	0x00397FEB	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	?buildOnFoundation@CastleBehavior@@SAPAVObject@@W4ObjectID@@0PBVThingTemplate@@_N@Z	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp
 1	owned:MISSING	0x000F2963	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Shadow/W3DVolumetricShadow.cpp	?buildPolygonNeighbors@W3DShadowGeometryMesh@@QAEXXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Shadow/W3DVolumetricShadow.cpp
 1	owned:MISSING	0x000F28C3	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Shadow/W3DVolumetricShadow.cpp	?buildPolygonNormals@W3DShadowGeometryMesh@@QAEXXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Shadow/W3DVolumetricShadow.cpp
 1	owned:MISSING	0x0004FAFF	src/Code/GameEngineDevice/Source/W3DDevice/Common/System/W3DRadar.cpp	?buildTerrainTexture@W3DRadar@@IAEXPAVTerrainLogic@@@Z	src/Code/GameEngineDevice/Source/W3DDevice/Common/System/W3DRadar.cpp

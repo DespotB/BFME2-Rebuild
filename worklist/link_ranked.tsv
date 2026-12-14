@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=6d822ae746 left_out_written=68
+# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=2785172def left_out_written=70
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -314,7 +314,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 2	owned:MISSING	0x004F1653	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	?checkQueuedTeams@AIPlayer@@MAEXXZ	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	none-found
 2	owned:MISSING	0x004F2063	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	?startTraining@AIPlayer@@MAE_NPAVWorkOrder@@_NVAsciiString@@@Z	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	none-found
 2	owned:MISSING	0x004F2464	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	?buildSpecificAITeam@AIPlayer@@UAEXPAVTeamPrototype@@_N@Z	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	none-found
-2	owned:MISSING	0x004F288C	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	?queueDozer@AIPlayer@@MAEXXZ	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	none-found
 2	owned:MISSING	0x004F2FC4	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	?checkReadyTeams@AIPlayer@@MAEXXZ	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	none-found
 2	owned:MISSING	0x004F33EC	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	?onStructureProduced@AIPlayer@@UAEXPAVObject@@0@Z	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	none-found
 2	owned:MISSING	0x004F3DB1	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	?selectTeamToReinforce@AIPlayer@@MAE_NH@Z	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	none-found
@@ -922,7 +921,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x0039585A	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	?mapLoadPostProcess@CastleBehavior@@UAEXPBVDict@@@Z	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	none-found
 1	owned:MISSING	0x00396311	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	?buildCastleStructure@CastleBehavior@@QAEPAVObject@@PAVBuildListInfo@@_N@Z	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	none-found
 1	owned:MISSING	0x00397E50	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	?clearPackedList@CastleBehavior@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	none-found
-1	owned:MISSING	0x00397FEB	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	?buildOnFoundation@CastleBehavior@@SAPAVObject@@W4ObjectID@@0PBVThingTemplate@@_N@Z	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	none-found
 1	owned:MISSING	0x00398E4A	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	?rva00398E4A@CastleBehavior@@QAEXPAVDamageInfo@@@Z	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	none-found
 1	owned:MISSING	0x0039A027	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	??0CastleBehaviorModuleData@@QAE@XZ	src/unk/G0024A7B0.cpp	none-found
 1	owned:MISSING	0x0039C2B5	src/Code/GameEngine/Source/Common/RTS/ScoreKeeper.cpp	??1ScoreKeeper@@UAE@XZ	src/Code/GameEngine/Source/Common/RTS/ScoreKeeper.cpp	none-found

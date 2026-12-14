@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14T16:36:05Z revision=6d822ae746 finished_files=988
+# measured_utc=2026-12-14T16:53:22Z revision=2785172def finished_files=988
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
 src/Code/GameEngine/Source/Common/System/WatchdogThread.cpp	11	1	86	2	real	0
@@ -489,6 +489,7 @@ src/Code/GameEngine/Source/Common/Thing/ModuleFactory.cpp	62	21	18351	2	real	0
 src/Code/GameEngine/Source/GameLogic/LargeGroupAudio/LargeGroupAudio.cpp	23	21	2351	1	real	1
 src/Code/Libraries/Source/WWVegas/WW3D2/texture.cpp	55	21	5300	1	real	1
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DVideoBuffer.cpp	21	21	916	0	none	0
+src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	78	22	8014	19	real	2
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/GameTeams.cpp	23	22	1869	3	real	0
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldCampaignManager.cpp	23	22	1329	2	real	0
 src/Code/GameEngine/Source/GameClient/LivingWorld/LivingWorldArmyIcon.cpp	25	22	1751	2	real	0
@@ -500,7 +501,6 @@ src/Code/GameEngine/Source/GameNetwork/GameSpy/Thread/GameResultsThread.cpp	24	2
 src/Code/GameEngine/Source/GameClient/CrowdResponseSystem.cpp	24	22	2005	0	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Tactical/AptInGameSpellBookInterface.cpp	25	22	2229	0	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Shadow/W3DShadowMapManager.cpp	32	22	6546	0	real	0
-src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	78	23	8363	21	real	2
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMessengerOnline.cpp	26	23	4766	7	real	1
 src/Code/Libraries/Source/WWVegas/WW3D2/render2dsentence.cpp	56	23	11364	4	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/Common/System/W3DRadar.cpp	41	23	9484	1	real	0
@@ -588,11 +588,11 @@ src/Code/Libraries/Source/shroudmanager/shroudmanager_data.cpp	66	48	6406	16	rea
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineLogin.cpp	105	49	14226	18	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp	124	49	13370	6	real	2
 src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp	53	49	7705	1	real	0
+src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	118	50	11993	5	real	3
 src/Code/GameEngine/Source/GameLogic/Map/FireLogicSystem.cpp	68	50	8565	4	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Tactical/InGameHeroSelectInterface.cpp	54	50	7002	0	real	0
 src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	135	51	15125	5	real	32
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUD.cpp	73	51	7412	0	real	0
-src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	118	52	12469	6	real	3
 src/Code/Libraries/Source/core/source/dirtysock/pc/dirtynetwin.c	52	52	9548	0	none	0
 src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/GiantBirdAIUpdate.cpp	115	53	15246	11	real	1
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/AutoResolve/LivingWorldAutoResolveBattle.cpp	58	54	5755	0	real	0
