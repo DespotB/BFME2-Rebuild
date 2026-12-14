@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14T03:05:15Z revision=d9bcbb4a6a finished_files=987
+# measured_utc=2026-12-14T04:55:31Z revision=857dd577d6 finished_files=987
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
 src/Code/GameEngine/Source/Common/System/WatchdogThread.cpp	11	1	86	2	real	0
@@ -396,6 +396,7 @@ src/Code/GameEngine/Source/GameLogic/SkirmishAI/AIUpgrade/AIUpgradeScienceBuilde
 src/Code/Libraries/Source/WWVegas/WW3D2/dxwrapper.cpp	134	12	10739	19	real	0
 src/Code/Libraries/Source/Apt/AptLoad.cpp	63	12	6214	6	real	0
 src/Code/GameEngine/Source/Common/RTS/UnitRevivalTracker.cpp	37	12	3235	4	real	0
+src/Code/Libraries/Source/WWVegas/WW3D2/dx8renderer.cpp	66	12	10168	4	real	0
 src/Code/GameEngine/Source/Common/RTS/ScoreKeeper.cpp	66	12	2940	3	real	3
 src/Code/Libraries/Source/WWVegas/WW3D2/meshgeometry.cpp	58	12	7677	3	real	0
 src/Code/GameEngine/Source/Common/Audio/AudioEventRTS.cpp	49	12	2353	2	real	3
@@ -406,7 +407,6 @@ src/Code/GameEngine/Source/GameClient/System/FXParticleSystem/fxpsstoragemodule.
 src/Code/Libraries/Source/VideoPlayer/VideoPlayer.cpp	22	12	3834	0	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DShader/W3DScreenBWZoomFilter.cpp	21	12	6142	0	real	1
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/AITactic.cpp	37	13	2653	25	real	0
-src/Code/Libraries/Source/WWVegas/WW3D2/dx8renderer.cpp	66	13	10323	4	real	0
 src/Code/GameEngine/Source/Common/Thing/Module.cpp	14	13	1942	2	real	0
 src/fesl/source/gamebrowser/gamebrowserlobby.cpp	14	13	639	0	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMessageBoxMovieClip.cpp	21	13	1696	0	real	0
@@ -466,6 +466,7 @@ src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/
 src/Code/Libraries/Source/Apt/AptActionInterpreter.cpp	212	19	7794	7	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeMeleeAmoeba.cpp	29	19	3929	5	real	1
 src/Code/GameEngine/Source/GameClient/Drawable/PickAndPlayUnitVoiceResponse.cpp	28	19	8631	5	real	0
+src/Code/GameEngine/Source/GameClient/FXList.cpp	94	19	4881	4	real	9
 src/Code/Libraries/Source/WWVegas/WW3D2/scene.cpp	42	19	3688	3	real	0
 src/Code/Libraries/Source/Apt/Apt.cpp	113	19	7362	3	real	3
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DRoadBuffer.cpp	63	19	13334	3	real	10
@@ -476,13 +477,12 @@ src/Code/GameEngine/Source/GameClient/LivingWorld/LivingWorldEyeTower.cpp	21	19	
 src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeTransportContain.cpp	25	19	2988	0	real	0
 src/Code/GameEngine/Source/GameClient/GameSubTitles.cpp	21	19	3165	0	real	0
 src/Code/Libraries/Source/WWVegas/WW3D2/fxshaderparameterbinder.cpp	22	20	1893	5	real	3
-src/Code/GameEngine/Source/GameClient/FXList.cpp	94	20	5448	5	real	9
+src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DScene.cpp	39	20	10957	3	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DShrubBuffer.cpp	31	20	10381	1	draft	1
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDDynamicAutoResolvePlayerPanelMovieClip.cpp	30	20	634	0	real	0
 src/Code/Libraries/Source/file/Win32BIGFileSystem.cpp	25	20	2179	0	real	0
 src/Code/Libraries/Source/WWVegas/WWMath/matrix3.cpp	26	20	2546	0	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeMeleeFormation.cpp	27	21	4463	3	real	2
-src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DScene.cpp	39	21	10970	3	real	0
 src/Code/GameEngine/Source/GameLogic/Object/partitionfilter.cpp	64	21	1210	2	real	0
 src/Code/GameEngine/Source/Common/Thing/ModuleFactory.cpp	62	21	18351	2	real	0
 src/Code/GameEngine/Source/GameLogic/LargeGroupAudio/LargeGroupAudio.cpp	23	21	2351	1	real	1

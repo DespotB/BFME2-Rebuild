@@ -1,4 +1,4 @@
-# measured_utc=2026-12-13 revision=44057e44af4bdb25e7b689eb0e0520ce3c9ca826 body_checked_against=d9bcbb4a6a left_out_written=55
+# measured_utc=2026-12-13 revision=44057e44af4bdb25e7b689eb0e0520ce3c9ca826 body_checked_against=857dd577d6 left_out_written=56
 referrers	state	rva	file	symbol	first_referrer	body_check
 34	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -558,7 +558,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x001DDAE1	src/Code/GameEngine/Source/GameClient/Eva.cpp	?rva001DDAE1@Eva@@QAEXPAVCoord3D@@@Z	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp	none-found
 1	owned:MISSING	0x001DE9C4	src/Code/GameEngine/Source/GameClient/Eva.cpp	?iniScanEvaEventID@Eva@@QAEHPBD@Z	src/Code/GameEngine/Source/GameClient/Eva.cpp	none-found
 1	owned:MATCH	0x001DEE74	src/Code/GameEngine/Source/GameClient/Eva.cpp	?Rva001DEE74Parse@@YAXPAVINI@@PAX1PBX@Z	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	none-found
-1	owned:MISSING	0x001E0E43	src/Code/GameEngine/Source/GameClient/FXList.cpp	?doFXPos@DynamicDecalFXNugget@@UBEXPBVCoord3D@@PBVMatrix3D@@M0@Z	src/Code/GameEngine/Source/GameClient/FXList.cpp	none-found
 1	owned:MISSING	0x001E19E8	src/Code/GameEngine/Source/GameClient/FXList.cpp	?reallyDoFX@ParticleSystemFXNugget@@QBEXPBVCoord3D@@PBVMatrix3D@@PBVObject@@2@Z	src/Code/GameEngine/Source/GameClient/FXList.cpp	none-found
 1	owned:MISSING	0x001E4461	src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp	?getObstacleID@Pathfinder@@QAEPAXHH@Z	src/Code/GameEngine/Source/Common/System/BuildAssistant.cpp	none-found
 1	owned:MISSING	0x001E7ECA	src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp	?rva001E7ECA@Locomotor@@QAE_NPAVObject@@PBVCoord3D@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp	none-found
