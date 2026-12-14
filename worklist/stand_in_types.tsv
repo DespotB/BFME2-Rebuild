@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14T12:42:50Z revision=9d269900290ed42d39e1c94dfd6bff998ed9e8c5
+# measured_utc=2026-12-14T13:11:02Z revision=59aeb9ae196fcfe374b74e3f37eda53d5a1ddefb
 header	line	function	void_pointer_in
 include/Apt/AptActionInterpreter.h	92	rva006FD300	return
 include/Apt/AptActionInterpreter.h	103	PrepareForExecution	return
@@ -324,7 +324,7 @@ include/GameLogic/Module/BehaviorModule.h	169	slot36	return
 include/GameLogic/Module/BehaviorModule.h	173	slot40	return
 include/GameLogic/Module/BehaviorModule.h	174	slot41	return
 include/GameLogic/Module/BoneFXUpdate.h	133	parseGameClientRandomDelay	parameter
-include/GameLogic/Module/CastleBehavior.h	57	GetArmyIDFromClosestObject	return
+include/GameLogic/Module/CastleBehavior.h	60	GetArmyIDFromClosestObject	return
 include/GameLogic/Module/CaveContain.h	50	iterateContained	parameter
 include/GameLogic/Module/ContainModule.h	115	containSlot56	return
 include/GameLogic/Module/ContainModule.h	127	iterateContained	parameter
