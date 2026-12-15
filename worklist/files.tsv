@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15T20:29:09Z revision=9bddd88a81 finished_files=996
+# measured_utc=2026-12-15T21:07:18Z revision=3ebc2a1d64 finished_files=997
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/Common/RTS/MpGameRules.cpp	2	1	160	3	real	0
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
@@ -86,7 +86,6 @@ src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DBibBuffer.cpp	12	1	272	
 src/Code/Libraries/Source/WWVegas/WWLib/mpmath.cpp	54	1	296	0	real	0
 src/Code/Libraries/Source/WWVegas/WWMath/matrix3d.cpp	23	1	332	0	real	0
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AISpecialPowers/AISpellBookPowers/AISpellBookCitadel.cpp	1	1	394	0	none	0
-src/Code/Libraries/Source/WWVegas/WWMath/colmath.cpp	14	1	414	0	real	0
 src/Code/GameEngine/Source/GameClient/Gui/ControlBar/ControlBarMultiSelect.cpp	4	1	439	0	real	0
 src/Code/Libraries/Source/Apt/AptMiscObjects.cpp	54	1	444	0	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DFire.cpp	7	1	447	0	real	0
