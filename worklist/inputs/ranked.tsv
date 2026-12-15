@@ -907,7 +907,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x00260E44	src/Code/GameEngine/Source/GameLogic/Object/partitionfilter.cpp	?allow@Rva00260E44Filter@@UAE_NPAVObject@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Collide/CrateCollide/SalvageCrateCollide.cpp
 1	owned:MISSING	0x0026185B	src/Code/GameEngine/Source/GameLogic/Object/partitionfilter.cpp	?allow@Rva0026185BFilter@@UAE_NPAVObject@@@Z	src/unk/G004BB547.cpp
 1	owned:MISSING	0x00261C72	src/unk/G00261BFB.cpp	?allow@Rva00261C72Filter@@UAE_NPAVObject@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/WanderAIUpdate.cpp
-1	owned:MISSING	0x00625720	src/unk/G00625650.cpp	?allows@PartitionFilter@@QAE_NPAVObject@@@Z	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp
+1	owned:MATCH	0x00625720	src/unk/G00625650.cpp	?allows@PartitionFilter@@QAE_NPAVObject@@@Z	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp
 1	owned:MISSING	0x004E9353	src/Code/GameEngine/Source/GameLogic/SkirmishAI/GameTeams.cpp	?appendOnce@GateOpenBehaviorList@@QAEXPAX@Z	src/Code/GameEngine/Source/GameLogic/Object/Behavior/GateOpenAndCloseBehavior.cpp
 1	owned:MISSING	0x002E5D62	src/Code/GameEngine/Source/GameClient/GameText.cpp	?attemptReload@GameTextManager@@UAE_NPA_N@Z	src/Code/GameEngine/Source/GameClient/GameText.cpp
 1	owned:MISSING	0x002ADFF2	src/Code/GameEngine/Source/Common/RTS/Player.cpp	?becomingLocalPlayer@Player@@QAEX_N@Z	src/Code/GameEngine/Source/Common/RTS/PlayerList.cpp
