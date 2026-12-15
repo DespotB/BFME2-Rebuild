@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=79c961da93 left_out_written=45
+# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=4a2a2bafbc left_out_written=46
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -243,7 +243,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 2	owned:MISSING	0x0044D774	src/unk/G0044D330.cpp	?rva0044D774@GameModePreferences@@QAE_NPAVGameSlot@@@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp	none-found
 2	owned:MISSING	0x0044D836	src/unk/G0044D330.cpp	?rva0044D836@GameModePreferences@@QAEHXZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp	none-found
 2	owned:MISSING	0x0044D986	src/unk/G0044D330.cpp	?rva0044D986@GameModePreferences@@QAE?AVAsciiString@@XZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp	none-found
-2	owned:MISSING	0x0044DDFB	src/unk/G0044D330.cpp	?rva0044DDFB@GameModePreferences@@QAEXPAH@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp	none-found
 2	owned:MATCH	0x004543C6	src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp	?getOriginalPlayerID@NetAckStage1CommandMsg@@QBEEXZ	src/Code/GameEngine/Source/GameNetwork/NetCommandList.cpp	none-found
 2	owned:MISSING	0x0045537F	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/FoundationAIUpdate.cpp	?rva0045537F@FoundationAIUpdate@@UAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/FoundationAIUpdate.cpp	none-found
 2	owned:MISSING	0x0045569D	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/FoundationAIUpdate.cpp	?construct@FoundationAIUpdate@@UAEPAVObject@@PBVThingTemplate@@PBVCoord3D@@MPAVPlayer@@H_N@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/FoundationAIUpdate.cpp	none-found
