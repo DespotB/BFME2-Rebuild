@@ -131,7 +131,7 @@ referrers	state	rva	file	symbol	first_referrer
 3	owned:MISSING	0x0046781F	src/Code/GameEngine/Source/GameLogic/Object/Contain/TransportContain.cpp	?onContaining@TransportContain@@UAEXPAVObject@@_N@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/SiegeEngineContain.cpp
 3	owned:MISSING	0x0028FB6F	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?onRemovedFrom@Object@@QAEXPAV1@@Z	src/Code/GameEngine/Source/Common/RTS/TunnelTracker.cpp
 3	owned:MISSING	0x006F8B70	src/Code/Libraries/Source/Apt/AptDisplayList.cpp	?placeObjectNCXForm@AptDisplayList@@QAEPAVAptCIH@@PAV2@HPAUAptCharacter@@PAVEAStringC@@0HHPBIPBMPAXMPAVAptValue@@@Z	src/Code/Libraries/Source/Apt/AptCIH.cpp
-3	owned:MISSING	0x00085124	src/unk/G00085117.cpp	?rva00085124@GameLogic@@QAE_NXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DStatusCircle.cpp
+3	owned:MATCH	0x00085124	src/unk/G00085117.cpp	?rva00085124@GameLogic@@QAE_NXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DStatusCircle.cpp
 3	owned:MISSING	0x001E2EF1	src/Code/GameEngine/Source/GameClient/FXList.cpp	?rva001E2EF1@FXList@@QBE_NXZ	src/Code/GameEngine/Source/GameClient/FXList.cpp
 3	owned:MISSING	0x000424FF	src/unk/G000424F8.cpp	?rva0020424FF@ScriptEngine@@QAE_NXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DTankDraw.cpp
 3	owned:MISSING	0x0021A428	src/Code/GameEngine/Source/GameLogic/Object/CreateAHero.cpp	?rva0021A428@CreateAHeroManager@@QAEXABVCreateAHeroData@@@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCreateAHeroManager.cpp
@@ -1268,7 +1268,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x002239FA	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?rva002239FA@AptPlayer@@QAEXABVAsciiString@@0@Z	src/Code/GameEngine/Source/GameClient/Gui/AptCallbackAdders.cpp
 1	owned:MISSING	0x00232B7B	src/Code/GameEngine/Source/GameClient/Input/Keyboard.cpp	?rva00232B7B@Keyboard@@QAEXXZ	src/Code/GameEngine/Source/GameClient/Input/Keyboard.cpp
 1	owned:MATCH	0x00239FE4	src/Code/GameEngine/Source/GameClient/GameClient.cpp	?rva00239FE4@Rva00239FE4@@QAEXPBVModuleData@@@Z	src/Code/GameEngine/Source/GameClient/BuffManager.cpp
-1	owned:MISSING	0x0023D30F	src/unk/G0023D0E3.cpp	?rva0023D30F@GameLogic@@QAEXHHPAVUnicodeString@@@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptSaveLoad.cpp
+1	owned:MATCH	0x0023D30F	src/unk/G0023D0E3.cpp	?rva0023D30F@GameLogic@@QAEXHHPAVUnicodeString@@@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptSaveLoad.cpp
 1	owned:MISSING	0x00249B08	src/Code/GameEngine/Source/GameNetwork/LANAPICallbacks.cpp	?rva00249B08@LANAPI@@UAEXPAVLivingWorldBattle@@@Z	src/Code/GameEngine/Source/GameNetwork/LANAPI.cpp
 1	owned:MISSING	0x0025C97E	src/Code/GameEngine/Source/GameClient/Display.cpp	?rva0025C97E@Display@@UAE_NVAsciiString@@HHH@Z	src/Code/GameEngine/Source/GameClient/Display.cpp
 1	owned:MISSING	0x0025CF2A	src/Code/GameEngine/Source/GameClient/Display.cpp	?rva0025CF2A@Display@@UAEIH@Z	src/Code/GameEngine/Source/GameClient/Display.cpp
@@ -1307,7 +1307,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x002B4DE2	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldLogic.cpp	?rva002B4DE2@LivingWorldLogic@@QAEHXZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCampaignReview.cpp
 1	owned:MISSING	0x002B5A5F	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldLogic.cpp	?rva002B5A5F@LivingWorldLogic@@QAE_NPAVLivingWorldArmy@@@Z	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldLogic.cpp
 1	owned:MISSING	0x002B5C1D	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldLogic.cpp	?rva002B5C1D@LivingWorldLogic@@QAEHXZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCampaignReview.cpp
-1	owned:MISSING	0x002BED10	src/Code/GameEngine/Source/GameClient/LivingWorld/LivingWorld.cpp	?rva002BED10@LivingWorld@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldLogic.cpp
+1	owned:MATCH	0x002BED10	src/Code/GameEngine/Source/GameClient/LivingWorld/LivingWorld.cpp	?rva002BED10@LivingWorld@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldLogic.cpp
 1	owned:MISSING	0x002C5761	src/unk/O002C5556.cpp	?rva002C5761@GameWindowManager@@QAEXPAVGameWindow@@@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineQuickMatch.cpp
 1	owned:MISSING	0x002C5CF7	src/unk/O002C58B3.cpp	?rva002C5CF7@AITarget@@QAEXPBVCoord3D@@MH@Z	src/unk/O002C58B3.cpp
 1	owned:MISSING	0x002D96D3	src/Code/GameEngine/Source/Common/Audio/AudioEventRTS.cpp	?rva002D96D3@AudioEventRTS@@QAEXABUOpaqueRefElement4@@@Z	src/Code/GameEngine/Source/Common/Audio/AudioEventRTS.cpp

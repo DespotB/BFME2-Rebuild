@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=fa1cd7d778 left_out_written=48
+# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=606be38d9d left_out_written=51
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -93,7 +93,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 4	owned:MISSING	0x006DF9A0	src/Code/Libraries/Source/Apt/AptValue.cpp	?findChild@AptValue@@QAEPAV1@PBVEAStringC@@PAV1@@Z	src/Code/Libraries/Source/Apt/AptActionInterpreter.cpp	none-found
 3	owned:MISSING	0x000424FF	src/unk/G000424F8.cpp	?rva0020424FF@ScriptEngine@@QAE_NXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DTankDraw.cpp	none-found
 3	owned:MISSING	0x00075746	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DShaderManager.cpp	?drawViewport@W3DShaderManager@@SAXH_NPBVVector2@@@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DScene.cpp	none-found
-3	owned:MISSING	0x00085124	src/unk/G00085117.cpp	?rva00085124@GameLogic@@QAE_NXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DStatusCircle.cpp	none-found
 3	owned:MISSING	0x00191C10	src/unk/O00191140.cpp	?Render@SegLineRendererClass@@QAEXAAVRenderInfoClass@@ABVMatrix3D@@IPAVVector3@@ABVSphereClass@@PAVVector4@@@Z	src/Code/Libraries/Source/WWVegas/WW3D2/part_buf.cpp	none-found
 3	owned:MISSING	0x001E2EF1	src/Code/GameEngine/Source/GameClient/FXList.cpp	?rva001E2EF1@FXList@@QBE_NXZ	src/Code/GameEngine/Source/GameClient/FXList.cpp	none-found
 3	owned:MISSING	0x0021A428	src/Code/GameEngine/Source/GameLogic/Object/CreateAHero.cpp	?rva0021A428@CreateAHeroManager@@QAEXABVCreateAHeroData@@@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCreateAHeroManager.cpp	none-found
@@ -598,7 +597,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MATCH	0x00239FE4	src/Code/GameEngine/Source/GameClient/GameClient.cpp	?rva00239FE4@Rva00239FE4@@QAEXPBVModuleData@@@Z	src/Code/GameEngine/Source/GameClient/BuffManager.cpp	none-found
 1	owned:MISSING	0x0023A1BB	src/Code/GameEngine/Source/GameClient/GameClient.cpp	?init@GameClient@@UAEXXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DGameClient.cpp	none-found
 1	owned:MISSING	0x0023CB2C	src/unk/O0023C8DA.cpp	?getCRC@GameLogic@@QAEIH@Z	src/Code/GameEngine/Source/Common/CRCDebug.cpp	none-found
-1	owned:MISSING	0x0023D30F	src/unk/G0023D0E3.cpp	?rva0023D30F@GameLogic@@QAEXHHPAVUnicodeString@@@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptSaveLoad.cpp	none-found
 1	owned:MISSING	0x0023D914	src/Code/GameEngine/Source/GameLogic/System/GameLogic.cpp	?LivingWorldTacticalBattleComplete@GameLogic@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/System/GameLogic.cpp	none-found
 1	owned:MISSING	0x00240866	src/Code/GameEngine/Source/GameLogic/System/GameLogic.cpp	?ProcessSaveGameCommand@GameLogic@@QAEXPAVRva0023E928@@_N@Z	src/Code/GameEngine/Source/GameNetwork/Network.cpp	none-found
 1	owned:MISSING	0x002413DF	src/Code/GameEngine/Source/GameLogic/System/GameLogic.cpp	?processDestroyList@GameLogic@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/System/GameLogic.cpp	none-found
@@ -740,7 +738,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x002BAA3D	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldLogic.cpp	?XferPlayers@LivingWorldLogic@@QAEXPAVXfer@@@Z	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldLogic.cpp	none-found
 1	owned:MISSING	0x002BC1DA	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldLogic.cpp	?GameLogic_tacticalBattleComplete@LivingWorldLogic@@QAEXXZ	src/unk/O0023C8DA.cpp	none-found
 1	owned:MISSING	0x002BD23E	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldLogic.cpp	?CheckTurnPhaseTransitions@LivingWorldLogic@@AAEXXZ	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldLogic.cpp	none-found
-1	owned:MISSING	0x002BED10	src/Code/GameEngine/Source/GameClient/LivingWorld/LivingWorld.cpp	?rva002BED10@LivingWorld@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldLogic.cpp	none-found
 1	owned:MISSING	0x002BF198	src/Code/GameEngine/Source/GameClient/LivingWorld/LivingWorld.cpp	?Cast@LivingWorld@@QAE_NPAVRenderObjClass@@ABVVector3@@1PAV3@H_N@Z	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldRegionManager.cpp	none-found
 1	owned:MISSING	0x002C5761	src/unk/O002C5556.cpp	?rva002C5761@GameWindowManager@@QAEXPAVGameWindow@@@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineQuickMatch.cpp	none-found
 1	owned:MISSING	0x002C59CE	src/unk/O002C58B3.cpp	?checkThreatInArea@AITarget@@QAEMPBVCoord3D@@@Z	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/AITactic.cpp	none-found
