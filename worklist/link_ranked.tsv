@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=d8805a039b left_out_written=54
+# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=56f8e76f21 left_out_written=55
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -1601,7 +1601,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MATCH	0x006D8700	src/Code/Libraries/Source/Apt/AptValue/AptFloat.cpp	?Rva008A4EA0MakeFloat@@YAPAVAptValue@@M@Z	src/Code/Libraries/Source/Apt/AptMiscObjects.cpp	none-found
 1	owned:MATCH	0x006D8810	src/Code/Libraries/Source/Apt/AptValue/AptFloat.cpp	?ForceDelete@AptFloat@@UAEXXZ	src/Code/Libraries/Source/Apt/AptValue/AptFloat.cpp	none-found
 1	owned:MATCH	0x006D8A20	src/Code/Libraries/Source/Apt/AptValue/AptBoolean.cpp	?ForceDelete@AptBoolean@@UAEXXZ	src/Code/Libraries/Source/Apt/AptValue/AptBoolean.cpp	none-found
-1	owned:MISSING	0x006DBBC0	src/unk/G006DBB20.cpp	?setVtblIndex@AptValue@@AAEXW4AptVirtualFunctionTable_Indices@@@Z	src/Code/Libraries/Source/Apt/AptValue.cpp	none-found
 1	owned:MATCH	0x006DCEA0	src/Code/Libraries/Source/Apt/AptValue.cpp	?rva006DCEA0@AptValue@@QAEPAV1@XZ	src/Code/Libraries/Source/Apt/AptCharacter.cpp	none-found
 1	owned:MATCH	0x006DD0A0	src/Code/Libraries/Source/Apt/AptValue.cpp	?rva006DD0A0@AptValue@@QAEPAV1@XZ	src/Code/Libraries/Source/Apt/AptObject/AptScriptColour.cpp	none-found
 1	owned:MATCH	0x006DD160	src/Code/Libraries/Source/Apt/AptValue.cpp	?c_date@AptValue@@QBEPAVAptDate@@XZ	src/Code/Libraries/Source/Apt/AptDate.cpp	none-found
