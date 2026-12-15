@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=b01d1e16db left_out_written=58
+# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=c7ae003eb5 left_out_written=59
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -62,7 +62,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 5	owned:MISSING	0x005DC763	src/unk/G005DC722.cpp	?checkTarget@AITacticOffensive@@QAEEPAX@Z	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/OffensiveTactics/AIBasePenetrationTroopsTactic.cpp	none-found
 5	owned:MATCH	0x006DCF60	src/Code/Libraries/Source/Apt/AptValue.cpp	?c_cih@AptValue@@QAEPAVAptCIH@@_N@Z	src/Code/Libraries/Source/Apt/Apt.cpp	none-found
 4	owned:MISSING	0x0001C220	src/stlport-4.6/STLport-4.6/src/ios.cpp	??1ios_base@_STL@@UAE@XZ	src/stlport-4.6/STLport-4.6/src/fstream.cpp	none-found
-4	owned:MISSING	0x0004D664	src/unk/O0004D664.cpp	?rva0004D664@W3DDisplay@@QAEXMMMMMH@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DView.cpp	none-found
 4	owned:MISSING	0x000B6E28	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DScriptedModelDraw.cpp	?getBestModelNameForWB@W3DModelDrawModuleData@@UBE?AVAsciiString@@ABVModelConditionFlags@@@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DSupplyDraw.cpp	none-found
 4	owned:MISSING	0x00130FCE	src/unk/G00130FCE.cpp	?IsLoaded@AssetFactoryBase@@UAE_NXZ	src/Code/Libraries/Source/WWVegas/WW3D2/fxshaderasset.cpp	none-found
 4	owned:MISSING	0x001F5B79	src/Code/GameEngine/Source/GameClient/System/FXParticleSystem.cpp	?destroyParticleSystemByID@ParticleSystemManager@@QAEXW4ParticleSystemID@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Damage/TransitionDamageFX.cpp	none-found
