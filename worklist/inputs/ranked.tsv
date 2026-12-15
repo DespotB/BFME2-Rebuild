@@ -93,7 +93,7 @@ referrers	state	rva	file	symbol	first_referrer
 4	owned:MISSING	0x00275DCE	src/Code/GameEngine/Source/GameClient/Drawable.cpp	?rva00275DCE@Drawable@@QAEXHMMM@Z	src/Code/GameEngine/Source/GameLogic/Object/Body/SymbioticStructureBody.cpp
 4	owned:MISSING	0x0027675F	src/Code/GameEngine/Source/GameClient/Drawable.cpp	?rva0027675F@Drawable@@QAE?AVRva002390CB@@H@Z	src/Code/GameEngine/Source/GameClient/Drawable.cpp
 4	owned:MISSING	0x00297000	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva00297000@Object@@QAEXPBVCommandButton@@PAV1@HH@Z	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp
-4	owned:MISSING	0x0039B315	src/Code/GameEngine/Source/GameLogic/Object/ExperienceTracker.cpp	?rva0039B315@ExperienceTracker@@QAEXM_N000@Z	src/Code/GameEngine/Source/GameLogic/Object/ExperienceTracker.cpp
+4	owned:MATCH	0x0039B315	src/Code/GameEngine/Source/GameLogic/Object/ExperienceTracker.cpp	?rva0039B315@ExperienceTracker@@QAEXM_N000@Z	src/Code/GameEngine/Source/GameLogic/Object/ExperienceTracker.cpp
 4	owned:MISSING	0x003618B9	src/Code/GameEngine/Source/GameLogic/System/ObjectFilter.cpp	?testTemplate@ObjectFilter@@QAE_NPBVThingTemplate@@PBVPlayer@@1@Z	src/Code/GameEngine/Source/Common/RTS/Player.cpp
 4	owned:MISSING	0x00347460	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?update@AIInternalMoveToState@@UAE?AW4StateReturnType@@XZ	src/Code/GameEngine/Source/GameLogic/AI/AIDock.cpp
 4	owned:MISSING	0x00479643	src/Code/GameEngine/Source/GameLogic/Object/Contain/GarrisonContain.cpp	?update@GarrisonContain@@UAE?AW4UpdateSleepTime@@XZ	src/Code/GameEngine/Source/GameLogic/Object/Contain/GarrisonContain.cpp

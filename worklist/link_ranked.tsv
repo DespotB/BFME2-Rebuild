@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=90383f7bab left_out_written=56
+# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=0e30f2930a left_out_written=57
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -77,7 +77,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 4	owned:MISSING	0x00362255	src/Code/GameEngine/Source/GameLogic/System/ObjectFilter.cpp	?DoXfer@ObjectFilter@@QAEXPAVXfer@@@Z	src/Code/GameEngine/Source/GameLogic/Map/TerrainLogic.cpp	none-found
 4	owned:MISSING	0x00372571	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	?groupMoveToPosition@AIGroup@@QAEXPAURva00372571Params@@H@Z	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	none-found
 4	owned:MISSING	0x00381C82	src/unk/O003814F9.cpp	?Rva00381C82AddChatText@@YAXHABVUnicodeString@@H@Z	src/Code/GameEngine/Source/GameNetwork/ConnectionManager.cpp	none-found
-4	owned:MISSING	0x0039B315	src/Code/GameEngine/Source/GameLogic/Object/ExperienceTracker.cpp	?rva0039B315@ExperienceTracker@@QAEXM_N000@Z	src/Code/GameEngine/Source/GameLogic/Object/ExperienceTracker.cpp	none-found
 4	owned:MISSING	0x00437E9C	src/unk/O00437E72.cpp	?Rva00437E9C@@YAXH@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp	none-found
 4	owned:MISSING	0x00439E0C	src/Code/GameEngine/Source/GameLogic/System/InvisibilityManager.cpp	?detected@InvisibilityManager@@QAE_NPAVObject@@0HH@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/OpenContain.cpp	none-found
 4	owned:MISSING	0x0045DE65	src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp	?beginSlowDeath@SlowDeathBehavior@@UAEXPBVDamageInfo@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Behavior/ShipSlowDeathBehavior.cpp	none-found

@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15T16:45:56Z revision=90383f7bab finished_files=991
+# measured_utc=2026-12-15T17:04:08Z revision=0e30f2930a finished_files=991
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/Common/RTS/MpGameRules.cpp	2	1	160	3	real	0
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
@@ -450,7 +450,6 @@ src/Code/Libraries/Source/file/TextFile.cpp	21	16	1841	0	real	0
 src/Code/Libraries/Source/WWVegas/WW3D2/fxshaderrenderer.cpp	20	16	2621	0	real	0
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITeamBuilder/AITeamBuilder.cpp	17	16	3274	0	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMapPreview.cpp	41	17	4752	7	real	0
-src/Code/GameEngine/Source/GameLogic/Object/ExperienceTracker.cpp	40	17	1091	4	real	16
 src/Code/GameEngine/Source/Common/RTS/ActionManager.cpp	48	17	5088	4	real	0
 src/Code/GameEngine/Source/GameLogic/Object/ObjectCreationList.cpp	52	17	5965	4	real	4
 src/Code/Libraries/Source/file/FileSystem.cpp	25	17	1693	1	real	0
@@ -678,6 +677,7 @@ src/Code/Libraries/Source/WWVegas/WWMath/v3_rnd.cpp	17	4	190	0	real	4
 src/stlport-4.6/STLport-4.6/src/stdio_streambuf.cpp	8	4	287	0	draft	4
 src/Code/Libraries/Source/WWVegas/WW3D2/part_ldr.cpp	67	4	670	0	real	4
 src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/AssaultTransportAIUpdate.cpp	14	4	1112	0	real	4
+src/Code/GameEngine/Source/GameLogic/Object/ExperienceTracker.cpp	40	16	903	0	real	16
 src/unk/G00130FCE.cpp	1	1	28	4	address-named	0
 src/unk/O0004D664.cpp	2	1	79	4	address-named	0
 src/unk/G004C1395.cpp	4	1	330	3	address-named	0
