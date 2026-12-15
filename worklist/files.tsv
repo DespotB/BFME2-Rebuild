@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15T17:08:10Z revision=f34cf19096 finished_files=991
+# measured_utc=2026-12-15T17:19:40Z revision=30f910f940 finished_files=991
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/Common/RTS/MpGameRules.cpp	2	1	160	3	real	0
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
@@ -538,10 +538,10 @@ src/Code/Libraries/Source/WWVegas/WW3D2/fxshaderasset.cpp	44	28	3250	2	real	0
 src/Code/GameEngine/Source/GameClient/Gui/AptComponents.cpp	36	29	5396	12	real	0
 src/Code/GameEngine/Source/GameNetwork/GameSpy/PeerDefs.cpp	114	29	6548	8	real	6
 src/fesl/source/servicehub.cpp	40	29	2521	0	real	0
+src/Code/GameEngine/Source/GameClient/LivingWorld/InGameUI/StrategicInGameUIBattleResolver.cpp	34	29	2629	0	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DShroud.cpp	45	29	6109	0	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DFloorBuffer.cpp	31	29	6174	0	none	0
 src/Code/GameEngine/Source/GameClient/GameClient.cpp	61	30	10341	1	real	2
-src/Code/GameEngine/Source/GameClient/LivingWorld/InGameUI/StrategicInGameUIBattleResolver.cpp	34	30	2655	0	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTerrainVisual.cpp	39	30	3599	0	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDChecklistUIImpl.cpp	48	30	3881	0	real	3
 src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp	178	31	8623	20	real	1
@@ -604,7 +604,7 @@ src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptPlayerTribute.cpp	
 src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	101	61	6658	42	real	2
 src/ppmalloc-1.26.11/source/cmn/EAGeneralAllocatorDebug.cpp	66	61	14298	1	real	0
 src/Code/GameEngine/Source/GameLogic/Map/TerrainLogic.cpp	145	62	16955	27	real	0
-src/Code/GameEngine/Source/GameLogic/System/ArmySummary.cpp	88	63	8276	6	real	1
+src/Code/GameEngine/Source/GameLogic/System/ArmySummary.cpp	88	62	8241	6	real	1
 src/stlport-4.6/STLport-4.6/src/dll_main.cpp	64	63	3304	1	none	0
 src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_zonemanager.cpp	101	65	10004	3	real	0
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldArmy.cpp	88	66	6079	9	real	0
