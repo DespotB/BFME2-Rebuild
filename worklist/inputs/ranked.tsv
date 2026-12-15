@@ -1455,7 +1455,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MATCH	0x0052DB11	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_cell.cpp	?rva0052DB11@PathfindCell@@QAE_NH@Z	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp
 1	owned:MATCH	0x0052DB4D	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_cell.cpp	?rva0052DB4D@PathfindCell@@QAE_NH@Z	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp
 1	owned:MATCH	0x0052DB73	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_cell.cpp	?rva0052DB73@PathfindCell@@QAE_NH@Z	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp
-1	owned:MISSING	0x0052E001	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_classify.cpp	?rva0052E001@PathfindCell@@QAE_N_N@Z	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_classify.cpp
+1	owned:MATCH	0x0052E001	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_classify.cpp	?rva0052E001@PathfindCell@@QAE_N_N@Z	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_classify.cpp
 1	owned:MISSING	0x0052E914	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_classify.cpp	?rva0052E914@Pathfinder@@QAEXHHPAVPathfindCell@@PAVBridge@@_N0M@Z	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_classify.cpp
 1	owned:MISSING	0x00530212	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_classify.cpp	?rva00530212@Pathfinder@@QAEXPAVObject@@_N11@Z	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp
 1	owned:MISSING	0x0053856F	src/unk/O005381DC.cpp	?rva0053856F@Rva0053863ESub@@QAEXXZ	src/unk/G0053863E.cpp

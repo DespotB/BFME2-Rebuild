@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15T08:59:19Z revision=d2d1df80aa total_unmatched_tus=2253 top_unmatched_bytes=2466596 total_unmatched_bytes=3464278
+# measured_utc=2026-12-15T09:05:26Z revision=3df3d862f3 total_unmatched_tus=2253 top_unmatched_bytes=2466550 total_unmatched_bytes=3464232
 rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_bytes	has_zh_counterpart	category
 1	src/unk/O001BD670.cpp	99434	99434	0.0	122	11476	no	unk
 2	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	66860	89546	25.3	176	4605	yes	named
@@ -101,7 +101,7 @@ rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_byt
 99	src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp	7705	7801	1.2	49	691	no	named
 100	src/Code/Libraries/Source/WWVegas/WW3D2/meshgeometry.cpp	7677	16653	53.9	12	2960	yes	named
 101	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptSaveLoad.cpp	7632	11995	36.4	31	1519	no	named
-102	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_classify.cpp	7581	12102	37.4	5	3381	no	named
+102	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_classify.cpp	7535	12102	37.7	4	3381	no	named
 103	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptTimeLine.cpp	7415	8642	14.2	24	2048	no	named
 104	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUD.cpp	7412	7835	5.4	51	1801	no	named
 105	src/Code/Libraries/Source/Apt/Apt.cpp	7362	14067	47.7	16	2046	no	named

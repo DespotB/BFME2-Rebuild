@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15T08:59:19Z revision=d2d1df80aa finished_files=989
+# measured_utc=2026-12-15T09:05:26Z revision=3df3d862f3 finished_files=989
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
 src/Code/GameEngine/Source/Common/System/WatchdogThread.cpp	11	1	86	2	real	0
@@ -221,6 +221,7 @@ src/Code/GameEngineDevice/Source/W3DDevice/GameLogic/W3DGhostObject.cpp	35	4	115
 src/Code/Libraries/Source/Compression/CompressionManager.cpp	13	4	1131	2	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCreateAHeroManager.cpp	38	4	1134	2	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Update/StealthUpdate.cpp	30	4	1929	2	real	0
+src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_classify.cpp	19	4	7535	2	real	0
 src/Code/GameEngine/Source/GameClient/MessageStream/CommandXlat.cpp	21	4	8359	2	real	0
 src/Code/GameEngine/Source/GameLogic/Object/SimpleObjectIterator.cpp	14	4	93	1	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Contain/TunnelContain.cpp	27	4	421	1	real	2
@@ -261,7 +262,6 @@ src/Code/Libraries/Source/debug/debug_stack.cpp	12	5	3123	4	real	0
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/OffensiveTactics/AIFlankAttackTactic.cpp	11	5	779	3	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpGameRules.cpp	21	5	1956	3	real	0
 src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/SiegeDeploySpecialPower.cpp	14	5	2581	3	real	0
-src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_classify.cpp	19	5	7581	3	real	0
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/ExpansionTactics/AISimpleExpansionTactic.cpp	9	5	433	2	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Update/DetachableRiderUpdate.cpp	11	5	1109	2	real	3
 src/Code/Libraries/Source/WWVegas/WW3D2/part_emt.cpp	32	5	3155	2	real	3
