@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=f8ff5d6756 left_out_written=57
+# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=8cb572f67f left_out_written=58
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -1154,7 +1154,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x00489D09	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/DozerAIUpdate.cpp	?destroyPhantomStructure@DozerAIUpdate@@UAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/DozerAIUpdate.cpp	none-found
 1	owned:MISSING	0x00489F7D	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/DozerAIUpdate.cpp	?createPhantomStructure@DozerAIUpdate@@UAEXPBVThingTemplate@@PAVPlayer@@PBVCoord3D@@M@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/DozerAIUpdate.cpp	none-found
 1	owned:MISSING	0x0048A69E	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/DozerAIUpdate.cpp	?update@DozerActionDoActionState@@UAE?AW4StateReturnType@@XZ	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/DozerAIUpdate.cpp	none-found
-1	owned:MISSING	0x0048B97A	src/Code/GameEngine/Source/GameLogic/Object/Update/FireWeaponUpdate.cpp	?Rva0048B97A_InitObject@@YAXPAVINI@@PAXHH@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/FireWeaponUpdate.cpp	none-found
 1	owned:MISSING	0x0048C30E	src/unk/O0048C258.cpp	?update@OilSpillUpdate@@UAE?AW4UpdateSleepTime@@XZ	src/unk/O0048C258.cpp	none-found
 1	owned:MISSING	0x0048D813	src/Code/GameEngine/Source/GameLogic/Object/Update/FloatUpdate.cpp	?update@FloatUpdate@@UAE?AW4UpdateSleepTime@@XZ	src/Code/GameEngine/Source/GameLogic/Object/Update/FloatUpdate.cpp	none-found
 1	owned:MISSING	0x0048E32E	src/unk/O0048E0F4.cpp	?update@FloodUpdate@@UAE?AW4UpdateSleepTime@@XZ	src/unk/O0048E0F4.cpp	none-found
