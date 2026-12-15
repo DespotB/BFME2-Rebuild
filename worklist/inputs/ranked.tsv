@@ -275,7 +275,7 @@ referrers	state	rva	file	symbol	first_referrer
 2	owned:MATCH	0x0027F28E	src/Code/GameEngine/Source/GameLogic/Map/TerrainLogic.cpp	?rva0027F28E@TerrainLogic@@QAEXPBVCoord3D@@MH@Z	src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/ElvenWoodSpecialPower.cpp
 2	owned:MISSING	0x0028DA28	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028DA28@Object@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Body/ActiveBody.cpp
 2	owned:MISSING	0x0028EBDA	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028EBDA@Object@@QAEX_N@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/FlammableUpdate.cpp
-2	owned:MISSING	0x0028F2C4	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028F2C4@Object@@QBEPAVBehaviorModule@@H@Z	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp
+2	owned:MATCH	0x0028F2C4	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028F2C4@Object@@QBEPAVBehaviorModule@@H@Z	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp
 2	owned:MISSING	0x0028F326	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028F326@Object@@QAEEIM@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/StealthUpdate.cpp
 2	owned:MATCH	0x0029130C	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0029130C@Object@@QAEXH@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp
 2	owned:MISSING	0x00293105	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva00293105@Object@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Update/PhysicsUpdate.cpp

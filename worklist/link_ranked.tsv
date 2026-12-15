@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=3cf269b0f3 left_out_written=82
+# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=c926781fe4 left_out_written=83
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -172,7 +172,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 2	owned:MISSING	0x00288C34	src/Code/GameEngine/Source/GameLogic/System/ExperienceLevelSystem.cpp	?FindExperienceLevelList@ExperienceLevelStore@@QBEPAVExperienceLevelList@@PBVExperienceTracker@@@Z	src/Code/GameEngine/Source/GameLogic/Object/ExperienceTracker.cpp	none-found
 2	owned:MISSING	0x0028DA28	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028DA28@Object@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Body/ActiveBody.cpp	none-found
 2	owned:MISSING	0x0028EBDA	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028EBDA@Object@@QAEX_N@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/FlammableUpdate.cpp	none-found
-2	owned:MISSING	0x0028F2C4	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028F2C4@Object@@QBEPAVBehaviorModule@@H@Z	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	none-found
 2	owned:MISSING	0x0028F326	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028F326@Object@@QAEEIM@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/StealthUpdate.cpp	none-found
 2	owned:MISSING	0x0028FC8F	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?setFiringConditionForCurrentWeapon@Object@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	none-found
 2	owned:MISSING	0x002904DC	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?getWorldspaceBestContactPoint@Object@@QBE_NPAVCoord3D@@PBV2@PBDHH_N@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp	none-found
