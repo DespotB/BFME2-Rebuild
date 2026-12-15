@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15T12:04:34Z revision=f0d316c840 finished_files=989
+# measured_utc=2026-12-15T12:08:15Z revision=b0751e0439 finished_files=989
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
 src/Code/GameEngine/Source/Common/System/WatchdogThread.cpp	11	1	86	2	real	0
@@ -514,6 +514,7 @@ src/Code/Libraries/Source/taintmanager/taintmanager_impl.cpp	36	24	2740	4	real	2
 src/Code/GameEngine/Source/GameLogic/Object/Update/ProductionUpdate.cpp	62	24	8163	4	real	1
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMainMenu.cpp	52	24	7324	3	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Tactical/InGameToggleStanceCommandButton.cpp	28	24	2440	1	real	0
+src/Code/GameEngine/Source/GameLogic/System/TerrainResourceManager.cpp	31	24	4531	1	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDArmyMemberIconMovieClip.cpp	34	24	1023	0	real	0
 src/Code/GameEngine/Source/GameClient/LivingWorld/InGameUI/StrategicInGameUIRegionDetailsStructuresPage.cpp	26	24	1373	0	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptTimeLine.cpp	41	24	7415	0	real	0
@@ -521,7 +522,6 @@ src/Code/GameEngine/Source/GameLogic/Object/Contain/TransportContain.cpp	35	25	5
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDRegionDetailsStructuresMovieClip.cpp	43	25	1376	1	real	0
 src/Code/GameEngine/Source/GameLogic/Map/PolygonTrigger.cpp	42	25	1831	1	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Tactical/SpellStore.cpp	37	25	4365	1	real	0
-src/Code/GameEngine/Source/GameLogic/System/TerrainResourceManager.cpp	31	25	4638	1	real	0
 src/Code/Libraries/Source/WWVegas/WWLib/TARGA.CPP	25	25	3571	0	real	0
 src/Code/GameEngine/Source/GameClient/MapUtil.cpp	53	26	10192	8	real	4
 src/Code/GameEngine/Source/Common/Thing/ThingFactory.cpp	49	26	2252	5	real	1

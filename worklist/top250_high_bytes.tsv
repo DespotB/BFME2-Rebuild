@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15T12:04:34Z revision=f0d316c840 total_unmatched_tus=2253 top_unmatched_bytes=2465684 total_unmatched_bytes=3463239
+# measured_utc=2026-12-15T12:08:15Z revision=b0751e0439 total_unmatched_tus=2253 top_unmatched_bytes=2465577 total_unmatched_bytes=3463132
 rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_bytes	has_zh_counterpart	category
 1	src/unk/O001BD670.cpp	99434	99434	0.0	122	11476	no	unk
 2	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	66860	89546	25.3	176	4605	yes	named
@@ -184,9 +184,9 @@ rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_byt
 182	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMapPreview.cpp	4752	7858	39.5	17	852	no	named
 183	src/Code/GameEngine/Source/GameClient/Eva.cpp	4652	6412	27.4	24	635	yes	named
 184	src/unk/G001101D7.cpp	4647	4952	6.2	7	1773	no	unk
-185	src/Code/GameEngine/Source/GameLogic/System/TerrainResourceManager.cpp	4638	5254	11.7	25	731	no	named
-186	src/unk/O001BB9C0.cpp	4626	4626	0.0	11	1509	no	unk
-187	src/Code/GameEngine/Source/GameClient/MessageStream/LookAtXlat.cpp	4573	4591	0.4	8	2087	yes	named
+185	src/unk/O001BB9C0.cpp	4626	4626	0.0	11	1509	no	unk
+186	src/Code/GameEngine/Source/GameClient/MessageStream/LookAtXlat.cpp	4573	4591	0.4	8	2087	yes	named
+187	src/Code/GameEngine/Source/GameLogic/System/TerrainResourceManager.cpp	4531	5254	13.8	24	731	no	named
 188	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldScoreKeeper.cpp	4520	4666	3.1	36	598	no	named
 189	src/Code/Libraries/Source/xfer/xfer_debug.cpp	4518	6977	35.2	4	4377	no	named
 190	src/unk/O0065C6B0.cpp	4510	4510	0.0	8	1048	no	unk
