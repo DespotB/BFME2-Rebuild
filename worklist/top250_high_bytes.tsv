@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15T16:02:06Z revision=382fac85ff total_unmatched_tus=2251 top_unmatched_bytes=2464927 total_unmatched_bytes=3461449
+# measured_utc=2026-12-15T16:05:51Z revision=d8805a039b total_unmatched_tus=2251 top_unmatched_bytes=2464512 total_unmatched_bytes=3461034
 rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_bytes	has_zh_counterpart	category
 1	src/unk/O001BD670.cpp	99434	99434	0.0	122	11476	no	unk
 2	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	66804	89546	25.4	175	4605	yes	named
@@ -53,9 +53,9 @@ rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_byt
 51	src/unk/O0012639E.cpp	12322	12322	0.0	4	11984	no	unk
 52	src/Code/GameEngine/Source/Common/RTS/Team.cpp	12176	25316	51.9	59	1163	yes	named
 53	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/FlatHeightMap.cpp	12026	12697	5.3	47	2768	yes	named
-54	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	11993	19818	39.5	47	1041	no	named
-55	src/Code/Libraries/Source/WWVegas/WW3D2/render2d.cpp	11902	13760	13.5	7	7476	yes	named
-56	src/unk/O0009AA0F.cpp	11761	11873	0.9	55	1984	no	unk
+54	src/Code/Libraries/Source/WWVegas/WW3D2/render2d.cpp	11902	13760	13.5	7	7476	yes	named
+55	src/unk/O0009AA0F.cpp	11761	11873	0.9	55	1984	no	unk
+56	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	11578	19818	41.6	46	1041	no	named
 57	src/Code/GameEngine/Source/GameClient/LivingWorld/LivingWorldManager.cpp	11495	11575	0.7	109	907	no	named
 58	src/Code/Libraries/Source/WWVegas/WW3D2/render2dsentence.cpp	11364	16601	31.5	23	2230	yes	named
 59	src/fesl/source/gamebrowser/gamebrowser.cpp	11189	11251	0.6	118	640	no	named

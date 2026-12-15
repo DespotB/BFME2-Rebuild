@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15T16:02:06Z revision=382fac85ff finished_files=991
+# measured_utc=2026-12-15T16:05:51Z revision=d8805a039b finished_files=991
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/Common/RTS/MpGameRules.cpp	2	1	160	3	real	0
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
@@ -586,9 +586,9 @@ src/Code/GameEngine/Source/GameLogic/System/LinearCampaignManager.cpp	71	47	5181
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/FlatHeightMap.cpp	58	47	12026	0	real	0
 src/Code/Libraries/Source/shroudmanager/shroudmanager_data.cpp	66	48	6406	16	real	1
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineLogin.cpp	105	49	14226	18	real	0
+src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	118	49	11578	9	real	3
 src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp	124	49	13370	6	real	2
 src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp	53	49	7705	1	real	0
-src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	118	50	11993	10	real	3
 src/Code/GameEngine/Source/GameLogic/Map/FireLogicSystem.cpp	68	50	8565	4	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Tactical/InGameHeroSelectInterface.cpp	54	50	7002	0	real	0
 src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	135	51	15125	8	real	32

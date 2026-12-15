@@ -943,7 +943,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x0028ECDB	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?canUnloadOnLandAt@Object@@QAE_NPAVCoord3D@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp
 1	owned:MISSING	0x002F3F7D	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	?cellCallback@MADStruct@@QAEHPAVPathfindCell@@0HH@Z	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp
 1	owned:MISSING	0x00374BC8	src/Code/GameEngine/Source/GameLogic/Object/Update/StealthUpdate.cpp	?changeVisualDisguise@StealthUpdate@@QAEXXZ	src/unk/O00374FD5.cpp
-1	owned:MISSING	0x003975B7	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	?checkForAutoPack@CastleBehavior@@QAE_NXZ	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp
+1	owned:MATCH	0x003975B7	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	?checkForAutoPack@CastleBehavior@@QAE_NXZ	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp
 1	owned:MISSING	0x002C59CE	src/unk/O002C58B3.cpp	?checkThreatInArea@AITarget@@QAEMPBVCoord3D@@@Z	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/AITactic.cpp
 1	owned:MISSING	0x00112FC0	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTerrainBackground.cpp	?checkUnsetEdges@W3DTerrainBackground@@QAEXHHHPA_N000@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTerrainBackground.cpp
 1	owned:MISSING	0x002C7D03	src/Code/GameEngine/Source/GameLogic/Object/WeaponSet.cpp	?chooseBestWeaponForTarget@WeaponSet@@QAE_NPBVObject@@0W4WeaponChoiceCriteria@@W4CommandSourceType@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp

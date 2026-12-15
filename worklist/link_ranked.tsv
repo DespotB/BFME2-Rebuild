@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=382fac85ff left_out_written=53
+# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=d8805a039b left_out_written=54
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -926,7 +926,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x003952D8	src/Code/GameEngine/Source/Common/System/BuildAssistant.cpp	?buildObjectNow@BuildAssistant@@UAEPAVObject@@PAV2@PBVThingTemplate@@PBVCoord3D@@MPAVPlayer@@@Z	src/Code/GameEngine/Source/Common/System/BuildAssistant.cpp	none-found
 1	owned:MISSING	0x0039585A	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	?mapLoadPostProcess@CastleBehavior@@UAEXPBVDict@@@Z	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	none-found
 1	owned:MISSING	0x00396311	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	?buildCastleStructure@CastleBehavior@@QAEPAVObject@@PAVBuildListInfo@@_N@Z	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	none-found
-1	owned:MISSING	0x003975B7	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	?checkForAutoPack@CastleBehavior@@QAE_NXZ	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	none-found
 1	owned:MISSING	0x00397E50	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	?clearPackedList@CastleBehavior@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	none-found
 1	owned:MISSING	0x003988BF	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	?teleportStragglersFromWallToGround@CastleBehavior@@QAEX_N@Z	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	none-found
 1	owned:MISSING	0x00398E4A	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	?rva00398E4A@CastleBehavior@@QAEXPAVDamageInfo@@@Z	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	none-found
