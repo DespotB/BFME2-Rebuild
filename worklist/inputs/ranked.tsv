@@ -1394,7 +1394,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x00467DE6	src/Code/GameEngine/Source/GameLogic/Object/Contain/TransportContain.cpp	?rva00467DE6@@YAXPAVINI@@PAX1PBX@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/TransportContain.cpp
 1	owned:MISSING	0x00469F3A	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp	?rva00469F3A@HordeContain@@QAEXPAVObject@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp
 1	owned:MISSING	0x0046E740	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp	?rva0046E740@HordeContain@@QAEXH@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp
-1	owned:MISSING	0x004884B7	src/unk/G004884AA.cpp	?rva004884B7@@YA_NPAVObject@@@Z	src/unk/G00596095.cpp
+1	owned:MATCH	0x004884B7	src/unk/G004884AA.cpp	?rva004884B7@@YA_NPAVObject@@@Z	src/unk/G00596095.cpp
 1	owned:MISSING	0x00491AD0	src/unk/O00491AD0.cpp	?rva00491AD0@AttachUpdate@@QAEXXZ	src/unk/O00491AD0.cpp
 1	owned:MISSING	0x00498FAA	src/Code/GameEngine/Source/GameLogic/Object/Behavior/GateOpenAndCloseBehavior.cpp	?rva00498FAA@GateOpenAndCloseBehavior@@AAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Behavior/GateOpenAndCloseBehavior.cpp
 1	owned:MISSING	0x004AB90A	src/unk/O004AB897.cpp	?rva004AB90A@LargeGroupAudioUpdate@@QAEXXZ	src/unk/O004AB897.cpp

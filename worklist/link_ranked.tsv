@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=f31ee65cba left_out_written=59
+# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=ba6df49374 left_out_written=60
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -1149,7 +1149,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x00486015	src/unk/O00485EE3.cpp	?onDie@DamageFilteredCreateObjectDie@@UAEXPBVDamageInfo@@@Z	src/unk/O00485EE3.cpp	none-found
 1	owned:MATCH	0x004867D7	src/Code/GameEngine/Source/GameLogic/Object/Die/RebuildHoleExposeDie.cpp	?GetSnapshotName@RebuildHoleExposeDie@@MBEPBDXZ	src/Code/GameEngine/Source/GameLogic/Object/Die/RebuildHoleExposeDie.cpp	none-found
 1	owned:MISSING	0x00488099	src/Code/GameEngine/Source/GameLogic/Object/Update/ProductionExitUpdate/DefaultProductionExitUpdate.cpp	?exitObjectViaDoor@DefaultProductionExitUpdate@@UAEXPAVObject@@W4ExitDoorType@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/ProductionExitUpdate/DefaultProductionExitUpdate.cpp	none-found
-1	owned:MISSING	0x004884B7	src/unk/G004884AA.cpp	?rva004884B7@@YA_NPAVObject@@@Z	src/unk/G00596095.cpp	none-found
 1	owned:MISSING	0x00489D09	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/DozerAIUpdate.cpp	?destroyPhantomStructure@DozerAIUpdate@@UAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/DozerAIUpdate.cpp	none-found
 1	owned:MISSING	0x00489F7D	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/DozerAIUpdate.cpp	?createPhantomStructure@DozerAIUpdate@@UAEXPBVThingTemplate@@PAVPlayer@@PBVCoord3D@@M@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/DozerAIUpdate.cpp	none-found
 1	owned:MISSING	0x0048A69E	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/DozerAIUpdate.cpp	?update@DozerActionDoActionState@@UAE?AW4StateReturnType@@XZ	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/DozerAIUpdate.cpp	none-found
