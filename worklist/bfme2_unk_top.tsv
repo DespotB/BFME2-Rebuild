@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15T17:30:36Z revision=6b1f17314d total_unk_unmatched_tus=1573 top_unk_unmatched_bytes=732887 total_unk_unmatched_bytes=918847
+# measured_utc=2026-12-15T17:34:26Z revision=b7916f6bbe total_unk_unmatched_tus=1573 top_unk_unmatched_bytes=732832 total_unk_unmatched_bytes=918792
 rank	tu	inferred_class	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_bytes	link_referrers_waiting	has_zh_counterpart
 1	src/unk/O001BD670.cpp	PlaneAddNoise_*	99434	99434	0.0	122	11476	2	no
 2	src/unk/O00030D10.cpp	EA::Allocator::GeneralAllocator	17449	17740	1.6	105	1495	11	no
@@ -116,7 +116,7 @@ rank	tu	inferred_class	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	l
 114	src/unk/O00656300.cpp	unidentified	1700	1964	13.4	15	223	0	no
 115	src/unk/O004E56B7.cpp	IngameNoticeDisplay	1697	1976	14.1	21	778	1	no
 116	src/unk/O0008EE9E.cpp	W3DDisplay	1663	1824	8.8	16	595	0	no
-117	src/unk/G000B225A.cpp	Matrix3D	1661	1894	12.3	48	552	0	yes
+117	src/unk/G000B225A.cpp	Matrix3D	1625	1894	14.2	46	552	0	yes
 118	src/unk/O000F0F98.cpp	W3DVolumetricShadow	1622	2411	32.7	7	790	0	yes
 119	src/unk/G00687960.cpp	SubtitleEntry	1620	1634	0.9	11	530	0	no
 120	src/unk/O000A273F.cpp	unidentified	1584	1584	0.0	2	1330	0	no
@@ -236,16 +236,16 @@ rank	tu	inferred_class	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	l
 234	src/unk/G005DC722.cpp	AITacticSiege	786	947	17.0	5	285	14	no
 235	src/unk/O00508B9E.cpp	AttributeModifierNugget	776	853	9.0	4	535	0	no
 236	src/unk/O003F8067.cpp	LivingWorldTutorial	772	772	0.0	32	61	0	yes
-237	src/unk/G00427810.cpp	unidentified	758	1052	27.9	2	739	0	no
-238	src/unk/O0044BD34.cpp	unidentified	758	799	5.1	9	191	6	no
-239	src/unk/O000CFA3C.cpp	W3DLightDraw	754	1527	50.6	2	467	2	no
-240	src/unk/O0065E930.cpp	unidentified	754	754	0.0	5	179	0	no
-241	src/unk/O00483C63.cpp	ClearanceTestingSlowDeathBehavior	751	1205	37.7	2	555	0	no
-242	src/unk/O000D07CB.cpp	W3DSailModelDraw	748	895	16.4	4	625	1	no
-243	src/unk/O003FD1FA.cpp	DelayedSplineCameraEventModule	748	748	0.0	14	201	0	no
-244	src/unk/O00106970.cpp	ConnectionManager	747	747	0.0	6	256	0	no
-245	src/unk/O0049125E.cpp	DamageFieldUpdate	741	1003	26.1	2	615	1	no
-246	src/unk/O0056C0A5.cpp	CellGrid	741	741	0.0	7	233	1	no
+237	src/unk/O0044BD34.cpp	unidentified	758	799	5.1	9	191	6	no
+238	src/unk/O000CFA3C.cpp	W3DLightDraw	754	1527	50.6	2	467	2	no
+239	src/unk/O0065E930.cpp	unidentified	754	754	0.0	5	179	0	no
+240	src/unk/O00483C63.cpp	ClearanceTestingSlowDeathBehavior	751	1205	37.7	2	555	0	no
+241	src/unk/O000D07CB.cpp	W3DSailModelDraw	748	895	16.4	4	625	1	no
+242	src/unk/O003FD1FA.cpp	DelayedSplineCameraEventModule	748	748	0.0	14	201	0	no
+243	src/unk/O00106970.cpp	ConnectionManager	747	747	0.0	6	256	0	no
+244	src/unk/O0049125E.cpp	DamageFieldUpdate	741	1003	26.1	2	615	1	no
+245	src/unk/O0056C0A5.cpp	CellGrid	741	741	0.0	7	233	1	no
+246	src/unk/G00427810.cpp	unidentified	739	1052	29.8	1	739	0	no
 247	src/unk/G000A89E3.cpp	D3DXTex::CLockVolume	738	757	2.5	22	178	0	no
 248	src/unk/O00458BE1.cpp	RampageBehavior	735	895	17.9	2	689	1	no
 249	src/unk/O0014CD63.cpp	AnimationAsset	732	813	10.0	7	310	2	no
