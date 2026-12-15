@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=e66be9334a left_out_written=89
+# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=63ea2b1cbf left_out_written=91
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -1059,7 +1059,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x00449E9A	src/Code/GameEngine/Source/GameNetwork/LANAPI.cpp	?RequestGameJoin@LANAPI@@UAEXPAVLANGameInfo@@ABUBfmeNetAddress@@@Z	src/Code/GameEngine/Source/GameNetwork/LANAPI.cpp	none-found
 1	owned:MISSING	0x0044AAED	src/Code/GameEngine/Source/GameNetwork/LANAPI.cpp	?update@LANAPI@@UAEXXZ	src/Code/GameEngine/Source/GameNetwork/LANAPI.cpp	none-found
 1	owned:MISSING	0x0044D330	src/unk/G0044D330.cpp	?rva0044D330@GameModePreferences@@QAE?AVUnicodeString@@XZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp	none-found
-1	owned:MISSING	0x0044DB54	src/unk/G0044D330.cpp	?rva0044DB54@GameModePreferences@@QAE_NPAH@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp	none-found
 1	owned:MISSING	0x0044E331	src/unk/O0044E12F.cpp	??1BloodthirstyUpdateModuleData@@UAE@XZ	src/unk/O0044E12F.cpp	none-found
 1	owned:MISSING	0x0044E374	src/unk/O0044E12F.cpp	?sacrificeHorde@BloodthirstyUpdate@@UAEXPAVObject@@W4CommandSourceType@@@Z	src/unk/O0044DFE0.cpp	none-found
 1	owned:MISSING	0x0044E6B8	src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp	?getDistanceSquaredToObject@Object@@QBEMPBV1@@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp	none-found
@@ -1150,7 +1149,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MATCH	0x0049060D	src/unk/O0049060D.cpp	?xfer@WanderAIUpdate@@MAEXPAVXfer@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/WanderAIUpdate.cpp	none-found
 1	owned:MISSING	0x00491316	src/unk/O0049125E.cpp	?update@DamageFieldUpdate@@UAE?AW4UpdateSleepTime@@XZ	src/unk/O0049125E.cpp	none-found
 1	owned:MISSING	0x00491AD0	src/unk/O00491AD0.cpp	?rva00491AD0@AttachUpdate@@QAEXXZ	src/unk/O00491AD0.cpp	none-found
-1	owned:MISSING	0x00491C84	src/unk/O00491AD0.cpp	?rva00491C84@AttachUpdate@@QAEXPAVCoord3D@@PBVObject@@@Z	src/unk/O00491AD0.cpp	none-found
 1	owned:MATCH	0x004925D5	src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/WeaponFireSpecialAbilityUpdate.cpp	?GetSnapshotName@WeaponFireSpecialAbilityUpdate@@MBEPBDXZ	src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/WeaponFireSpecialAbilityUpdate.cpp	none-found
 1	owned:MATCH	0x00493DA4	src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/SpecialPowerModule.cpp	?GetSnapshotName@SpecialPowerModule@@MBEPBDXZ	src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/SpecialPowerModule.cpp	none-found
 1	owned:MISSING	0x00494D7C	src/unk/O00494D60.cpp	??1WeaponModeSpecialPowerUpdateModuleData@@UAE@XZ	src/unk/O00494D60.cpp	none-found

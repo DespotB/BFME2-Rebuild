@@ -1397,7 +1397,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x00442BCC	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpGameSetup.cpp	?rva00442BCC@AptMpGameSetup@@QAE_NXZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpGameSetup.cpp
 1	owned:MISSING	0x00443538	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpGameSetup.cpp	?rva00443538@AptMpGameSetup@@QAEXH@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpGameSetup.cpp
 1	owned:MISSING	0x0044D330	src/unk/G0044D330.cpp	?rva0044D330@GameModePreferences@@QAE?AVUnicodeString@@XZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp
-1	owned:MISSING	0x0044DB54	src/unk/G0044D330.cpp	?rva0044DB54@GameModePreferences@@QAE_NPAH@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp
+1	owned:MATCH	0x0044DB54	src/unk/G0044D330.cpp	?rva0044DB54@GameModePreferences@@QAE_NPAH@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp
 1	owned:MISSING	0x0044E85E	src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp	?rva0044E85E@SpecialAbilityUpdate@@QAE_NPAVCoord3D@@M@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp
 1	owned:MISSING	0x0044FEB6	src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp	?rva0044FEB6@SpecialAbilityUpdate@@QAEPAVObject@@XZ	src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp
 1	owned:MISSING	0x00455C98	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/FoundationAIUpdate.cpp	?rva00455C98@FoundationAIUpdate@@AAE_NPBVThingTemplate@@PBVCoord3D@@MPAVPlayer@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/FoundationAIUpdate.cpp
@@ -1412,7 +1412,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x0046E740	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp	?rva0046E740@HordeContain@@QAEXH@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp
 1	owned:MISSING	0x004884B7	src/unk/G004884AA.cpp	?rva004884B7@@YA_NPAVObject@@@Z	src/unk/G00596095.cpp
 1	owned:MISSING	0x00491AD0	src/unk/O00491AD0.cpp	?rva00491AD0@AttachUpdate@@QAEXXZ	src/unk/O00491AD0.cpp
-1	owned:MISSING	0x00491C84	src/unk/O00491AD0.cpp	?rva00491C84@AttachUpdate@@QAEXPAVCoord3D@@PBVObject@@@Z	src/unk/O00491AD0.cpp
+1	owned:MATCH	0x00491C84	src/unk/O00491AD0.cpp	?rva00491C84@AttachUpdate@@QAEXPAVCoord3D@@PBVObject@@@Z	src/unk/O00491AD0.cpp
 1	owned:MISSING	0x00498FAA	src/Code/GameEngine/Source/GameLogic/Object/Behavior/GateOpenAndCloseBehavior.cpp	?rva00498FAA@GateOpenAndCloseBehavior@@AAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Behavior/GateOpenAndCloseBehavior.cpp
 1	owned:MISSING	0x004AB90A	src/unk/O004AB897.cpp	?rva004AB90A@LargeGroupAudioUpdate@@QAEXXZ	src/unk/O004AB897.cpp
 1	owned:MISSING	0x004ABAAA	src/unk/O004AB897.cpp	?rva004ABAAA@LargeGroupAudioUpdate@@UBEHXZ	src/unk/O004AB897.cpp
