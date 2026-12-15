@@ -1144,7 +1144,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x001EC3B5	src/Code/GameEngine/Source/GameLogic/System/LinearCampaignManager.cpp	?onCurrentMissionWon@LinearCampaign@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/System/LinearCampaignManager.cpp
 1	owned:MISSING	0x004BB176	src/unk/G004BB176.cpp	?onDamage@HordeTransportContainDamage@@UAEXPAVDamageInfo@@@Z	src/unk/O004BB0CC.cpp
 1	owned:MATCH	0x004B59AF	src/Code/GameEngine/Source/GameLogic/Object/Upgrade/CostModifierUpgrade.cpp	?onDelete@SpellRechargeModifierUpgrade@@UAEXXZ	src/unk/O004B5D0B.cpp
-1	owned:MISSING	0x00290496	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?onDeselectedByPlayer@Object@@QAEXPAVPlayer@@@Z	src/unk/O0023C8DA.cpp
+1	owned:MATCH	0x00290496	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?onDeselectedByPlayer@Object@@QAEXPAVPlayer@@@Z	src/unk/O0023C8DA.cpp
 1	owned:MISSING	0x00486015	src/unk/O00485EE3.cpp	?onDie@DamageFilteredCreateObjectDie@@UAEXPBVDamageInfo@@@Z	src/unk/O00485EE3.cpp
 1	owned:MISSING	0x00482C4A	src/Code/GameEngine/Source/GameLogic/Object/Behavior/FireWeaponWhenDeadBehavior.cpp	?onDie@FireWeaponWhenDeadBehavior@@UAEXPBVDamageInfo@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Behavior/FireWeaponWhenDeadBehavior.cpp
 1	owned:MISSING	0x00298517	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?onDie@Object@@QAEXPAVDamageInfo@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Body/InactiveBody.cpp
@@ -1161,7 +1161,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x00369064	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/GiantBirdAIUpdate.cpp	?onEnter@GiantBirdNormalFlightState@@UAE?AW4StateReturnType@@XZ	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/GiantBirdAIUpdate.cpp
 1	owned:MISSING	0x0034B889	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?onExit@AIAttackState@@UAEXW4StateExitType@@@Z	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
 1	owned:MISSING	0x0036939B	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/GiantBirdAIUpdate.cpp	?onExit@AIGiantBirdAttackState@@UAEXW4StateExitType@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/GiantBirdAIUpdate.cpp
-1	owned:MISSING	0x0029041B	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?onSelectedByPlayer@Object@@QAEXPAVPlayer@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp
+1	owned:MATCH	0x0029041B	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?onSelectedByPlayer@Object@@QAEXPAVPlayer@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp
 1	owned:MISSING	0x002AA559	src/Code/GameEngine/Source/Common/RTS/Player.cpp	?onStructureCreated@Player@@QAEXPAVObject@@0@Z	src/unk/G004B37CA.cpp
 1	owned:MISSING	0x00343DD8	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	?outOfWeaponRangeObject@@YA_NPAX0@Z	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
 1	owned:MATCH	0x000B937E	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DScriptedModelDraw.cpp	?parse@ModelConditionFlags@@QAEXPAVINI@@PAVAsciiString@@@Z	src/Code/GameEngine/Source/GameLogic/Object/WeaponSet.cpp
