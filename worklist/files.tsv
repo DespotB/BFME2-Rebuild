@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15T17:19:40Z revision=30f910f940 finished_files=991
+# measured_utc=2026-12-15T17:20:59Z revision=f8ff5d6756 finished_files=991
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/Common/RTS/MpGameRules.cpp	2	1	160	3	real	0
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
@@ -595,8 +595,8 @@ src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUD.cpp	73	5
 src/Code/Libraries/Source/core/source/dirtysock/pc/dirtynetwin.c	52	52	9548	0	none	0
 src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/GiantBirdAIUpdate.cpp	115	53	15246	11	real	1
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/AutoResolve/LivingWorldAutoResolveBattle.cpp	58	54	5755	0	real	0
+src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldCampaignObjects.cpp	67	56	6181	3	real	0
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldBattle.cpp	82	57	6084	0	real	0
-src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldCampaignObjects.cpp	67	58	6219	3	real	0
 src/Code/GameEngine/Source/GameClient/LivingWorld/LivingWorld.cpp	62	58	5702	1	real	1
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldPlayer.cpp	81	58	6058	0	real	2
 src/Code/GameEngine/Source/Common/RTS/Team.cpp	181	60	12176	34	real	1
