@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=1495a009ae left_out_written=75
+# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=92b3b11b8e left_out_written=78
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -1379,9 +1379,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x00523825	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptStrategicPlayerStatus.cpp	??0AptStrategicPlayerStatus@@QAE@PAX@Z	src/unk/G002D1E55.cpp	none-found
 1	owned:MISSING	0x0052493F	src/unk/G0052493F.cpp	?rva0052493F@AptOnlineCustomMatch@@QAEXXZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineCustomMatch.cpp	none-found
 1	owned:MISSING	0x0052CFB1	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldCampaign.cpp	??1LivingWorldCampaign@@UAE@XZ	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldCampaign.cpp	none-found
-1	owned:MISSING	0x0052DB11	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_cell.cpp	?rva0052DB11@PathfindCell@@QAE_NH@Z	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	none-found
-1	owned:MISSING	0x0052DB4D	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_cell.cpp	?rva0052DB4D@PathfindCell@@QAE_NH@Z	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	none-found
-1	owned:MISSING	0x0052DB73	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_cell.cpp	?rva0052DB73@PathfindCell@@QAE_NH@Z	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	none-found
 1	owned:MISSING	0x0052E001	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_classify.cpp	?rva0052E001@PathfindCell@@QAE_N_N@Z	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_classify.cpp	none-found
 1	owned:MISSING	0x0052E914	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_classify.cpp	?rva0052E914@Pathfinder@@QAEXHHPAVPathfindCell@@PAVBridge@@_N0M@Z	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_classify.cpp	none-found
 1	owned:MISSING	0x00530212	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_classify.cpp	?rva00530212@Pathfinder@@QAEXPAVObject@@_N11@Z	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	none-found

@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15T08:22:47Z revision=1495a009ae finished_files=989
+# measured_utc=2026-12-15T08:53:16Z revision=92b3b11b8e finished_files=989
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
 src/Code/GameEngine/Source/Common/System/WatchdogThread.cpp	11	1	86	2	real	0
@@ -341,6 +341,7 @@ src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDCommandBu
 src/stlport-4.6/STLport-4.6/src/fstream.cpp	26	8	508	0	none	0
 src/Code/GameEngine/Source/Common/System/DataChunk.cpp	50	8	643	0	real	0
 src/Code/GameEngine/Source/GameClient/Gui/ControlBar/RadialWindowController.cpp	11	8	685	0	real	0
+src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_cell.cpp	26	8	859	0	real	0
 src/Code/GameEngine/Source/GameLogic/System/CrateSystem.cpp	14	8	1023	0	real	7
 src/Code/GameEngine/Source/GameLogic/System/DelayedExperienceLevelGrantSystem.cpp	10	8	1286	0	real	0
 src/fesl/source/gamebrowser/gamebrowserpinger.cpp	8	8	1309	0	none	0
@@ -378,7 +379,6 @@ src/Code/GameEngine/Source/GameClient/Gui/LoadScreen.cpp	21	10	2016	0	real	2
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AIBaseBuilder/AIBase.cpp	10	10	2083	0	draft	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DBuffBuffer.cpp	20	10	5056	0	real	0
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/TargetlessTactics/AIStructureCreepTactic.cpp	16	11	3558	5	real	0
-src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_cell.cpp	26	11	995	3	real	0
 src/Code/GameEngine/Source/GameLogic/ScriptEngine/VictoryConditions.cpp	22	11	2169	3	real	5
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMessenger.cpp	24	11	2929	3	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineStats.cpp	16	11	3552	3	real	0

@@ -2,7 +2,7 @@
 
 How much of the original game (version 1.06) has been rebuilt as source code that compiles back to the same machine code. Measured automatically after every change; nobody edits this page.
 
-Measured **15 December 2026**. The code figures describe commit [`1495a009aef7`](https://github.com/Open-BFME/BFME2-Rebuild/commit/1495a009aef7c4ce632d8533e6e11e1a695ce2dc) (15 December 2026, 08:22 UTC); the build checks run every day.
+Measured **15 December 2026**. The code figures describe commit [`92b3b11b8e5d`](https://github.com/Open-BFME/BFME2-Rebuild/commit/92b3b11b8e5d55beb2eaddf85eb9ed4ef4e64ffd) (15 December 2026, 08:53 UTC); the build checks run every day.
 
 ![Progress](progress.svg)
 
@@ -10,17 +10,17 @@ Measured **15 December 2026**. The code figures describe commit [`1495a009aef7`]
 
 ![The four figures](detail.svg)
 
-**Byte match**: `█████████░░░░░░░░░░░` 43.6% (2,764,408 of 6,333,397 bytes)  
+**Byte match**: `█████████░░░░░░░░░░░` 43.7% (2,764,544 of 6,333,397 bytes)  
 How much of the original game's code, by size, our source code compiles back to byte for byte.
 
 **Linking**: `█████████████░░░░░░░` 65.2% (8,455 of 12,972 names)  
 How many of the names the game needs to be assembled into one program our source already provides.
 Measured by the daily build of commit [`8f89b4aaf783`](https://github.com/Open-BFME/BFME2-Rebuild/commit/8f89b4aaf783184479bdc05fae26eba6ba3282e6) (14 December 2026), which can be newer or older than the commit the other figures describe.
 
-**Code proven**: `██████░░░░░░░░░░░░░░` 31.7% (2,010,679 of 6,333,397 bytes)  
+**Code proven**: `██████░░░░░░░░░░░░░░` 31.7% (2,010,815 of 6,333,397 bytes)  
 How much of the code, by size, is byte-matched and also confirmed at every place it refers to other code or data, so the match cannot be a coincidence.
 
-**Finished functions**: `███████░░░░░░░░░░░░░` 33.6% (13,948 of 41,563 functions)  
+**Finished functions**: `███████░░░░░░░░░░░░░` 33.6% (13,951 of 41,563 functions)  
 Functions that are proven, sit in a properly named source file, and belong to a class declared in a final header. Counted in functions, not bytes: small functions are often finished first, so this figure can be ahead of the byte figures.
 
 ## Does the rebuilt game run?
@@ -39,7 +39,7 @@ Byte match, by size, in each part of the source tree, largest part first.
 
 | Part | Byte match | Bar |
 | --- | ---: | --- |
-| Game engine: GameLogic | 40.8% (621,062 of 1,520,457 bytes) | `████████░░░░░░░░░░░░` |
+| Game engine: GameLogic | 40.9% (621,198 of 1,520,457 bytes) | `████████░░░░░░░░░░░░` |
 | Game libraries | 64.5% (706,610 of 1,094,874 bytes) | `█████████████░░░░░░░` |
 | Game engine: GameClient | 36.5% (310,600 of 851,114 bytes) | `███████░░░░░░░░░░░░░` |
 | Platform layer: W3DDevice | 34.1% (181,503 of 531,547 bytes) | `███████░░░░░░░░░░░░░` |
@@ -66,6 +66,7 @@ Provisional class declarations still in use (files under `include/Draft/` that s
 
 | Commit | Date | Byte match | Linking | Proven | Finished |
 | --- | --- | ---: | ---: | ---: | ---: |
+| [`92b3b11b8e5d`](https://github.com/Open-BFME/BFME2-Rebuild/commit/92b3b11b8e5d55beb2eaddf85eb9ed4ef4e64ffd) | 15 December 2026, 08:53 UTC | 43.65% | 65.18% (build `8f89b4a`) | 31.75% | 33.57% |
 | [`1495a009aef7`](https://github.com/Open-BFME/BFME2-Rebuild/commit/1495a009aef7c4ce632d8533e6e11e1a695ce2dc) | 15 December 2026, 08:22 UTC | 43.65% | 65.18% (build `8f89b4a`) | 31.75% | 33.56% |
 | [`31cbca3e308d`](https://github.com/Open-BFME/BFME2-Rebuild/commit/31cbca3e308ddce826cfd561d2afbbbddab01061) | 15 December 2026, 08:05 UTC | 43.65% | 65.18% (build `8f89b4a`) | 31.75% | 33.56% |
 | [`9743def1f2de`](https://github.com/Open-BFME/BFME2-Rebuild/commit/9743def1f2de853b6c2f247515a923640ffae10a) | 15 December 2026, 05:44 UTC | 43.65% | 65.18% (build `8f89b4a`) | 31.75% | 33.56% |
@@ -95,6 +96,5 @@ Provisional class declarations still in use (files under `include/Draft/` that s
 | [`857dd577d696`](https://github.com/Open-BFME/BFME2-Rebuild/commit/857dd577d696d621405532deeeef17f164b50df9) | 14 December 2026, 04:55 UTC | 42.95% | 65.12% (build `44057e4`) | 31.35% | 33.31% |
 | [`d9bcbb4a6aa8`](https://github.com/Open-BFME/BFME2-Rebuild/commit/d9bcbb4a6aa8a85c2bfebe8df9ee92559b5aedb3) | 14 December 2026, 03:05 UTC | 42.94% | 65.12% (build `44057e4`) | 31.34% | 33.30% |
 | [`9db64571f434`](https://github.com/Open-BFME/BFME2-Rebuild/commit/9db64571f4344af69b776a77cbacfcf8f9ca88b8) | 14 December 2026, 02:47 UTC | 42.94% | 65.12% (build `44057e4`) | 31.33% | 33.29% |
-| [`642d18fa1b49`](https://github.com/Open-BFME/BFME2-Rebuild/commit/642d18fa1b49efbad8bd6977829639f7b13fd3ab) | 14 December 2026, 02:41 UTC | 42.90% | 65.12% (build `44057e4`) | 31.31% | 33.29% |
 
 How each figure is computed, with its exact formula: [ci/progress/README.md](https://github.com/Open-BFME/BFME2-Rebuild/blob/main/ci/progress/README.md).
