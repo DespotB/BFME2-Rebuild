@@ -1430,8 +1430,8 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x004CA167	src/unk/O004C9DC9.cpp	?rva004CA167@AnimationSoundTree@@QAEXPAX@Z	src/unk/O004C9DC9.cpp
 1	owned:MISSING	0x004DCAD2	src/Code/GameEngine/Source/GameLogic/System/EmotionNugget.cpp	?rva004DCAD2@EmotionTrackerUpdateEntry@@QAEXPAVINI@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/EmotionTrackerUpdate.cpp
 1	owned:MISSING	0x004DD637	src/Code/GameEngine/Source/GameLogic/Pathfinder/PathfinderPosGoalManager.cpp	?rva004DD637@PathfinderPosGoalManager@@QAE_NXZ	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp
-1	owned:MISSING	0x004DD80A	src/Code/GameEngine/Source/GameLogic/Pathfinder/PathfinderPosGoalManager.cpp	?rva004DD80A@PathfinderPosGoalManager@@QAE_NPAVCoord3D@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp
-1	owned:MISSING	0x004DD84D	src/Code/GameEngine/Source/GameLogic/Pathfinder/PathfinderPosGoalManager.cpp	?rva004DD84D@PathfinderPosGoalManager@@QAE_NPAVCoord3D@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp
+1	owned:MATCH	0x004DD80A	src/Code/GameEngine/Source/GameLogic/Pathfinder/PathfinderPosGoalManager.cpp	?rva004DD80A@PathfinderPosGoalManager@@QAE_NPAVCoord3D@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp
+1	owned:MATCH	0x004DD84D	src/Code/GameEngine/Source/GameLogic/Pathfinder/PathfinderPosGoalManager.cpp	?rva004DD84D@PathfinderPosGoalManager@@QAE_NPAVCoord3D@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp
 1	owned:MISSING	0x004DE24B	src/Code/GameEngine/Source/GameLogic/Pathfinder/PathfinderPosGoalManager.cpp	?rva004DE24B@PathfinderPosGoalManager@@QAEXH@Z	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp
 1	owned:MISSING	0x004DE2ED	src/Code/GameEngine/Source/GameLogic/Pathfinder/PathfinderPosGoalManager.cpp	?rva004DE2ED@PathfinderPosGoalManager@@QAE_NXZ	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp
 1	owned:MISSING	0x004DE4E2	src/Code/GameEngine/Source/GameLogic/Pathfinder/PathfinderPosGoalManager.cpp	?rva004DE4E2@PathfinderPosGoalManager@@QAEXH@Z	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp

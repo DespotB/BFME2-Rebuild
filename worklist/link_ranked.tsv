@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=9743def1f2 left_out_written=71
+# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=31cbca3e30 left_out_written=73
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -1291,8 +1291,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x004DCAD2	src/Code/GameEngine/Source/GameLogic/System/EmotionNugget.cpp	?rva004DCAD2@EmotionTrackerUpdateEntry@@QAEXPAVINI@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/EmotionTrackerUpdate.cpp	none-found
 1	owned:MISSING	0x004DD2C0	src/Code/GameEngine/Source/GameLogic/System/EmotionNugget.cpp	?OnDeactivation@EmotionNugget@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Update/EmotionTrackerUpdate.cpp	none-found
 1	owned:MISSING	0x004DD637	src/Code/GameEngine/Source/GameLogic/Pathfinder/PathfinderPosGoalManager.cpp	?rva004DD637@PathfinderPosGoalManager@@QAE_NXZ	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	none-found
-1	owned:MISSING	0x004DD80A	src/Code/GameEngine/Source/GameLogic/Pathfinder/PathfinderPosGoalManager.cpp	?rva004DD80A@PathfinderPosGoalManager@@QAE_NPAVCoord3D@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	none-found
-1	owned:MISSING	0x004DD84D	src/Code/GameEngine/Source/GameLogic/Pathfinder/PathfinderPosGoalManager.cpp	?rva004DD84D@PathfinderPosGoalManager@@QAE_NPAVCoord3D@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	none-found
 1	owned:MISSING	0x004DD8FA	src/Code/GameEngine/Source/GameLogic/Pathfinder/PathfinderPosGoalManager.cpp	?RemoveObjPtr@PathfinderPosGoalManager@@QAEXPAURva004DD843Slot@@@Z	src/Code/GameEngine/Source/GameLogic/Pathfinder/PathfinderPosGoalManager.cpp	none-found
 1	owned:MISSING	0x004DDF51	src/Code/GameEngine/Source/GameLogic/Pathfinder/PathfinderPosGoalManager.cpp	?AddObjPtr@PathfinderPosGoalManager@@QAEXPAURva004DD843Slot@@@Z	src/Code/GameEngine/Source/GameLogic/Pathfinder/PathfinderPosGoalManager.cpp	none-found
 1	owned:MISSING	0x004DE24B	src/Code/GameEngine/Source/GameLogic/Pathfinder/PathfinderPosGoalManager.cpp	?rva004DE24B@PathfinderPosGoalManager@@QAEXH@Z	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	none-found
