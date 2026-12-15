@@ -29,7 +29,7 @@ rank	tu	inferred_class	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	l
 27	src/unk/O005687FF.cpp	LargeGroupAudioSoundKeyPair	5122	5311	3.6	40	913	0	no
 28	src/unk/O000F839B.cpp	unidentified	5084	6204	18.1	2	4257	0	no
 29	src/unk/G00177923.cpp	unidentified	4895	5412	9.6	5	3781	0	no
-30	src/unk/O00001705.cpp	WinMain	4805	5063	5.1	22	1388	0	yes
+30	src/unk/O00001705.cpp	WinMain	4805	5063	5.1	22	1388	1	yes
 31	src/unk/G001101D7.cpp	W3DAptRenderer	4647	4952	6.2	7	1773	1	no
 32	src/unk/O001BB9C0.cpp	VP6_*	4626	4626	0.0	11	1509	0	no
 33	src/unk/O0065C6B0.cpp	unidentified	4510	4510	0.0	8	1048	0	no
