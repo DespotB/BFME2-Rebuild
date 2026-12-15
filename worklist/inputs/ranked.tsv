@@ -1295,7 +1295,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x0028449F	src/Code/GameEngine/Source/GameLogic/Map/TerrainLogic.cpp	?rva0028449F@TerrainLogic@@QAEXPBVCoord3D@@ABVGeometryInfo@@M@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/DozerAIUpdate.cpp
 1	owned:MISSING	0x0028641F	src/Code/GameEngine/Source/GameLogic/Map/FireLogicSystem.cpp	?rva0028641F@FireLogicSystem@@QAEXIPBVCoord3D@@@Z	src/Code/GameEngine/Source/GameLogic/Map/TerrainLogic.cpp
 1	owned:MISSING	0x00286CC4	src/Code/GameEngine/Source/GameLogic/Map/FireLogicSystem.cpp	?rva00286CC4@FireLogicSystem@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/Map/FireLogicSystem.cpp
-1	owned:MISSING	0x0028B31A	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028B31A@Object@@QAEXPAVPolygonTrigger@@@Z	src/Code/GameEngine/Source/GameLogic/System/GameLogic.cpp
+1	owned:MATCH	0x0028B31A	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028B31A@Object@@QAEXPAVPolygonTrigger@@@Z	src/Code/GameEngine/Source/GameLogic/System/GameLogic.cpp
 1	owned:MISSING	0x0028CDB6	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028CDB6@Object@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeMeleeAmoeba.cpp
 1	owned:MISSING	0x0028D680	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028D680@Object@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/System/GameLogic.cpp
 1	owned:MISSING	0x00294759	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva00294759@Object@@QAEXH@Z	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp

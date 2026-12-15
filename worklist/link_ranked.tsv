@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=731ce7fb2f left_out_written=80
+# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=772d807004 left_out_written=81
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -663,7 +663,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x00286926	src/Code/GameEngine/Source/GameLogic/Map/FireLogicSystem.cpp	?ChangeBurnRate@FireLogicSystem@@QAEXHHHH_N@Z	src/Code/GameEngine/Source/GameLogic/Map/FireLogicSystem.cpp	none-found
 1	owned:MISSING	0x00286AB4	src/Code/GameEngine/Source/GameLogic/Map/FireLogicSystem.cpp	?ChangeBurnRate@FireLogicSystem@@QAEXPBVCoord3D@@0MHHHH_N@Z	src/Code/GameEngine/Source/GameLogic/Map/FireLogicSystem.cpp	none-found
 1	owned:MISSING	0x00286CC4	src/Code/GameEngine/Source/GameLogic/Map/FireLogicSystem.cpp	?rva00286CC4@FireLogicSystem@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/Map/FireLogicSystem.cpp	none-found
-1	owned:MISSING	0x0028B31A	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028B31A@Object@@QAEXPAVPolygonTrigger@@@Z	src/Code/GameEngine/Source/GameLogic/System/GameLogic.cpp	none-found
 1	owned:MISSING	0x0028CDB6	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028CDB6@Object@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeMeleeAmoeba.cpp	none-found
 1	owned:MISSING	0x0028D680	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028D680@Object@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/System/GameLogic.cpp	none-found
 1	owned:MISSING	0x0028E1AC	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?getSingleLogicalBonePositionOnTurret@Object@@QBE_NW4WhichTurretType@@PBDPAVCoord3D@@PAVMatrix3D@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/LaserUpdate.cpp	none-found
