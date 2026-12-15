@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=31cbca3e30 left_out_written=73
+# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=1495a009ae left_out_written=75
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -1590,8 +1590,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x006D0930	src/Code/Libraries/Source/Apt/AptLoad.cpp	?updatePlaybackState@AptEntryVector@@QAEXPBVEAStringC@@HHH@Z	src/Code/Libraries/Source/Apt/AptLoad.cpp	none-found
 1	owned:MISSING	0x006D0D70	src/Code/Libraries/Source/Apt/AptLoad.cpp	?unload@AptNamedList@@QAEXABVEAStringC@@@Z	src/Code/Libraries/Source/Apt/Apt.cpp	none-found
 1	owned:MISSING	0x006D1230	src/Code/Libraries/Source/Apt/AptLoad.cpp	?insert@AptBlockVector@@QAEXABQAUAptBlockRef@@0ABUAptBlockIterator@@@Z	src/Code/Libraries/Source/Apt/AptLoad.cpp	none-found
-1	owned:MATCH	0x006D3C20	src/Code/Libraries/Source/Apt/string/EAString.cpp	?FreeAndNull@EAStringC@@QAEXXZ	src/Code/Libraries/Source/Apt/AptNativeHash.cpp	none-found
-1	owned:MATCH	0x006D3D10	src/Code/Libraries/Source/Apt/string/EAString.cpp	?UpdateHashValue@EAStringC@@QBEGXZ	src/Code/Libraries/Source/Apt/AptNativeHash.cpp	none-found
 1	owned:MISSING	0x006D47F0	src/Code/Libraries/Source/Apt/string/EAString.cpp	?rva006D47F0@EAStringC@@QAEHPBD0@Z	src/Code/Libraries/Source/Apt/string/EAString.cpp	none-found
 1	owned:MATCH	0x006D4F00	src/Code/Libraries/Source/Apt/string/EAString.cpp	??YEAStringC@@QAEAAV0@ABV0@@Z	src/Code/Libraries/Source/Apt/AptCharacter.cpp	unclear
 1	owned:MATCH	0x006D50A0	src/Code/Libraries/Source/Apt/string/EAString.cpp	??YEAStringC@@QAEAAV0@PBD@Z	src/Code/Libraries/Source/Apt/AptDate.cpp	unclear
