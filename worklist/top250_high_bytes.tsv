@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15T13:43:42Z revision=4a2a2bafbc total_unmatched_tus=2252 top_unmatched_bytes=2465521 total_unmatched_bytes=3462452
+# measured_utc=2026-12-15T13:44:38Z revision=29e620364f total_unmatched_tus=2252 top_unmatched_bytes=2465447 total_unmatched_bytes=3462378
 rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_bytes	has_zh_counterpart	category
 1	src/unk/O001BD670.cpp	99434	99434	0.0	122	11476	no	unk
 2	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	66804	89546	25.4	175	4605	yes	named
@@ -7,7 +7,7 @@ rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_byt
 5	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	47475	79584	40.3	174	3805	yes	named
 6	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp	42535	82321	48.3	122	18589	yes	named
 7	src/Code/Libraries/Source/core/source/proto/protossl.c	41517	41517	0.0	123	3803	no	named
-8	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	40620	59205	31.4	190	3525	yes	named
+8	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	40546	59205	31.5	189	3525	yes	named
 9	src/Code/GameEngine/Source/GameLogic/System/GameLogic.cpp	38050	41397	8.1	76	2437	yes	named
 10	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp	36911	49427	25.3	100	2966	no	named
 11	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldLogic.cpp	34542	40123	13.9	265	3058	no	named

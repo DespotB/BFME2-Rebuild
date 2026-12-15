@@ -337,7 +337,7 @@ referrers	state	rva	file	symbol	first_referrer
 2	owned:MATCH	0x003FF0E7	src/Code/GameEngine/Source/GameNetwork/GameInfo.cpp	?set@Rva003FF0E7DwordSlot@@QAEXH@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpGameSetup.cpp
 2	owned:MISSING	0x00504EAD	src/unk/O00504682.cpp	?set@Rva00504EADCurve@@QAE_NMMMM@Z	src/unk/G004ACBF8.cpp
 2	owned:MATCH	0x00318B09	src/unk/G00318A87.cpp	?setDisconnectFrame@NetDisconnectFrameCommandMsg@@QAEXI@Z	src/Code/GameEngine/Source/GameNetwork/ConnectionManager.cpp
-2	owned:MISSING	0x0028FC8F	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?setFiringConditionForCurrentWeapon@Object@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
+2	owned:MATCH	0x0028FC8F	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?setFiringConditionForCurrentWeapon@Object@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
 2	owned:MATCH	0x00318B09	src/unk/G00318A87.cpp	?setFirst@NetRequestPlayerLeaveCommandMsg@@QAEXH@Z	src/Code/GameEngine/Source/GameNetwork/ConnectionManager.cpp
 2	owned:MATCH	0x00318B09	src/unk/G00318A87.cpp	?setFirstFrame@NetRequestFrameDataCommandMsg@@QAEXI@Z	src/Code/GameEngine/Source/GameNetwork/ConnectionManager.cpp
 2	owned:MATCH	0x00317B9B	src/unk/G00317B9B.cpp	?setLastFrame@NetRequestFrameDataCommandMsg@@QAEXI@Z	src/Code/GameEngine/Source/GameNetwork/ConnectionManager.cpp
