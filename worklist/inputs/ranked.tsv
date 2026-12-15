@@ -270,7 +270,7 @@ referrers	state	rva	file	symbol	first_referrer
 2	owned:MISSING	0x002197A6	src/Code/GameEngine/Source/GameLogic/Object/CreateAHero.cpp	?rva002197A6@CreateAHeroManager@@QAEPAVCreateAHeroData@@H@Z	src/Code/GameEngine/Source/Common/Thing/ThingTemplate.cpp
 2	owned:MISSING	0x002239E2	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?rva002239E2@AptPlayer@@QAEXABVAsciiString@@PBVImage@@@Z	src/Code/GameEngine/Source/GameClient/Gui/AptCallbackAdders.cpp
 2	owned:MISSING	0x0028CDB6	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028CDB6@Object@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
-2	owned:MISSING	0x0028DA28	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028DA28@Object@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Body/ActiveBody.cpp
+2	owned:MATCH	0x0028DA28	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028DA28@Object@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Body/ActiveBody.cpp
 2	owned:MISSING	0x0028EBDA	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028EBDA@Object@@QAEX_N@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/FlammableUpdate.cpp
 2	owned:MISSING	0x0028F326	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028F326@Object@@QAEEIM@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/StealthUpdate.cpp
 2	owned:MISSING	0x00295F05	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva00295F05@Object@@QAEX_N@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeMeleeHoldGround.cpp
@@ -290,7 +290,7 @@ referrers	state	rva	file	symbol	first_referrer
 2	owned:MISSING	0x0043FA68	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpGameSetup.cpp	?rva0043FA68@AptMpGameSetup@@QAEXPAVGameInfo@@@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp
 2	owned:MISSING	0x0044303D	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpGameSetup.cpp	?rva0044303D@AptMpGameSetup@@QAEXXZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp
 2	owned:MISSING	0x0044D774	src/unk/G0044D330.cpp	?rva0044D774@GameModePreferences@@QAE_NPAVGameSlot@@@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp
-2	owned:MISSING	0x0044D836	src/unk/G0044D330.cpp	?rva0044D836@GameModePreferences@@QAEHXZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp
+2	owned:MATCH	0x0044D836	src/unk/G0044D330.cpp	?rva0044D836@GameModePreferences@@QAEHXZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp
 2	owned:MATCH	0x0044D88C	src/unk/G0044D330.cpp	?rva0044D88C@GameModePreferences@@QAEHXZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp
 2	owned:MISSING	0x0044D986	src/unk/G0044D330.cpp	?rva0044D986@GameModePreferences@@QAE?AVAsciiString@@XZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp
 2	owned:MATCH	0x0044DDFB	src/unk/G0044D330.cpp	?rva0044DDFB@GameModePreferences@@QAEXPAH@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp
