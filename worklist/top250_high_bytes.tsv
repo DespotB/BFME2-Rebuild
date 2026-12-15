@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15T19:32:13Z revision=8c7ad17d38 total_unmatched_tus=2248 top_unmatched_bytes=2463868 total_unmatched_bytes=3458820
+# measured_utc=2026-12-15T19:33:29Z revision=fb17b458ca total_unmatched_tus=2248 top_unmatched_bytes=2463694 total_unmatched_bytes=3458646
 rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_bytes	has_zh_counterpart	category
 1	src/unk/O001BD670.cpp	99434	99434	0.0	122	11476	no	unk
 2	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	66772	89546	25.4	173	4605	yes	named
@@ -175,13 +175,13 @@ rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_byt
 173	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/AODHordeContain.cpp	4960	5431	8.7	12	1563	no	named
 174	src/unk/G00177923.cpp	4895	5412	9.6	5	3781	no	unk
 175	src/Code/GameEngine/Source/GameClient/FXList.cpp	4881	12411	60.7	10	2804	yes	named
-176	src/Code/GameEngine/Source/GameLogic/System/InvisibilityManager.cpp	4833	6000	19.4	24	657	no	named
-177	src/Code/GameEngine/Source/GameClient/Gui/InGame/Tactical/PalantirCommandInterface.cpp	4818	4957	2.8	44	571	no	named
-178	src/unk/O00001705.cpp	4805	5063	5.1	22	1388	yes	unk
-179	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptScoreScreen.cpp	4800	6410	25.1	6	1184	no	named
-180	src/Code/Libraries/Source/WWVegas/WW3D2/part_buf.cpp	4768	21449	77.8	1	4768	yes	named
-181	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMessengerOnline.cpp	4766	4875	2.2	22	2200	no	named
-182	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMapPreview.cpp	4752	7858	39.5	17	852	no	named
+176	src/Code/GameEngine/Source/GameClient/Gui/InGame/Tactical/PalantirCommandInterface.cpp	4818	4957	2.8	44	571	no	named
+177	src/unk/O00001705.cpp	4805	5063	5.1	22	1388	yes	unk
+178	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptScoreScreen.cpp	4800	6410	25.1	6	1184	no	named
+179	src/Code/Libraries/Source/WWVegas/WW3D2/part_buf.cpp	4768	21449	77.8	1	4768	yes	named
+180	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMessengerOnline.cpp	4766	4875	2.2	22	2200	no	named
+181	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMapPreview.cpp	4752	7858	39.5	17	852	no	named
+182	src/Code/GameEngine/Source/GameLogic/System/InvisibilityManager.cpp	4659	6000	22.4	23	657	no	named
 183	src/Code/GameEngine/Source/GameClient/Eva.cpp	4652	6412	27.4	24	635	yes	named
 184	src/unk/G001101D7.cpp	4647	4952	6.2	7	1773	no	unk
 185	src/unk/O001BB9C0.cpp	4626	4626	0.0	11	1509	no	unk
