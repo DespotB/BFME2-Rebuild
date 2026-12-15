@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=5252ef1ef2 left_out_written=85
+# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=ca85c01365 left_out_written=86
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -579,7 +579,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x00223DD7	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?SetExtern@AptPlayer@@QAEXPBDH@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/GUI/W3DAptAux.cpp	none-found
 1	owned:MISSING	0x00224F6C	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?HandleOverButtons@AptPlayer@@QAEXXZ	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 1	owned:MATCH	0x00225A0C	src/unk/G002257E9.cpp	?Rva00225A0C@@YAXH@Z	src/Code/GameEngine/Source/Common/GameEngine.cpp	none-found
-1	owned:MISSING	0x00225D38	src/unk/O00225AD5.cpp	?rva00225D38@GameEngine@@AAE_NXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DStatusCircle.cpp	none-found
 1	owned:MISSING	0x002264B3	src/Code/GameEngine/Source/Common/GameEngine.cpp	?Rva002264B3Fallback@@YAHHH@Z	src/Code/GameEngine/Source/Common/GameEngine.cpp	none-found
 1	owned:MISSING	0x00226588	src/Code/GameEngine/Source/Common/GameEngine.cpp	?Rva00226588Fallback@@YAHHH@Z	src/Code/GameEngine/Source/Common/GameEngine.cpp	none-found
 1	owned:MISSING	0x0022665E	src/Code/GameEngine/Source/Common/GameEngine.cpp	?Rva0022665EFallback@@YAHHH@Z	src/Code/GameEngine/Source/Common/GameEngine.cpp	none-found
