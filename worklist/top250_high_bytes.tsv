@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15T15:20:06Z revision=6459a53802 total_unmatched_tus=2251 top_unmatched_bytes=2464983 total_unmatched_bytes=3461764
+# measured_utc=2026-12-15T15:21:45Z revision=bb87fde8ea total_unmatched_tus=2251 top_unmatched_bytes=2464927 total_unmatched_bytes=3461708
 rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_bytes	has_zh_counterpart	category
 1	src/unk/O001BD670.cpp	99434	99434	0.0	122	11476	no	unk
 2	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	66804	89546	25.4	175	4605	yes	named
@@ -84,8 +84,8 @@ rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_byt
 82	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/WorldHeightMap.cpp	9012	19845	54.6	36	2048	yes	named
 83	src/Code/GameEngine/Source/GameLogic/Object/CreateAHeroHero.cpp	8955	12084	25.9	32	1489	no	named
 84	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_path.cpp	8801	13365	34.1	18	2177	no	named
-85	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp	8679	35185	75.3	31	587	yes	named
-86	src/Code/GameEngine/Source/GameClient/Drawable/PickAndPlayUnitVoiceResponse.cpp	8631	8828	2.2	19	5078	no	named
+85	src/Code/GameEngine/Source/GameClient/Drawable/PickAndPlayUnitVoiceResponse.cpp	8631	8828	2.2	19	5078	no	named
+86	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp	8623	35185	75.5	30	587	yes	named
 87	src/Code/GameEngine/Source/GameLogic/Map/FireLogicSystem.cpp	8565	10935	21.7	50	1599	no	named
 88	src/Code/GameEngine/Source/GameClient/Gui/ControlBar/ControlBar.cpp	8468	14694	42.4	15	2547	yes	named
 89	src/Code/GameEngine/Source/GameClient/MessageStream/CommandXlat.cpp	8359	12439	32.8	4	4486	yes	named

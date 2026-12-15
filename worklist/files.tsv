@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15T15:20:06Z revision=6459a53802 finished_files=991
+# measured_utc=2026-12-15T15:21:45Z revision=bb87fde8ea finished_files=991
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/Common/RTS/MpGameRules.cpp	2	1	160	3	real	0
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
@@ -545,12 +545,12 @@ src/Code/GameEngine/Source/GameClient/GameClient.cpp	61	30	10341	1	real	2
 src/Code/GameEngine/Source/GameClient/LivingWorld/InGameUI/StrategicInGameUIBattleResolver.cpp	34	30	2655	0	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTerrainVisual.cpp	39	30	3599	0	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDChecklistUIImpl.cpp	48	30	3881	0	real	3
+src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp	178	31	8623	20	real	1
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptSaveLoad.cpp	65	31	7632	8	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDArmyDetailsMovieClip.cpp	45	31	4249	6	real	0
 src/Code/GameEngine/Source/GameNetwork/ConnectionManager.cpp	104	31	5910	5	real	12
 src/Code/GameEngineDevice/Source/MilesAudioDevice/MilesStreamHandleWrapperImplementation.cpp	34	31	3360	0	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Tactical/BannerUI.cpp	34	31	3804	0	real	0
-src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp	178	32	8679	20	real	1
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDRegionAwardMovieClip.cpp	38	32	1190	0	real	0
 src/Code/GameEngine/Source/GameNetwork/GameSpy/Thread/PeerThread.cpp	100	33	15686	4	real	3
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldTutorial.cpp	36	33	2970	1	real	0
