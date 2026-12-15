@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15T17:56:17Z revision=316b57e388 finished_files=993
+# measured_utc=2026-12-15T18:00:05Z revision=6379729410 finished_files=993
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/Common/RTS/MpGameRules.cpp	2	1	160	3	real	0
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
@@ -629,9 +629,9 @@ src/Code/GameEngine/Source/GameClient/LivingWorld/LivingWorldManager.cpp	113	110
 src/fesl/source/gamebrowser/gamebrowser.cpp	129	118	11189	0	real	0
 src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp	494	123	42535	2	real	1
 src/Code/Libraries/Source/core/source/proto/protossl.c	123	123	41517	0	none	0
-src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	313	175	66804	28	real	0
+src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	313	173	66772	28	real	0
 src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	538	181	47475	53	real	7
-src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	452	193	40467	146	real	5
+src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	452	192	40445	146	real	5
 src/Code/GameEngine/Source/GameClient/System/FXParticleSystem.cpp	258	202	19129	7	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DScriptedModelDraw.cpp	309	220	59279	23	real	0
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldLogic.cpp	363	266	34542	18	real	1
