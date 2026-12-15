@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=3df3d862f3 left_out_written=79
+# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=731ce7fb2f left_out_written=80
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -176,7 +176,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 2	owned:MISSING	0x0028F326	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028F326@Object@@QAEEIM@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/StealthUpdate.cpp	none-found
 2	owned:MISSING	0x0028FC8F	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?setFiringConditionForCurrentWeapon@Object@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	none-found
 2	owned:MISSING	0x002904DC	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?getWorldspaceBestContactPoint@Object@@QBE_NPAVCoord3D@@PBV2@PBDHH_N@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp	none-found
-2	owned:MISSING	0x0029130C	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0029130C@Object@@QAEXH@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp	none-found
 2	owned:MISSING	0x00293105	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva00293105@Object@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Update/PhysicsUpdate.cpp	none-found
 2	owned:MISSING	0x00294471	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?isVisibleToPlayer@Object@@QAE_NPAXH@Z	src/Code/GameEngine/Source/GameLogic/Object/Update/EmotionTrackerUpdate.cpp	none-found
 2	owned:MISSING	0x00295F05	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva00295F05@Object@@QAEX_N@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeMeleeHoldGround.cpp	none-found
