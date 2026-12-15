@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15T19:41:35Z revision=0714b0c99fd979ea98a7126c71cfce4f292025b0
+# measured_utc=2026-12-15T19:45:03Z revision=7a6200c014d8e45df15ede886783b92a1d8204d1
 header	line	function	void_pointer_in
 include/Apt/AptActionInterpreter.h	92	rva006FD300	return
 include/Apt/AptActionInterpreter.h	103	PrepareForExecution	return
@@ -232,16 +232,16 @@ include/GameClient/W3DHordeModelDraw.h	26	setModelState	parameter
 include/GameClient/W3DProjectedShadowManager.h	30	forwardIf	parameter
 include/GameClient/W3DProjectedShadowManager.h	49	create	parameter
 include/GameClient/W3DQuadrupedDraw.h	19	vslot47	parameter
-include/GameClient/W3DScriptedModelDraw.h	71	vslot09	return
-include/GameClient/W3DScriptedModelDraw.h	72	vslot10	return
-include/GameClient/W3DScriptedModelDraw.h	88	vslot26	parameter
-include/GameClient/W3DScriptedModelDraw.h	114	vslot59	parameter
-include/GameClient/W3DScriptedModelDraw.h	132	getPlayingAnimationNameKey	return
-include/GameClient/W3DScriptedModelDraw.h	134	vslot13	return
-include/GameClient/W3DScriptedModelDraw.h	155	vslot33	parameter
-include/GameClient/W3DScriptedModelDraw.h	166	vslot44	parameter
-include/GameClient/W3DScriptedModelDraw.h	169	vslot47	parameter
-include/GameClient/W3DScriptedModelDraw.h	183	setModelState	parameter
+include/GameClient/W3DScriptedModelDraw.h	125	vslot09	return
+include/GameClient/W3DScriptedModelDraw.h	126	vslot10	return
+include/GameClient/W3DScriptedModelDraw.h	142	vslot26	parameter
+include/GameClient/W3DScriptedModelDraw.h	168	vslot59	parameter
+include/GameClient/W3DScriptedModelDraw.h	186	getPlayingAnimationNameKey	return
+include/GameClient/W3DScriptedModelDraw.h	188	vslot13	return
+include/GameClient/W3DScriptedModelDraw.h	209	vslot33	parameter
+include/GameClient/W3DScriptedModelDraw.h	220	vslot44	parameter
+include/GameClient/W3DScriptedModelDraw.h	223	vslot47	parameter
+include/GameClient/W3DScriptedModelDraw.h	237	setModelState	parameter
 include/GameClient/W3DShaderManager.h	111	createGaussianVector	parameter
 include/GameClient/W3DTerrainBackground.h	39	rva00113399	parameter
 include/GameClient/W3DTerrainBackground.h	40	rva00113C07	parameter
