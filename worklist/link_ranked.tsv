@@ -1,4 +1,4 @@
-# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=772d807004 left_out_written=81
+# measured_utc=2026-12-14 revision=8f89b4aaf783184479bdc05fae26eba6ba3282e6 body_checked_against=3cf269b0f3 left_out_written=82
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -1047,7 +1047,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x0043C559	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Menus/SkirmishGameOptionsMenu.cpp	?rebuildUserNamesEntry@SkirmishPreferences@@AAEXXZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Menus/SkirmishGameOptionsMenu.cpp	none-found
 1	owned:MISSING	0x0043C612	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Menus/SkirmishGameOptionsMenu.cpp	?rva0043C612@SkirmishPreferences@@QAEXABVUnicodeString@@@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptSkirmish.cpp	none-found
 1	owned:MISSING	0x0043CB48	src/Code/GameEngine/Source/GameClient/Gui/InGame/Tactical/SpellStore.cpp	?finishShowPurchaseScience@@YAXXZ	src/Code/GameEngine/Source/GameClient/Gui/ControlBar/ControlBar.cpp	none-found
-1	owned:MISSING	0x0043DC40	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpGameSetup.cpp	?rva0043DC40@AptMpGameSetup@@QAEXH@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpGameSetup.cpp	none-found
 1	owned:MISSING	0x0043DF22	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpGameSetup.cpp	?rva0043DF22@AptMpGameSetup@@QAEIXZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpGameSetup.cpp	none-found
 1	owned:MISSING	0x0043E750	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpGameSetup.cpp	?InitGameInfoFromSaveGame@AptMpGameSetup@@QAE_NPAVGameInfo@@@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp	none-found
 1	owned:MISSING	0x0043ECC1	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpGameSetup.cpp	?rva0043ECC1@AptMpGameSetup@@QAE_NH@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpGameSetup.cpp	none-found
