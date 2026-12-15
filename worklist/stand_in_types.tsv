@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15T19:59:03Z revision=e3e55339174432affd92ce273b4676438407fea5
+# measured_utc=2026-12-15T20:29:09Z revision=9bddd88a81303146b3f2515861cfd6a2925f669e
 header	line	function	void_pointer_in
 include/Apt/AptActionInterpreter.h	92	rva006FD300	return
 include/Apt/AptActionInterpreter.h	103	PrepareForExecution	return
@@ -74,14 +74,14 @@ include/Common/INI.h	91	initFromINIMultiProc	parameter
 include/Common/INI/FieldParse.h	30	set	parameter
 include/Common/INI/INIFieldEditRegistration.h	13	getEditableInstance	return
 include/Common/Player.h	209	iterateObjects	parameter
-include/Common/Player.h	292	findClosestObjectToPosWithValidLivingWorldArmyID	parameter
-include/Common/Player.h	338	rva002ACD09	parameter
-include/Common/Player.h	340	removeProductionCostModifierByID	parameter
-include/Common/Player.h	341	addProductionCostModifierByTemplate	parameter
-include/Common/Player.h	342	removeProductionCostModifierByTemplate	parameter
-include/Common/Player.h	344	getProductionCostChangeByObjectFilterID	parameter
-include/Common/Player.h	368	rva002AE475	parameter
-include/Common/Player.h	378	rva002AF614	parameter
+include/Common/Player.h	293	findClosestObjectToPosWithValidLivingWorldArmyID	parameter
+include/Common/Player.h	339	rva002ACD09	parameter
+include/Common/Player.h	341	removeProductionCostModifierByID	parameter
+include/Common/Player.h	342	addProductionCostModifierByTemplate	parameter
+include/Common/Player.h	343	removeProductionCostModifierByTemplate	parameter
+include/Common/Player.h	345	getProductionCostChangeByObjectFilterID	parameter
+include/Common/Player.h	369	rva002AE475	parameter
+include/Common/Player.h	379	rva002AF614	parameter
 include/Common/PlayerList.h	56	rva002A7AFE	parameter
 include/Common/PlayerList.h	69	createClonedAllyFor	parameter
 include/Common/Radar.h	167	slot6	parameter

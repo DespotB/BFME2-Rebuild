@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15T19:59:03Z revision=e3e5533917 finished_files=994
+# measured_utc=2026-12-15T20:29:09Z revision=9bddd88a81 finished_files=996
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/Common/RTS/MpGameRules.cpp	2	1	160	3	real	0
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
@@ -19,6 +19,7 @@ src/Code/GameEngine/Source/GameLogic/Object/Behavior/FireWeaponWhenDeadBehavior.
 src/Code/GameEngine/Source/GameLogic/Object/Behavior/PropagandaTowerBehavior.cpp	13	1	320	1	real	0
 src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/CloudBreakSpecialPower.cpp	5	1	377	1	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Update/ProductionExitUpdate/DefaultProductionExitUpdate.cpp	8	1	463	1	real	0
+src/Code/GameEngine/Source/GameLogic/AI/AISkirmishPlayer.cpp	13	1	493	1	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Update/ProductionExitUpdate/SupplyCenterProductionExitUpdate.cpp	6	1	561	1	real	0
 src/Code/GameEngine/Source/GameNetwork/LANAPICallbacks.cpp	23	1	574	1	real	0
 src/Code/Libraries/Source/WWVegas/WW3D2/meshmdl.cpp	21	1	663	1	real	0
@@ -123,7 +124,6 @@ src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCampaignReview.cpp
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/TargetlessTactics/AIRoamingDefenseTactic.cpp	10	2	742	1	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptDisconnectScreen.cpp	22	2	836	1	real	1
 src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/OCLSpecialPower.cpp	14	2	1143	1	real	0
-src/Code/GameEngine/Source/GameLogic/AI/AISkirmishPlayer.cpp	13	2	1161	1	real	0
 src/Code/GameEngine/Source/GameLogic/AI/AIGuard.cpp	26	2	1180	1	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Update/ProductionExitUpdate/QueueProductionExitUpdate.cpp	16	2	1292	1	real	1
 src/Code/GameEngine/Source/GameClient/MessageStream/GUICommandTranslator.cpp	8	2	1344	1	real	0
@@ -551,8 +551,8 @@ src/Code/GameEngineDevice/Source/MilesAudioDevice/MilesStreamHandleWrapperImplem
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Tactical/BannerUI.cpp	34	31	3804	0	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDRegionAwardMovieClip.cpp	38	32	1190	0	real	0
 src/Code/GameEngine/Source/GameNetwork/GameSpy/Thread/PeerThread.cpp	100	33	15686	4	real	3
+src/Code/GameEngine/Source/Common/MapObject.cpp	41	33	2991	2	real	0
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldTutorial.cpp	36	33	2970	1	real	0
-src/Code/GameEngine/Source/Common/MapObject.cpp	41	34	3015	2	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/GUI/W3DAptAux.cpp	48	34	7089	0	real	0
 src/Code/GameEngine/Source/GameLogic/Object/CreateAHeroHero.cpp	90	35	8955	3	real	3
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldCampaign.cpp	38	35	2716	1	real	0
@@ -573,9 +573,9 @@ src/Code/Libraries/Source/shroudmanager/shroudmanager_impl.cpp	54	42	9983	3	real
 src/Code/GameEngine/Source/GameLogic/ScriptEngine/Scripts.cpp	161	42	3756	2	real	6
 src/Code/GameEngine/Source/GameLogic/System/ExperienceLevelSystem.cpp	53	42	4312	2	real	0
 src/Code/GameEngine/Source/GameClient/LivingWorld/LivingWorldRegionEffectsManager.cpp	44	43	3104	2	real	0
+src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDBuildQueueDetailsMovieClip.cpp	58	43	1736	0	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDPalantir.cpp	43	43	3572	0	real	1
 src/Code/GameEngine/Source/GameLogic/Map/StandingWaterArea.cpp	43	43	6219	0	none	0
-src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDBuildQueueDetailsMovieClip.cpp	58	44	1762	0	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Tactical/PalantirCommandInterface.cpp	46	44	4818	0	none	0
 src/fesl/source/gamebrowser/lantheateremulator.cpp	44	44	7792	0	none	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/FlatHeightMap.cpp	58	46	12010	0	real	0
@@ -583,12 +583,12 @@ src/Code/GameEngine/Source/Common/GameEngine.cpp	87	47	13733	12	real	0
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldRegionManager.cpp	107	47	5926	4	real	0
 src/Code/GameEngine/Source/GameLogic/System/LinearCampaignManager.cpp	71	47	5181	3	real	1
 src/Code/Libraries/Source/shroudmanager/shroudmanager_data.cpp	66	48	6406	16	real	1
+src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp	124	48	12678	6	real	2
+src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp	53	48	7695	1	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineLogin.cpp	105	49	14226	18	real	0
 src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	118	49	11578	9	real	3
-src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp	124	49	13370	6	real	2
-src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp	53	49	7705	1	real	0
+src/Code/GameEngine/Source/GameClient/Gui/InGame/Tactical/InGameHeroSelectInterface.cpp	54	49	6958	0	real	0
 src/Code/GameEngine/Source/GameLogic/Map/FireLogicSystem.cpp	68	50	8565	4	real	0
-src/Code/GameEngine/Source/GameClient/Gui/InGame/Tactical/InGameHeroSelectInterface.cpp	54	50	7002	0	real	0
 src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	135	51	15125	8	real	32
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUD.cpp	73	51	7412	0	real	0
 src/Code/Libraries/Source/core/source/dirtysock/pc/dirtynetwin.c	52	52	9548	0	none	0
@@ -723,7 +723,6 @@ src/unk/G004C3F48.cpp	3	1	122	1	address-named	0
 src/unk/O00265514.cpp	1	1	130	1	address-named	0
 src/unk/G00538C0E.cpp	6	1	134	1	address-named	0
 src/unk/O000033B0.cpp	2	1	135	1	address-named	0
-src/unk/O004C4E93.cpp	3	1	137	1	address-named	0
 src/unk/G0013F250.cpp	1	1	140	1	address-named	0
 src/unk/O002C5556.cpp	4	1	162	1	address-named	0
 src/unk/O00466C04.cpp	2	1	163	1	address-named	0
@@ -1017,7 +1016,6 @@ src/unk/G00359811.cpp	1	1	27	0	address-named	0
 src/unk/G00598F24.cpp	1	1	27	0	address-named	0
 src/unk/G005993DB.cpp	1	1	27	0	address-named	0
 src/unk/G005CCA98.cpp	1	1	27	0	address-named	0
-src/unk/G006038D4.cpp	1	1	27	0	address-named	0
 src/unk/G00661900.cpp	1	1	27	0	address-named	0
 src/unk/G0068ED80.cpp	1	1	27	0	address-named	0
 src/unk/O00318B1E.cpp	2	1	27	0	address-named	0
