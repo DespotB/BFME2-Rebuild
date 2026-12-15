@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15T14:48:27Z revision=606be38d9d finished_files=991
+# measured_utc=2026-12-15T15:20:06Z revision=6459a53802 finished_files=991
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/Common/RTS/MpGameRules.cpp	2	1	160	3	real	0
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
@@ -416,6 +416,7 @@ src/Code/GameEngine/Source/GameClient/Gui/GameWindowManagerScript.cpp	56	13	5984
 src/Code/GameEngine/Source/GameLogic/Pathfinder/PathfinderPosGoalManager.cpp	26	14	3204	8	real	0
 src/Code/GameEngine/Source/GameClient/Display.cpp	32	14	4457	5	real	3
 src/Code/GameEngine/Source/Common/System/SaveGame/GameState.cpp	67	14	7342	5	real	1
+src/Code/Libraries/Source/WWVegas/WW3D2/mesh.cpp	52	14	8178	4	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Shadow/W3DShadow.cpp	16	14	1529	3	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Shadow/W3DVolumetricShadow.cpp	25	14	13972	3	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDRegionDetailsMovieClip.cpp	20	14	677	2	real	2
@@ -428,7 +429,6 @@ src/Code/GameEngine/Source/GameClient/System/ScoredKillEvaAnnouncer.cpp	16	14	16
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldBuildPlot.cpp	16	14	1755	0	real	0
 src/Code/GameEngine/Source/Common/System/BuildAssistant.cpp	45	15	11130	7	real	2
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DFXParticleSystem.cpp	18	15	2040	6	real	1
-src/Code/Libraries/Source/WWVegas/WW3D2/mesh.cpp	52	15	8204	5	real	1
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AIUnitBuilder/AIUnitBuilder.cpp	23	15	2797	3	real	0
 src/Code/Libraries/Source/collisionmanager/collisionmanager_data.cpp	16	15	1280	1	real	0
 src/Code/GameEngine/Source/GameLogic/AI/GroupOrders/MoveToGroupOrder.cpp	21	15	1378	1	real	0

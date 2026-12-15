@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15T14:48:27Z revision=606be38d9d total_unmatched_tus=2251 top_unmatched_bytes=2465009 total_unmatched_bytes=3461790
+# measured_utc=2026-12-15T15:20:06Z revision=6459a53802 total_unmatched_tus=2251 top_unmatched_bytes=2464983 total_unmatched_bytes=3461764
 rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_bytes	has_zh_counterpart	category
 1	src/unk/O001BD670.cpp	99434	99434	0.0	122	11476	no	unk
 2	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	66804	89546	25.4	175	4605	yes	named
@@ -90,7 +90,7 @@ rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_byt
 88	src/Code/GameEngine/Source/GameClient/Gui/ControlBar/ControlBar.cpp	8468	14694	42.4	15	2547	yes	named
 89	src/Code/GameEngine/Source/GameClient/MessageStream/CommandXlat.cpp	8359	12439	32.8	4	4486	yes	named
 90	src/Code/GameEngine/Source/GameLogic/System/ArmySummary.cpp	8276	9157	9.6	62	846	no	named
-91	src/Code/Libraries/Source/WWVegas/WW3D2/mesh.cpp	8204	12789	35.9	14	2482	yes	named
+91	src/Code/Libraries/Source/WWVegas/WW3D2/mesh.cpp	8178	12789	36.1	14	2482	yes	named
 92	src/Code/GameEngine/Source/GameLogic/Object/Update/ProductionUpdate.cpp	8163	12079	32.4	23	4969	yes	named
 93	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	8014	19250	58.4	20	1537	yes	named
 94	src/unk/G005625C5.cpp	7926	8136	2.6	38	1820	no	unk

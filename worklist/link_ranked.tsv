@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=606be38d9d left_out_written=51
+# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=6459a53802 left_out_written=52
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -493,7 +493,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x00146BA0	src/Code/Libraries/Source/WWVegas/WW3D2/dx8renderer.cpp	?Generate_Texture_Categories@DX8FVFCategoryContainer@@IAEXAAVVertex_Split_Table@@I@Z	src/Code/Libraries/Source/WWVegas/WW3D2/dx8renderer.cpp	none-found
 1	owned:MISSING	0x00146F50	src/Code/Libraries/Source/WWVegas/WW3D2/dx8renderer.cpp	?Render@DX8TextureCategoryClass@@QAEXXZ	src/Code/Libraries/Source/WWVegas/WW3D2/dx8renderer.cpp	none-found
 1	owned:MISSING	0x00148180	src/Code/Libraries/Source/WWVegas/WW3D2/dx8renderer.cpp	?Add_Mesh@DX8RigidFVFCategoryContainer@@UAEXPAVMeshModelClass@@@Z	src/Code/Libraries/Source/WWVegas/WW3D2/dx8renderer.cpp	none-found
-1	owned:MISNAMED	0x00149F20	src/Code/Libraries/Source/WWVegas/WW3D2/mesh.cpp	?get@MeshClass@@QBEHXZ	src/unk/O0018021C.cpp	none-found
 1	owned:MISSING	0x0014B240	src/Code/Libraries/Source/WWVegas/WW3D2/mesh.cpp	?Cast_Ray@MeshClass@@UAE_NAAVRayCollisionTestClass@@@Z	src/Code/Libraries/Source/WWVegas/WW3D2/mesh.cpp	none-found
 1	owned:MISSING	0x0014B8C0	src/Code/Libraries/Source/WWVegas/WW3D2/mesh.cpp	?Recolor_Prototype@MeshClass@@UAEXABVRecolorColor@@@Z	src/Code/Libraries/Source/WWVegas/WW3D2/mesh.cpp	none-found
 1	owned:MISSING	0x0014BB90	src/Code/Libraries/Source/WWVegas/WW3D2/mesh.cpp	?Render@MeshClass@@UAEXAAVRenderInfoClass@@@Z	src/Code/Libraries/Source/WWVegas/WW3D2/mesh.cpp	none-found
