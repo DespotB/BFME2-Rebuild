@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15T19:09:41Z revision=c5caa6cd16 total_unmatched_tus=2249 top_unmatched_bytes=2464082 total_unmatched_bytes=3459242
+# measured_utc=2026-12-15T19:13:11Z revision=0246228b1b total_unmatched_tus=2249 top_unmatched_bytes=2464005 total_unmatched_bytes=3459165
 rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_bytes	has_zh_counterpart	category
 1	src/unk/O001BD670.cpp	99434	99434	0.0	122	11476	no	unk
 2	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	66772	89546	25.4	173	4605	yes	named
@@ -54,7 +54,7 @@ rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_byt
 52	src/Code/GameEngine/Source/Common/RTS/Team.cpp	12176	25316	51.9	59	1163	yes	named
 53	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/FlatHeightMap.cpp	12026	12697	5.3	47	2768	yes	named
 54	src/Code/Libraries/Source/WWVegas/WW3D2/render2d.cpp	11902	13760	13.5	7	7476	yes	named
-55	src/unk/O0009AA0F.cpp	11761	11873	0.9	55	1984	no	unk
+55	src/unk/O0009AA0F.cpp	11722	11873	1.3	54	1984	no	unk
 56	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	11578	19818	41.6	46	1041	no	named
 57	src/Code/GameEngine/Source/GameClient/LivingWorld/LivingWorldManager.cpp	11476	11575	0.9	108	907	no	named
 58	src/Code/Libraries/Source/WWVegas/WW3D2/render2dsentence.cpp	11364	16601	31.5	23	2230	yes	named
@@ -172,7 +172,7 @@ rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_byt
 170	src/unk/O000F839B.cpp	5084	6204	18.1	2	4257	no	unk
 171	src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp	5060	15027	66.3	7	2821	yes	named
 172	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DBuffBuffer.cpp	5056	5638	10.3	10	4166	no	named
-173	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/AODHordeContain.cpp	4998	5431	8.0	13	1563	no	named
+173	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/AODHordeContain.cpp	4960	5431	8.7	12	1563	no	named
 174	src/unk/G00177923.cpp	4895	5412	9.6	5	3781	no	unk
 175	src/Code/GameEngine/Source/GameClient/FXList.cpp	4881	12411	60.7	10	2804	yes	named
 176	src/Code/GameEngine/Source/GameLogic/System/InvisibilityManager.cpp	4833	6000	19.4	24	657	no	named
