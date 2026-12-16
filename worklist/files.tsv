@@ -1,4 +1,4 @@
-# measured_utc=2026-12-16T08:08:28Z revision=faf0def556 finished_files=998
+# measured_utc=2026-12-16T09:33:01Z revision=5e01a9fc94 finished_files=1000
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/Common/RTS/MpGameRules.cpp	2	1	160	3	real	0
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
@@ -36,7 +36,6 @@ src/Code/GameEngine/Source/GameNetwork/GameSpy/LadderDefs.cpp	5	1	2234	1	real	0
 src/Code/GameEngine/Source/GameClient/Gui/ControlBar/ControlBarScheme.cpp	23	1	2583	1	real	0
 src/Code/Libraries/Source/WWVegas/WW3D2/linegrp.cpp	17	1	4371	1	real	0
 src/Code/Libraries/Source/WWVegas/WW3D2/part_buf.cpp	55	1	4768	1	real	0
-src/Code/GameEngine/Source/Common/INI/INITerrainBridge.cpp	2	1	6	0	real	0
 src/stlport-4.6/STLport-4.6/src/num_get.cpp	6	1	6	0	none	0
 src/stlport-4.6/STLport-4.6/src/time_facets.cpp	5	1	6	0	none	0
 src/Code/GameEngine/Source/Common/RTS/Energy.cpp	11	1	7	0	real	0
@@ -44,7 +43,6 @@ src/Code/Libraries/Source/WWVegas/WW3D2/collect.cpp	1	1	7	0	none	0
 src/Code/Libraries/Source/WWVegas/WW3D2/segline.cpp	51	1	7	0	real	0
 src/Code/Libraries/Source/WWVegas/WW3D2/sphereobj.cpp	1	1	7	0	none	0
 src/Code/GameEngine/Source/Common/System/Xfer.cpp	2	1	9	0	real	0
-src/Code/GameEngine/Source/GameClient/LanguageFilter.cpp	9	1	9	0	real	0
 src/lzhl-1.0/Compression/LZHCompress/CompLibSource/LZHLApi.cpp	7	1	9	0	none	0
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/OffensiveTactics/AISiegeGatesTactic.cpp	9	1	16	0	real	0
 src/lzhl-1.0/Compression/LZHCompress/CompLibSource/Huff.cpp	26	1	16	0	real	0
