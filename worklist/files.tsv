@@ -1,4 +1,4 @@
-# measured_utc=2026-12-16T14:58:49Z revision=0e23b699c5 finished_files=1005
+# measured_utc=2026-12-16T17:32:51Z revision=f31c22b6c0 finished_files=1005
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/Common/RTS/MpGameRules.cpp	2	1	160	3	real	0
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
@@ -512,6 +512,7 @@ src/Code/GameEngine/Source/GameClient/Gui/InGame/Tactical/InGameToggleStanceComm
 src/Code/GameEngine/Source/GameLogic/System/TerrainResourceManager.cpp	31	24	4531	1	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDArmyMemberIconMovieClip.cpp	34	24	1023	0	real	0
 src/Code/GameEngine/Source/GameClient/LivingWorld/InGameUI/StrategicInGameUIRegionDetailsStructuresPage.cpp	26	24	1373	0	real	0
+src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTerrainVisual.cpp	39	24	3430	0	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Contain/TransportContain.cpp	35	25	5672	21	real	1
 src/nbench/Benchmark/emfloat.c	36	25	4131	4	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDRegionDetailsStructuresMovieClip.cpp	43	25	1376	1	real	0
@@ -538,7 +539,6 @@ src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DShroud.cpp	45	29	6109	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DFloorBuffer.cpp	31	29	6174	0	none	0
 src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp	178	30	8064	19	real	1
 src/Code/GameEngine/Source/GameClient/GameClient.cpp	61	30	10341	1	real	2
-src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTerrainVisual.cpp	39	30	3599	0	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDChecklistUIImpl.cpp	48	30	3881	0	real	3
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptSaveLoad.cpp	65	31	7632	8	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDArmyDetailsMovieClip.cpp	45	31	4249	6	real	0
