@@ -1,4 +1,4 @@
-# measured_utc=2026-12-16T03:40:04Z revision=436d1da9ad70bb3652570f774428d2bd2b3eb80d left_out_duplicates=6
+# measured_utc=2026-12-16T08:01:02Z revision=c5bc53d59ffd70d6be26f9039ec19b1af5c246f6 left_out_duplicates=6
 header	classes_defined
 include/Draft/AABTreeLinkClass.h	AABTreeLinkClass
 include/Draft/AIAttackApproachTargetState00C12678.h	AIAttackApproachTargetState00C12678
@@ -38,7 +38,6 @@ include/Draft/BfmeThingJC.h	BfmeThingJC
 include/Draft/BfmeThingSH.h	BfmeThingSH
 include/Draft/BfmeThingSJ.h	BfmeThingSJ
 include/Draft/BfmeThingTKB.h	BfmeThingTKB
-include/Draft/BfmeThingTQD.h	BfmeThingTQD
 include/Draft/BfmeThingTXA.h	BfmeThingTXA
 include/Draft/BridgeScaffoldBehaviorModuleData.h	BridgeScaffoldBehaviorModuleData
 include/Draft/ClickReactionBehaviorData.h	ClickReactionBehaviorData
@@ -46,7 +45,6 @@ include/Draft/CloudEffect.h	CloudEffect
 include/Draft/CreateAHeroBling.h	CreateAHeroBling
 include/Draft/CreateAHeroBlingBinder.h	CreateAHeroBlingBinder
 include/Draft/DebugCmdInterfaceDebug.h	DebugCmdInterfaceDebug
-include/Draft/DefaultModuleHeadBase.h	DefaultModuleHeadBase
 include/Draft/DllHandle.h	DllHandle
 include/Draft/DynamicPortalBehaviorModuleData.h	DynamicPortalBehaviorModuleData
 include/Draft/Elem003AF7A0.h	Elem003AF7A0
@@ -1004,7 +1002,6 @@ include/Draft/Rva005C6C7B.h	Rva005C6C7B
 include/Draft/Rva005C802B.h	Rva005C802B
 include/Draft/Rva005C96EB.h	Rva005C96EB
 include/Draft/Rva005C9B76.h	Rva005C9B76
-include/Draft/Rva005CB22A.h	Rva005CB22A
 include/Draft/Rva005CB35A.h	Rva005CB35A
 include/Draft/Rva005CB8D4.h	Rva005CB8D4
 include/Draft/Rva005CBA04.h	Rva005CBA04
@@ -1245,7 +1242,6 @@ include/Draft/Rva00628FD.h	Rva00628FD
 include/Draft/Rva006560E0.h	Rva006560E0
 include/Draft/Rva00657670.h	Rva00657670
 include/Draft/Rva0065D1D0.h	Rva0065D1D0
-include/Draft/Rva0065E7A0Object.h	Rva0065E7A0Object
 include/Draft/Rva0065E7D0.h	Rva0065E7D0
 include/Draft/Rva0065ECF0.h	Rva0065ECF0
 include/Draft/Rva0065F970.h	Rva0065F970
@@ -1321,7 +1317,6 @@ include/Draft/Rva007C454.h	Rva007C454
 include/Draft/Rva007E3C20Vp6Stream.h	Rva007E3C20Vp6Stream
 include/Draft/Rva007E9B40Object.h	Rva007E9B40Object
 include/Draft/Rva007EB2C0Object.h	Rva007EB2C0Object
-include/Draft/Rva007F0080Owner.h	Rva007F0080Owner
 include/Draft/Rva007F1DE0Object.h	Rva007F1DE0Object
 include/Draft/Rva007F2680Object.h	Rva007F2680Object
 include/Draft/Rva007F2F80Object.h	Rva007F2F80Object
