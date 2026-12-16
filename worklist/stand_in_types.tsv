@@ -1,4 +1,4 @@
-# measured_utc=2026-12-16T08:01:02Z revision=c5bc53d59ffd70d6be26f9039ec19b1af5c246f6
+# measured_utc=2026-12-16T08:08:28Z revision=faf0def5562a6b097ed44fc1dcce20354f8392c8
 header	line	function	void_pointer_in
 include/Apt/AptActionInterpreter.h	92	rva006FD300	return
 include/Apt/AptActionInterpreter.h	103	PrepareForExecution	return
@@ -184,9 +184,8 @@ include/GameClient/AptStrategicPlayerStatus.h	43	AptStrategicPlayerStatus	parame
 include/GameClient/AptWindowLayout.h	17	runUpdate	parameter
 include/GameClient/AptWindowLayout.h	18	runShutdown	parameter
 include/GameClient/ArmyDetailsPanel.h	63	Rva005E3E8A	parameter
-include/GameClient/BaseHeightMapRenderObjClass.h	81	vslot134	parameter
-include/GameClient/BaseHeightMapRenderObjClass.h	87	vslot140	parameter
-include/GameClient/BaseHeightMapRenderObjClass.h	88	vslot141	parameter
+include/GameClient/BaseHeightMapRenderObjClass.h	82	vslot134	parameter
+include/GameClient/BaseHeightMapRenderObjClass.h	89	vslot141	parameter
 include/GameClient/BfmeAptGameWindow.h	40	_bfme_AptGameWindow	parameter
 include/GameClient/BfmeQuickMatchScreenBase.h	12	runInit	parameter
 include/GameClient/BfmeQuickMatchScreenBase.h	14	runUpdate	parameter
@@ -275,6 +274,7 @@ include/GameLogic/DozerStates.h	184	isRepairMostImportant	parameter
 include/GameLogic/DozerStates.h	185	isFortifyMostImportant	parameter
 include/GameLogic/GameLogic.h	164	logicMessageDispatcher	parameter
 include/GameLogic/InvisibilityManager.h	102	rva00439CF7	parameter
+include/GameLogic/LivingWorldCampaignManager.h	13	GetCampaign	return
 include/GameLogic/LivingWorldRegion.h	127	rva003F0F48	parameter
 include/GameLogic/LivingWorldRegion.h	131	rva003F0FA3	parameter
 include/GameLogic/LivingWorldRegionManager.h	97	GetRegionUiPopupPoint	parameter

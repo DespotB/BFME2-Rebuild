@@ -1343,7 +1343,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x003A2DBB	src/Code/GameEngine/Source/Common/RTS/Team.cpp	?rva003A2DBB@Team@@QAEXM@Z	src/Code/GameEngine/Source/Common/RTS/Team.cpp
 1	owned:MISSING	0x003A3717	src/Code/GameEngine/Source/Common/RTS/Team.cpp	?rva003A3717@Team@@QAE_NABVAsciiString@@@Z	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp
 1	owned:MISSING	0x003A38E9	src/Code/GameEngine/Source/Common/RTS/Team.cpp	?rva003A38E9@Team@@QAEXABVAsciiString@@E@Z	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp
-1	owned:MISSING	0x003B8E2B	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldCampaignManager.cpp	?rva003B8E2B@LivingWorldCampaignManager@@AAEHABVAsciiString@@@Z	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldCampaignManager.cpp
+1	owned:MATCH	0x003B8E2B	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldCampaignManager.cpp	?rva003B8E2B@LivingWorldCampaignManager@@AAEHABVAsciiString@@@Z	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldCampaignManager.cpp
 1	owned:MISSING	0x003C35F7	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp	?rva003C35F7@ScriptActions@@UAEXHH@Z	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp
 1	owned:MISSING	0x003E59B0	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp	?rva003E59B0@ScriptConditions@@IAE_NPAVParameter@@00_N@Z	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp
 1	owned:MATCH	0x003E63CD	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp	?rva003E63CD@ScriptConditions@@IAE_NPAVCondition@@PAVParameter@@11@Z	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp

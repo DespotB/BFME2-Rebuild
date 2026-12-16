@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=c5bc53d59f left_out_written=64
+# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=faf0def556 left_out_written=65
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -954,7 +954,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x003A9D43	src/unk/G003A999C.cpp	??1GpuDrawModuleInfo@FXParticleSystem@@UAE@XZ	src/unk/G005625C5.cpp	none-found
 1	owned:MISSING	0x003B5994	src/Code/GameEngine/Source/GameLogic/ScriptEngine/Scripts.cpp	?WriteScriptDataChunk@@YAXAAVDataChunkOutput@@PAVScriptList@@PAVScript@@@Z	src/Code/GameEngine/Source/GameLogic/ScriptEngine/Scripts.cpp	none-found
 1	owned:MISSING	0x003B89C9	src/Code/GameEngine/Source/GameLogic/ScriptEngine/Scripts.cpp	?doTakeGroup@ScriptList@@QAEXPAV1@PAPAUScriptGroupLink@@1@Z	src/Code/GameEngine/Source/GameLogic/ScriptEngine/Scripts.cpp	none-found
-1	owned:MISSING	0x003B8E2B	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldCampaignManager.cpp	?rva003B8E2B@LivingWorldCampaignManager@@AAEHABVAsciiString@@@Z	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldCampaignManager.cpp	none-found
 1	owned:MISSING	0x003B9E0F	src/Code/GameEngine/Source/Common/CommandLine.cpp	?Rva003B9E0FInit@@YAXXZ	src/Code/GameEngine/Source/Common/CommandLine.cpp	none-found
 1	owned:MISSING	0x003C35F7	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp	?rva003C35F7@ScriptActions@@UAEXHH@Z	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp	none-found
 1	owned:MISSING	0x003CA4BE	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp	?executeAction@ScriptActions@@UAEXPAVScriptAction@@@Z	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp	none-found
