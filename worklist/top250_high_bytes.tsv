@@ -1,4 +1,4 @@
-# measured_utc=2026-12-16T12:45:22Z revision=1bbc8e3487 total_unmatched_tus=2237 top_unmatched_bytes=2458077 total_unmatched_bytes=3448938
+# measured_utc=2026-12-16T12:47:21Z revision=ccbeba2abc total_unmatched_tus=2237 top_unmatched_bytes=2457660 total_unmatched_bytes=3448521
 rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_bytes	has_zh_counterpart	category
 1	src/unk/O001BD670.cpp	99434	99434	0.0	122	11476	no	unk
 2	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	66772	89546	25.4	173	4605	yes	named
@@ -31,11 +31,11 @@ rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_byt
 29	src/unk/O00727400.cpp	15703	15993	1.8	16	4668	yes	unk
 30	src/Code/GameEngine/Source/GameNetwork/GameSpy/Thread/PeerThread.cpp	15686	22873	31.4	30	4810	yes	named
 31	src/Code/GameEngine/Source/GameLogic/System/GameLogicDispatch.cpp	15276	15697	2.7	4	13776	yes	named
-32	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/GiantBirdAIUpdate.cpp	15246	19154	20.4	52	1096	no	named
-33	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngine.cpp	15199	21164	28.2	83	1221	no	named
-34	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	15125	24553	38.4	19	2518	yes	named
-35	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Shadow/W3DProjectedShadow.cpp	14924	23106	35.4	25	4656	yes	named
-36	src/Code/GameEngine/Source/GameLogic/Map/SidesList.cpp	14904	20398	26.9	70	1199	yes	named
+32	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngine.cpp	15199	21164	28.2	83	1221	no	named
+33	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	15125	24553	38.4	19	2518	yes	named
+34	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Shadow/W3DProjectedShadow.cpp	14924	23106	35.4	25	4656	yes	named
+35	src/Code/GameEngine/Source/GameLogic/Map/SidesList.cpp	14904	20398	26.9	70	1199	yes	named
+36	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/GiantBirdAIUpdate.cpp	14829	19154	22.6	51	1096	no	named
 37	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	14723	25632	42.6	109	1857	yes	named
 38	src/ppmalloc-1.26.11/source/cmn/EAGeneralAllocatorDebug.cpp	14298	14445	1.0	61	934	no	named
 39	src/unk/O001B55E0.cpp	14243	14399	1.1	62	1156	no	unk
