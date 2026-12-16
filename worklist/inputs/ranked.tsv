@@ -1529,7 +1529,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MISSING	0x002AAE81	src/Code/GameEngine/Source/Common/RTS/Player.cpp	?setTemplateName@BuildListInfo@@QAEXVAsciiString@@@Z	src/Code/GameEngine/Source/Common/RTS/Player.cpp
 1	owned:MATCH	0x006DBBC0	src/unk/G006DBB20.cpp	?setVtblIndex@AptValue@@AAEXW4AptVirtualFunctionTable_Indices@@@Z	src/Code/Libraries/Source/Apt/AptValue.cpp
 1	owned:MISSING	0x00282E20	src/Code/GameEngine/Source/GameLogic/Map/TerrainLogic.cpp	?setWaterHeight@TerrainLogic@@UAEXPBVWaterHandle@@MM_N@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameLogic/W3DTerrainLogic.cpp
-1	owned:MISSING	0x0035C194	src/Code/GameEngine/Source/GameClient/Gui/Shell/Shell.cpp	?showShellMap@Shell@@QAE_N_N0@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Menus/MapSelectMenu.cpp
+1	owned:MATCH	0x0035C194	src/Code/GameEngine/Source/GameClient/Gui/Shell/Shell.cpp	?showShellMap@Shell@@QAE_N_N0@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Menus/MapSelectMenu.cpp
 1	owned:MATCH	0x0035E2DE	src/Code/GameEngine/Source/GameClient/Gui/GameWindowTransitionsStyles.cpp	?skip@ScoreScaleUpTransition@@UAEXXZ	src/Code/GameEngine/Source/GameClient/Gui/GameWindowTransitionsStyles.cpp
 1	owned:MATCH	0x0035F63B	src/Code/GameEngine/Source/GameClient/Gui/GameWindowTransitionsStyles.cpp	?skip@TextOnFrameTransition@@UAEXXZ	src/Code/GameEngine/Source/GameClient/Gui/GameWindowTransitionsStyles.cpp
 1	owned:MISNAMED	0x00507943	src/unk/O00507C0F.cpp	?slot02@MetaImpactNugget@@UAE_NPBUProjectileNuggetFireInfo@@H@Z	src/Code/GameEngine/Source/GameLogic/Object/WeaponEffects/MetaImpactNugget.cpp

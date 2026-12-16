@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=ae34f967fd left_out_written=65
+# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=1bbc8e3487 left_out_written=66
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -856,7 +856,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x00357025	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptEngineSupport.cpp	?doModPriorityByCombatChain@AttackPriorityInfo@@QBEMMPBVObject@@0@Z	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptEngineSupport.cpp	none-found
 1	owned:MISSING	0x0035A4A3	src/Code/GameEngine/Source/GameLogic/System/TerrainResourceManager.cpp	?isCellClaimable@TerrainResourceManager@@QAE_NHHHH_NH@Z	src/Code/GameEngine/Source/GameLogic/System/TerrainResourceManager.cpp	none-found
 1	owned:MATCH	0x0035BD00	src/Code/GameEngine/Source/GameClient/Gui/Shell/Shell.cpp	?init@Shell@@UAEXXZ	src/Code/GameEngine/Source/GameClient/Gui/Shell/Shell.cpp	none-found
-1	owned:MISSING	0x0035C194	src/Code/GameEngine/Source/GameClient/Gui/Shell/Shell.cpp	?showShellMap@Shell@@QAE_N_N0@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Menus/MapSelectMenu.cpp	none-found
 1	owned:MISSING	0x0035C2B9	src/Code/GameEngine/Source/GameClient/Gui/Shell/Shell.cpp	?rva0035C2B9@Shell@@QAEXXZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMainMenu.cpp	none-found
 1	owned:MISSING	0x0035C566	src/Code/GameEngine/Source/GameClient/Gui/Shell/Shell.cpp	?update@Shell@@UAEXXZ	src/Code/GameEngine/Source/GameClient/Gui/Shell/Shell.cpp	none-found
 1	owned:MATCH	0x0035E2DE	src/Code/GameEngine/Source/GameClient/Gui/GameWindowTransitionsStyles.cpp	?skip@ScoreScaleUpTransition@@UAEXXZ	src/Code/GameEngine/Source/GameClient/Gui/GameWindowTransitionsStyles.cpp	none-found
