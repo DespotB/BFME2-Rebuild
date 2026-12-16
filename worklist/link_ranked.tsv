@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=c551c92cf2 left_out_written=67
+# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=c416897048 left_out_written=67
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
