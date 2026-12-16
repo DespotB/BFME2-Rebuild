@@ -133,7 +133,7 @@ referrers	state	rva	file	symbol	first_referrer
 3	owned:MISSING	0x006F8B70	src/Code/Libraries/Source/Apt/AptDisplayList.cpp	?placeObjectNCXForm@AptDisplayList@@QAEPAVAptCIH@@PAV2@HPAUAptCharacter@@PAVEAStringC@@0HHPBIPBMPAXMPAVAptValue@@@Z	src/Code/Libraries/Source/Apt/AptCIH.cpp
 3	owned:MATCH	0x00085124	src/unk/G00085117.cpp	?rva00085124@GameLogic@@QAE_NXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DStatusCircle.cpp
 3	owned:MISSING	0x001E2EF1	src/Code/GameEngine/Source/GameClient/FXList.cpp	?rva001E2EF1@FXList@@QBE_NXZ	src/Code/GameEngine/Source/GameClient/FXList.cpp
-3	owned:MISSING	0x000424FF	src/unk/G000424F8.cpp	?rva0020424FF@ScriptEngine@@QAE_NXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DTankDraw.cpp
+3	owned:MATCH	0x000424FF	src/unk/G000424F8.cpp	?rva0020424FF@ScriptEngine@@QAE_NXZ	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DTankDraw.cpp
 3	owned:MISSING	0x0021A428	src/Code/GameEngine/Source/GameLogic/Object/CreateAHero.cpp	?rva0021A428@CreateAHeroManager@@QAEXABVCreateAHeroData@@@Z	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCreateAHeroManager.cpp
 3	owned:MISSING	0x00274CD8	src/Code/GameEngine/Source/GameClient/Drawable.cpp	?rva00274CD8@Drawable@@QAE?AVDrawableAudioEvent@@ABVAsciiString@@@Z	src/Code/GameEngine/Source/GameLogic/AI/TurretAI.cpp
 3	owned:MISSING	0x0027F108	src/Code/GameEngine/Source/GameLogic/Map/TerrainLogic.cpp	?rva0027F108@TerrainLogic@@QAEHPAXMHH@Z	src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/GrabPassengerSpecialPower.cpp
