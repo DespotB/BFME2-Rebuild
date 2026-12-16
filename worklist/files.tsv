@@ -1,4 +1,4 @@
-# measured_utc=2026-12-16T18:18:39Z revision=15bdf0b087 finished_files=1005
+# measured_utc=2026-12-16T19:37:43Z revision=2c924f2565 finished_files=1005
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/Common/RTS/MpGameRules.cpp	2	1	160	3	real	0
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
@@ -441,6 +441,7 @@ src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTerrainBackground.cpp	3
 src/Code/GameEngine/Source/Common/Audio/AudioEventInfo.cpp	31	16	2406	2	real	0
 src/Code/GameEngineDevice/Source/Win32Device/Common/Win32GameEngine.cpp	20	16	842	0	real	2
 src/Code/GameEngine/Source/GameLogic/System/MissionObjectiveTracker.cpp	19	16	1206	0	real	0
+src/Code/GameEngine/Source/GameClient/Gui/GameWindowTransitionsStyles.cpp	70	16	1265	0	real	0
 src/Code/GameEngine/Source/GameClient/LivingWorld/InGameUI/StrategicInGameUIArmyUnitSwapperDialog.cpp	16	16	1404	0	none	0
 src/Code/Libraries/Source/file/TextFile.cpp	21	16	1841	0	real	0
 src/Code/Libraries/Source/WWVegas/WW3D2/fxshaderrenderer.cpp	20	16	2621	0	real	0
@@ -459,7 +460,6 @@ src/Code/Libraries/Source/WWVegas/WW3D2/scene.cpp	42	18	3641	3	real	0
 src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_path.cpp	54	18	8801	2	real	0
 src/Code/Libraries/Source/WWVegas/WW3D2/fxshadergeometry.cpp	22	18	3506	1	real	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDRegionDetailsArmiesMovieClip.cpp	35	18	1479	0	real	0
-src/Code/GameEngine/Source/GameClient/Gui/GameWindowTransitionsStyles.cpp	70	18	1529	0	real	2
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/AITacticsGenerator.cpp	21	18	3867	0	real	0
 src/Code/Libraries/Source/Apt/AptActionInterpreter.cpp	212	19	7794	7	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeMeleeAmoeba.cpp	29	19	3929	5	real	1
@@ -1201,6 +1201,7 @@ src/unk/G003EFC1C.cpp	1	1	136	0	address-named	0
 src/unk/G0050B16F.cpp	2	1	141	0	address-named	0
 src/unk/O00538DEA.cpp	1	1	142	0	address-named	0
 src/unk/O00102404.cpp	4	1	146	0	address-named	0
+src/unk/O002152BD.cpp	2	1	149	0	address-named	0
 src/unk/O00572C95.cpp	2	1	149	0	address-named	0
 src/unk/G0069BB50.cpp	1	1	160	0	address-named	0
 src/unk/G00538A0B.cpp	1	1	165	0	address-named	0
@@ -1523,7 +1524,6 @@ src/unk/O005CBB0A.cpp	2	2	395	0	address-named	0
 src/unk/G0072B5E0.cpp	2	2	412	0	address-named	0
 src/unk/O0003E1C0.cpp	2	2	412	0	address-named	0
 src/unk/O005D7558.cpp	2	2	412	0	address-named	0
-src/unk/O002152BD.cpp	2	2	415	0	address-named	1
 src/unk/O003FA776.cpp	4	2	426	0	address-named	0
 src/unk/O0073F55C.cpp	2	2	428	0	address-named	0
 src/unk/G00588BF3.cpp	7	2	438	0	address-named	0
