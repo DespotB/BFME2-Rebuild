@@ -1,4 +1,4 @@
-# measured_utc=2026-12-16T14:01:21Z revision=2aeca9690a86fbb84a3b182aedd7ad940f6f7a75 defect_tus=1140 defect_bytes=809787 wrong_reference=366 misnamed=221 partial=104 unproven_match=4208 unproven_unmeasured=0 forcers=unavailable
+# measured_utc=2026-12-16T14:03:33Z revision=32f0bd9ce61dcf7b342e574488cf3c8816e6ca02 defect_tus=1140 defect_bytes=809837 wrong_reference=366 misnamed=221 partial=104 unproven_match=4209 unproven_unmeasured=0 forcers=unavailable
 rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match	unproven_match_bytes	partial_min_pct	forcer_holds	category
 1	src/Code/Libraries/Source/Apt/AptActionInterpreter.cpp	18886	58	0	0	0	58	18886			named
 2	src/nbench/Benchmark/nbench1.c	15297	42	0	0	0	42	15297			named
@@ -63,10 +63,10 @@ rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match
 61	src/Code/GameEngine/Source/GameNetwork/GameSpy/GSConfig.cpp	2897	3	2	0	0	1	13			named
 62	src/Code/Libraries/Source/WWVegas/WW3D2/meshmdlio.cpp	2760	5	0	0	0	5	2760			named
 63	src/Code/GameEngine/Source/Common/System/SaveGame/GameState.cpp	2735	19	0	1	0	18	2692			named
-64	src/Code/Libraries/Source/WWVegas/WWLib/cpudetect.cpp	2621	7	0	0	0	7	2621			named
-65	src/unk/O000A3367.cpp	2613	2	0	0	0	2	2613			unk
-66	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineCustomMatch.cpp	2603	18	0	1	0	17	2556			named
-67	src/Code/GameEngine/Source/GameLogic/Map/SidesList.cpp	2581	25	2	0	0	23	2509			named
+64	src/Code/GameEngine/Source/GameLogic/Map/SidesList.cpp	2631	26	2	0	0	24	2559			named
+65	src/Code/Libraries/Source/WWVegas/WWLib/cpudetect.cpp	2621	7	0	0	0	7	2621			named
+66	src/unk/O000A3367.cpp	2613	2	0	0	0	2	2613			unk
+67	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineCustomMatch.cpp	2603	18	0	1	0	17	2556			named
 68	src/Code/Libraries/Source/Apt/Apt.cpp	2573	26	0	0	3	23	2440	31.8		named
 69	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	2518	15	0	0	0	15	2518			named
 70	src/Code/Libraries/Source/Apt/AptMovie.cpp	2512	3	0	0	0	3	2512			named

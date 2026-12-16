@@ -1,4 +1,4 @@
-# measured_utc=2026-12-16T14:01:21Z revision=2aeca9690a total_unmatched_tus=2237 top_unmatched_bytes=2457615 total_unmatched_bytes=3448476
+# measured_utc=2026-12-16T14:03:33Z revision=32f0bd9ce6 total_unmatched_tus=2237 top_unmatched_bytes=2457485 total_unmatched_bytes=3448346
 rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_bytes	has_zh_counterpart	category
 1	src/unk/O001BD670.cpp	99434	99434	0.0	122	11476	no	unk
 2	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	66772	89546	25.4	173	4605	yes	named
@@ -34,7 +34,7 @@ rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_byt
 32	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngine.cpp	15199	21164	28.2	83	1221	no	named
 33	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	15125	24553	38.4	19	2518	yes	named
 34	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Shadow/W3DProjectedShadow.cpp	14924	23106	35.4	25	4656	yes	named
-35	src/Code/GameEngine/Source/GameLogic/Map/SidesList.cpp	14904	20398	26.9	70	1199	yes	named
+35	src/Code/GameEngine/Source/GameLogic/Map/SidesList.cpp	14854	20398	27.2	69	1199	yes	named
 36	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/GiantBirdAIUpdate.cpp	14829	19154	22.6	51	1096	no	named
 37	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	14723	25632	42.6	109	1857	yes	named
 38	src/ppmalloc-1.26.11/source/cmn/EAGeneralAllocatorDebug.cpp	14298	14445	1.0	61	934	no	named
@@ -49,7 +49,7 @@ rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_byt
 47	src/unk/O00094C58.cpp	13244	14170	6.5	12	10940	no	unk
 48	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTerrainBackground.cpp	13083	15585	16.1	16	3083	yes	named
 49	src/Code/GameEngine/Source/GameClient/Gui/InGame/Tactical/Palantir.cpp	12946	13830	6.4	102	2777	no	named
-50	src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp	12678	26458	52.1	46	2389	yes	named
+50	src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp	12598	26458	52.4	45	2389	yes	named
 51	src/unk/O0012639E.cpp	12322	12322	0.0	4	11984	no	unk
 52	src/Code/GameEngine/Source/Common/RTS/Team.cpp	12176	25316	51.9	59	1163	yes	named
 53	src/Code/Libraries/Source/WWVegas/WW3D2/render2d.cpp	11902	13760	13.5	7	7476	yes	named
