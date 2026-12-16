@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=f1c7421bd8 left_out_written=63
+# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=436d1da9ad left_out_written=64
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -962,7 +962,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x003E4E6A	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp	?Rva003E4E6AGet@@YG_NPAVParameter@@@Z	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp	none-found
 1	owned:MISSING	0x003E59B0	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp	?rva003E59B0@ScriptConditions@@IAE_NPAVParameter@@00_N@Z	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp	none-found
 1	owned:MISSING	0x003E609F	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp	?evaluatePlayerHasNumberUnitsDistanceFromObject@ScriptConditions@@IAE_NPAVParameter@@0000@Z	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp	none-found
-1	owned:MISSING	0x003E64A6	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp	?evaluatePlayerHasUnitKindInArea@ScriptConditions@@IAE_NPAVCondition@@PAVParameter@@1111@Z	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp	none-found
 1	owned:MISSING	0x003E719C	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp	?evaluateSkirmishValueInArea@ScriptConditions@@IAE_NPAVCondition@@PAVParameter@@111@Z	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp	none-found
 1	owned:MISSING	0x003E782D	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp	?evaluateSkirmishPlayerHasUnitsInArea@ScriptConditions@@IAE_NPAVCondition@@PAVParameter@@1@Z	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp	none-found
 1	owned:MISSING	0x003E86A3	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp	?rva003E86A3@ScriptConditions@@IAE_NPAVParameter@@00@Z	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp	none-found
