@@ -25,7 +25,7 @@ Functions that are proven, sit in a properly named source file, and belong to a 
 
 ## Does the rebuilt game run?
 
-Nightly build of commit [`21d0c95e4013`](https://github.com/Open-BFME/BFME2-Rebuild/commit/21d0c95e401303e48a6d9a21149b7c938f77027f) (15 December 2026): Compiles; the game run is not live yet (3,242 of 3,242 source files compile, 991 of them match the original completely).
+Nightly build of commit [`2d6945d38f3b`](https://github.com/Open-BFME/BFME2-Rebuild/commit/2d6945d38f3b170ee7b8a905a26b4b36b041bf87) (16 December 2026): The nightly build failed (3,142 of 3,142 source files compile, 963 of them match the original completely).
 
 - Starts: not run yet
 - Reaches the main menu: not run yet
@@ -59,6 +59,35 @@ Byte match, by size, in each part of the source tree, largest part first.
 | Not yet assigned to any file | 0.0% (0 of 104,557 bytes) | `░░░░░░░░░░░░░░░░░░░░` |
 
 Provisional class declarations still in use (files under `include/Draft/` that some source file includes): 48. Each should become a final header.
+
+## Clean scoreboard
+
+Byte-matched functions whose name comes from an allowlisted evidence family (`N:ledger`, `X:retail PE exports`, `X:proven`, `S:strong`, `L:vendored=`) and has no placeholder shape, split by proof and by placement. The four cells are disjoint and add up to the total. Descriptive (`D:`) names are left out. Policy version 1, checker `8f7b515cf5cf`.
+
+**Clean matched**: `███████░░░░░░░░░░░░░` 33.3% (2,107,366 of 6,333,397 bytes), 14,860 functions
+
+| Cell | Clean matched |
+| --- | ---: |
+| Proven, in a named file | 20.1% (1,275,684 of 6,333,397 bytes), 9,586 functions |
+| Proven, in `src/unk/` | 4.2% (268,599 of 6,333,397 bytes), 2,433 functions |
+| Not yet proven, in a named file | 8.0% (506,748 of 6,333,397 bytes), 2,387 functions |
+| Not yet proven, in `src/unk/` | 0.9% (56,335 of 6,333,397 bytes), 454 functions |
+| Subtotal proven | 24.4% (1,544,283 of 6,333,397 bytes), 12,019 functions |
+| Subtotal not yet proven | 8.9% (563,083 of 6,333,397 bytes), 2,841 functions |
+
+Adjusted for emission forcers: unavailable (no emission-forcers.json for this night). The figure above is unadjusted.
+
+Ceiling of the allowlisted, placeholder-free functions: 63.8% (4,043,503 of 6,333,397 bytes), 19,765 functions (62.2% (3,936,397 of 6,333,397 bytes), 19,673 functions in the 3,241 files the state measures).
+
+Since the previous commit: unavailable (no earlier compatible record (cpb_policy_version and checker must match)).
+
+Partial-match drift, in tenths of a percent: 0 lost against the activation snapshot, 0 against each function's best since the last reset (reset: no earlier tracking record (first card with this series, or a legacy history)). Pull-request holds and refusals: unavailable (only landed commits are measured here).
+
+Functions the original program exports by name: 425 owned by address (35,436 bytes; 262 matched), 419 by their exact name, of 1,964 exports at 1,396 addresses.
+
+Class data members: 0 named from the reviewed table of 22,894 (0.00%; table absent), 3,015 still named by their offset, 19,879 with a descriptive name not yet verified.
+
+`include/Draft/` headers: 48 in use as the pull-request check counts them; 46 included directly from outside `include/Draft/`, 2 reached only through other Drafts, 1,864 unused (deferred retirements).
 
 ## Over time
 

@@ -1,0 +1,68 @@
+# measured_utc=2026-12-16T03:40:04Z revision=436d1da9ad70bb3652570f774428d2bd2b3eb80d ready=66 candidates=1936 already_applied=1249 conflicts=226 unknown_no_source=2027 baseline=pinned
+declaring_qualified_class	derived_name	offset	width	source_kind	locator
+AIAttackMoveToState	m_retryCount	0x5c	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp AIAttackMoveToState::update m_unk0x5C
+AIFollowPathState	m_index	0x4c	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp AIFollowPathState::onEnter m_unk0x4C;src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp AIFollowPathState::update m_unk0x4C
+AIFollowPathState	m_adjustFinal	0x50	1	zh:matched-body	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp AIFollowPathState::onEnter m_unk0x50
+AIFollowPathState	m_adjustFinalOverride	0x51	1	zh:matched-body	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp AIFollowPathState::update m_unk0x51
+AIFollowPathState	m_retryCount	0x54	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp AIFollowPathState::update m_unk0x54
+AIMoveToState	m_isMoveTo	0x4c	1	zh:matched-body	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp AIMoveToState::update m_unk0x4C
+AIPanicState	m_waitFrames	0x68	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp AIPanicState::onEnter m_unk0x68;src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp AIPanicState::update m_unk0x68
+AIPanicState	m_timer	0x6c	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp AIPanicState::onEnter m_unk0x6C;src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp AIPanicState::update m_unk0x6C
+AIUpdateInterface	m_guardMode	0x4c	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp AIUpdateInterface::privateGuardPosition m_unk0x4C
+AIUpdateInterface	m_pathTimestamp	0x160	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp AIUpdateInterface::computePath m_unk0x160;src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp AIUpdateInterface::requestApproachPath m_unk0x160;src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp AIUpdateInterface::requestAttackPath m_unk0x160;src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp AIUpdateInterface::requestPath m_unk0x160;src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp AIUpdateInterface::requestSafePath m_unk0x160
+AIUpdateInterface	m_blockedFrames	0x16c	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp AIUpdateInterface::computePath m_unk0x16C;src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp AIUpdateInterface::privateFaceObject m_unk0x16C;src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp AIUpdateInterface::privateFacePosition m_unk0x16C;src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp AIUpdateInterface::privateMoveToAndEvacuate m_unk0x16C;src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp AIUpdateInterface::privateMoveToAndEvacuateAndExit m_unk0x16C;src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp AIUpdateInterface::privateMoveToPosition m_unk0x16C
+AIUpdateInterface	m_repulsor1	0x18c	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp AIUpdateInterface::doPathfind m_unk0x18C;src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp AIUpdateInterface::requestSafePath m_unk0x18C
+AIUpdateInterface	m_repulsor2	0x190	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp AIUpdateInterface::doPathfind m_unk0x190
+AIUpdateInterface	m_moveOutOfWay1	0x198	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp AIUpdateInterface::privateMoveAwayFromUnit m_unk0x198
+AIUpdateInterface	m_moveOutOfWay2	0x19c	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp AIUpdateInterface::privateMoveAwayFromUnit m_unk0x19C
+AIUpdateInterface	m_locomotorGoalType	0x1fc	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp AIUpdateInterface::setLocomotorGoalOrientation m_unk0x1FC;src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp AIUpdateInterface::setLocomotorGoalPositionExplicit m_unk0x1FC;src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp AIUpdateInterface::setLocomotorGoalPositionOnPath m_unk0x1FC
+AIUpdateInterface	m_locomotorGoalData	0x200	12	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp AIUpdateInterface::setLocomotorGoalOrientation m_unk0x200;src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp AIUpdateInterface::setLocomotorGoalPositionExplicit m_unk0x200;src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp AIUpdateInterface::setLocomotorGoalPositionOnPath m_unk0x200
+AIUpdateInterface	m_movementComplete	0x3b6	1	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp AIUpdateInterface::friend_endingMove m_unk0x3B6
+AIUpdateInterface	m_isMoving	0x3b7	1	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp AIUpdateInterface::friend_endingMove m_unk0x3B7
+AIWanderInPlaceState	m_waitFrames	0x58	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp AIWanderInPlaceState::update m_unk0x58
+AIWanderInPlaceState	m_timer	0x5c	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp AIWanderInPlaceState::update m_unk0x5C
+AIWanderState	m_waitFrames	0x68	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp AIWanderState::onEnter m_unk0x68;src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp AIWanderState::update m_unk0x68
+AIWanderState	m_timer	0x6c	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp AIWanderState::onEnter m_unk0x6C;src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp AIWanderState::update m_unk0x6C
+DisconnectManager	m_pingsSent	0x8	4	zh:matched-body	src/Code/GameEngine/Source/GameNetwork/DisconnectManager.cpp DisconnectManager::update m_unk0x08
+DisconnectManager	m_lastKeepAliveSendTime	0x10	4	zh:matched-body	src/Code/GameEngine/Source/GameNetwork/DisconnectManager.cpp DisconnectManager::sendKeepAlive m_unk0x10;src/Code/GameEngine/Source/GameNetwork/DisconnectManager.cpp DisconnectManager::turnOnScreen m_unk0x10
+DisconnectManager	m_haveNotifiedOtherPlayersOfCurrentFrame	0x258	4	zh:matched-body	src/Code/GameEngine/Source/GameNetwork/DisconnectManager.cpp DisconnectManager::updateDisconnectStatus m_unk0x258
+DisconnectManager	m_timeOfDisconnectScreenOn	0x25c	4	zh:matched-body	src/Code/GameEngine/Source/GameNetwork/DisconnectManager.cpp DisconnectManager::turnOnScreen m_unk0x25C
+DozerAIUpdate	m_isRebuild	0x40c	1	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/DozerAIUpdate.cpp DozerAIUpdate::construct m_unk0x40C
+FXParticleSystem::ParticleSystemInfo	m_windMotionEndAngleMax	0x98	4	zh:matched-body	src/Code/GameEngine/Source/GameClient/System/FXParticleSystem.cpp ParticleSystemInfo::ParticleSystemInfo m_unk0x98
+GameInfo	m_useStats	0x54	4	zh:matched-body	src/Code/GameEngine/Source/GameNetwork/GameInfo.cpp GameInfo::reset m_unk0x54
+GameSpyInfo	m_joinedStagingRoom	0x5dc	4	zh:matched-body	src/Code/GameEngine/Source/GameNetwork/GameSpy/PeerDefs.cpp GameSpyInfo::getCurrentStagingRoom m_unk0x5DC;src/Code/GameEngine/Source/GameNetwork/GameSpy/PeerDefs.cpp GameSpyInfo::leaveStagingRoom m_unk0x5DC;src/Code/GameEngine/Source/GameNetwork/GameSpy/PeerDefs.cpp GameSpyInfo::markAsStagingRoomHost m_unk0x5DC
+GameSpyInfo	m_isHosting	0x5e0	1	zh:matched-body	src/Code/GameEngine/Source/GameNetwork/GameSpy/PeerDefs.cpp GameSpyInfo::amIHost m_unk0x5E0;src/Code/GameEngine/Source/GameNetwork/GameSpy/PeerDefs.cpp GameSpyInfo::getCurrentStagingRoom m_unk0x5E0;src/Code/GameEngine/Source/GameNetwork/GameSpy/PeerDefs.cpp GameSpyInfo::leaveStagingRoom m_unk0x5E0;src/Code/GameEngine/Source/GameNetwork/GameSpy/PeerDefs.cpp GameSpyInfo::markAsStagingRoomHost m_unk0x5E0
+GameState	m_isInLoadGame	0xe18	1	zh:matched-body	src/Code/GameEngine/Source/Common/System/SaveGame/GameState.cpp GameState::reset m_unk0xE18
+Locomotor	m_maintainPos	0x8	12	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp Locomotor::locoUpdate_maintainCurrentPosition m_unk0x08;src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp Locomotor::maintainCurrentPositionWings m_unk0x08
+Locomotor	m_maxLift	0x24	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp Locomotor::getMaxLift m_unk0x24
+Locomotor	m_maxAccel	0x30	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp Locomotor::getMaxAcceleration m_unk0x30
+Locomotor	m_maxTurnRate	0x38	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp Locomotor::getMaxTurnRate m_unk0x38
+ModelConditionFlagType	MODELCONDITION_DYING	62	enum	retail:modelcondition-table	game.dat:0x009bab90 (include/Common/GameType.h:248 MODELCONDITION_62)
+ModelConditionFlagType	MODELCONDITION_EMOTION_AFRAID	64	enum	retail:modelcondition-table	game.dat:0x009bab98 (include/Common/GameType.h:248 MODELCONDITION_40)
+ModelConditionFlagType	MODELCONDITION_FREEFALL	72	enum	retail:modelcondition-table	game.dat:0x009babb8 (include/Common/GameType.h:248 MODELCONDITION_72)
+ModelConditionFlagType	MODELCONDITION_SPLATTED	122	enum	retail:modelcondition-table	game.dat:0x009bac80 (include/Common/GameType.h:248 MODELCONDITION_122)
+ModelConditionFlagType	MODELCONDITION_STUNNED_FLAILING	127	enum	retail:modelcondition-table	game.dat:0x009bac94 (include/Common/GameType.h:248 MODELCONDITION_127)
+ModelConditionFlagType	MODELCONDITION_STUNNED	128	enum	retail:modelcondition-table	game.dat:0x009bac98 (include/Common/GameType.h:248 MODELCONDITION_128)
+ModelConditionFlagType	MODELCONDITION_CHARGING	132	enum	retail:modelcondition-table	game.dat:0x009baca8 (include/Common/GameType.h:248 MODELCONDITION_132)
+ModelConditionFlagType	MODELCONDITION_STUNNED_STANDING_UP	163	enum	retail:modelcondition-table	game.dat:0x009bad24 (include/Common/GameType.h:248 MODELCONDITION_163)
+ModelConditionFlagType	MODELCONDITION_HERO	220	enum	retail:modelcondition-table	game.dat:0x009bae08 (include/Common/GameType.h:248 MODELCONDITION_220)
+ModelConditionFlagType	MODELCONDITION_SPECIAL_WEAPON_ONE	244	enum	retail:modelcondition-table	game.dat:0x009bae68 (include/Common/GameType.h:248 MODELCONDITION_244)
+ModelConditionFlagType	MODELCONDITION_SPECIAL_WEAPON_TWO	245	enum	retail:modelcondition-table	game.dat:0x009bae6c (include/Common/GameType.h:248 MODELCONDITION_245)
+ModelConditionFlagType	MODELCONDITION_SPECIAL_WEAPON_THREE	246	enum	retail:modelcondition-table	game.dat:0x009bae70 (include/Common/GameType.h:248 MODELCONDITION_246)
+ModelConditionFlagType	MODELCONDITION_SPECIAL_WEAPON_FOUR	588	enum	retail:modelcondition-table	game.dat:0x009bb3c8 (include/Common/GameType.h:248 MODELCONDITION_588)
+ModelConditionFlagType	MODELCONDITION_SPECIAL_WEAPON_FIVE	589	enum	retail:modelcondition-table	game.dat:0x009bb3cc (include/Common/GameType.h:248 MODELCONDITION_589)
+ModelConditionFlagType	MODELCONDITION_SPECIAL_WEAPON_SIX	590	enum	retail:modelcondition-table	game.dat:0x009bb3d0 (include/Common/GameType.h:248 MODELCONDITION_590)
+MultiplayerSettings	m_isShroudInMultiplayer	0x10	4	zh:matched-body	src/Code/GameEngine/Source/Common/MultiplayerSettings.cpp MultiplayerSettings::MultiplayerSettings m_unk0x10
+PathfindLayer	m_startCell	0x18	8	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_path.cpp PathfindLayer::PathfindLayer m_unk0x18;src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_path.cpp PathfindLayer::reset m_unk0x18
+PathfindLayer	m_endCell	0x20	8	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_path.cpp PathfindLayer::PathfindLayer m_unk0x20;src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_path.cpp PathfindLayer::reset m_unk0x20
+PathfindLayer	m_layer	0x2c	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_path.cpp PathfindLayer::reset m_unk0x2C
+SnowManager	m_velocity	0x14	4	zh:matched-body	src/Code/GameEngine/Source/GameClient/Snow.cpp SnowManager::updateIniSettings m_unk0x14
+SnowManager	m_isVisible	0x40	1	zh:matched-body	src/Code/GameEngine/Source/GameClient/Snow.cpp SnowManager::reset m_unk0x40
+SnowManager	m_fullTimePeriod	0x44	4	zh:matched-body	src/Code/GameEngine/Source/GameClient/Snow.cpp SnowManager::updateIniSettings m_unk0x44
+SpawnBehavior	m_spawnCount	0x54	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Object/Behavior/SpawnBehavior.cpp SpawnBehavior::createSpawn m_unk0x54;src/Code/GameEngine/Source/GameLogic/Object/Behavior/SpawnBehavior.cpp SpawnBehavior::maySpawnSelfTaskAI m_unk0x54
+SpawnBehavior	m_selfTaskingSpawnCount	0x58	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Object/Behavior/SpawnBehavior.cpp SpawnBehavior::maySpawnSelfTaskAI m_unk0x58
+SpawnBehavior	m_templateNameIterator	0x60	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Object/Behavior/SpawnBehavior.cpp SpawnBehavior::createSpawn m_unk0x60
+StealthUpdate	m_xferRestoreDisguise	0x47	1	zh:matched-body	src/unk/O00374FD5.cpp StealthUpdate::update m_unk0x47
+W3DView	m_doingMoveCameraOnWaypointPath	0x23c8	1	zh:matched-body	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DView.cpp W3DView::updateCameraMovements m_unk0x23C8
+W3DView	m_previousLookAtPosition	0x23f4	8	zh:matched-body	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DView.cpp W3DView::calcDeltaScroll m_unk0x23F4
+WorkerAIUpdate	m_preferredDock	0x4a4	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/WorkerAIUpdate.cpp WorkerAIUpdate::newTask m_unk0x4A4
