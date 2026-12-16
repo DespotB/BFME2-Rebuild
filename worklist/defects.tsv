@@ -1,4 +1,4 @@
-# measured_utc=2026-12-16T14:19:40Z revision=cb48b3b4f9317483c2727638e1f45b74ab49ad91 defect_tus=1141 defect_bytes=809869 wrong_reference=366 misnamed=221 partial=104 unproven_match=4210 unproven_unmeasured=0 forcers=unavailable
+# measured_utc=2026-12-16T14:41:11Z revision=ac576294589af2acbb9debeb3db293d1dc2d0357 defect_tus=1141 defect_bytes=809869 wrong_reference=365 misnamed=221 partial=104 unproven_match=4211 unproven_unmeasured=0 forcers=unavailable
 rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match	unproven_match_bytes	partial_min_pct	forcer_holds	category
 1	src/Code/Libraries/Source/Apt/AptActionInterpreter.cpp	18886	58	0	0	0	58	18886			named
 2	src/nbench/Benchmark/nbench1.c	15297	42	0	0	0	42	15297			named
@@ -138,7 +138,7 @@ rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match
 136	src/Code/GameEngine/Source/GameClient/Gui/GameWindowManagerScript.cpp	1444	5	0	0	0	5	1444			named
 137	src/Code/GameEngine/Source/GameLogic/Object/WeaponSet.cpp	1442	5	0	0	0	5	1442			named
 138	src/Code/Libraries/Source/WWVegas/WW3D2/part_ldr.cpp	1438	5	3	1	0	1	768			named
-139	src/Code/GameEngine/Source/Common/System/GameMemory.cpp	1436	9	1	0	0	8	1030			named
+139	src/Code/GameEngine/Source/Common/System/GameMemory.cpp	1436	9	0	0	0	9	1436			named
 140	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/DozerAIUpdate.cpp	1413	7	0	0	0	7	1413			named
 141	src/Code/Libraries/Source/Apt/AptObject/AptScriptColour.cpp	1412	3	0	0	0	3	1412			named
 142	src/Code/GameEngine/Source/GameLogic/Object/Behavior/BridgeBehavior.cpp	1394	9	0	0	0	9	1394			named
