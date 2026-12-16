@@ -1,4 +1,4 @@
-# measured_utc=2026-12-16T17:32:51Z revision=f31c22b6c0 finished_files=1005
+# measured_utc=2026-12-16T17:42:32Z revision=c551c92cf2 finished_files=1005
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/Common/RTS/MpGameRules.cpp	2	1	160	3	real	0
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
@@ -271,6 +271,7 @@ src/Code/GameEngineDevice/Source/W3DDevice/GameClient/GUI/W3DAptComponentColorPi
 src/Code/GameEngine/Source/GameLogic/Object/WeaponSet.cpp	44	5	2130	1	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DBridgeBuffer.cpp	19	5	3622	1	real	0
 src/Code/Libraries/Source/Apt/AptAnimation.cpp	50	5	5361	1	real	0
+src/Code/Libraries/Source/WWVegas/WW3D2/seglinerenderer.cpp	15	5	98	0	none	0
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/AutoResolve/LivingWorldAutoResolveResourceBonus.cpp	7	5	268	0	real	0
 src/Code/GameEngine/Source/GameClient/Gui/AptCallbackAdders.cpp	16	5	329	0	real	0
 src/Code/GameEngine/Source/GameClient/MessageStream/HotKey.cpp	15	5	347	0	real	1
@@ -294,7 +295,6 @@ src/Code/GameEngine/Source/Common/System/SaveGame/GameStateMap.cpp	8	6	2808	1	re
 src/Code/GameEngine/Source/GameLogic/Object/Update/SlavedUpdate.cpp	21	6	3116	1	real	1
 src/Code/GameEngine/Source/GameNetwork/GameSpy/StagingRoomGameInfo.cpp	21	6	4481	1	real	2
 src/Code/Libraries/Source/Apt/AptCharacter.cpp	42	6	6659	1	real	0
-src/Code/Libraries/Source/WWVegas/WW3D2/seglinerenderer.cpp	15	6	122	0	none	0
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldScenarioStartingRestriction.cpp	7	6	237	0	none	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDDynamicAutoResolveMovieClip.cpp	15	6	287	0	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DGameClient.cpp	22	6	321	0	real	0
