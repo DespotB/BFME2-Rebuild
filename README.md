@@ -2,7 +2,7 @@
 
 How much of the original game (version 1.06) has been rebuilt as source code that compiles back to the same machine code. Measured automatically after every change; nobody edits this page.
 
-Measured **16 December 2026**. The code figures describe commit [`ad23a7b3d770`](https://github.com/Open-BFME/BFME2-Rebuild/commit/ad23a7b3d770f3450cc22e0e1dbe3721999fb091) (16 December 2026, 10:27 UTC); the build checks run every day.
+Measured **16 December 2026**. The code figures describe commit [`baf23d164d9f`](https://github.com/Open-BFME/BFME2-Rebuild/commit/baf23d164d9fc37f0a04a95774f609bfc413137c) (16 December 2026, 11:11 UTC); the build checks run every day.
 
 ![Progress](progress.svg)
 
@@ -10,17 +10,17 @@ Measured **16 December 2026**. The code figures describe commit [`ad23a7b3d770`]
 
 ![The four figures](detail.svg)
 
-**Byte match**: `█████████░░░░░░░░░░░` 43.9% (2,778,969 of 6,333,397 bytes)  
+**Byte match**: `█████████░░░░░░░░░░░` 43.9% (2,779,547 of 6,333,397 bytes)  
 How much of the original game's code, by size, our source code compiles back to byte for byte.
 
 **Linking**: `█████████████░░░░░░░` 65.5% (8,537 of 13,041 names)  
 How many of the names the game needs to be assembled into one program our source already provides.
 Measured by the daily build of commit [`21d0c95e4013`](https://github.com/Open-BFME/BFME2-Rebuild/commit/21d0c95e401303e48a6d9a21149b7c938f77027f) (15 December 2026), which can be newer or older than the commit the other figures describe.
 
-**Code proven**: `██████░░░░░░░░░░░░░░` 31.9% (2,017,559 of 6,333,397 bytes)  
+**Code proven**: `██████░░░░░░░░░░░░░░` 31.9% (2,018,040 of 6,333,397 bytes)  
 How much of the code, by size, is byte-matched and also confirmed at every place it refers to other code or data, so the match cannot be a coincidence.
 
-**Finished functions**: `███████░░░░░░░░░░░░░` 33.7% (14,005 of 41,563 functions)  
+**Finished functions**: `███████░░░░░░░░░░░░░` 33.7% (14,007 of 41,563 functions)  
 Functions that are proven, sit in a properly named source file, and belong to a class declared in a final header. Counted in functions, not bytes: small functions are often finished first, so this figure can be ahead of the byte figures.
 
 ## Does the rebuilt game run?
@@ -39,9 +39,9 @@ Byte match, by size, in each part of the source tree, largest part first.
 
 | Part | Byte match | Bar |
 | --- | ---: | --- |
-| Game engine: GameLogic | 41.2% (626,766 of 1,520,457 bytes) | `████████░░░░░░░░░░░░` |
+| Game engine: GameLogic | 41.2% (626,863 of 1,520,457 bytes) | `████████░░░░░░░░░░░░` |
 | Game libraries | 64.6% (707,119 of 1,094,874 bytes) | `█████████████░░░░░░░` |
-| Game engine: GameClient | 36.8% (313,187 of 851,114 bytes) | `███████░░░░░░░░░░░░░` |
+| Game engine: GameClient | 36.8% (313,271 of 851,114 bytes) | `███████░░░░░░░░░░░░░` |
 | Platform layer: W3DDevice | 34.3% (182,290 of 531,547 bytes) | `███████░░░░░░░░░░░░░` |
 | Game engine: Common | 52.0% (160,528 of 308,657 bytes) | `██████████░░░░░░░░░░` |
 | Game engine: GameNetwork | 59.5% (129,494 of 217,464 bytes) | `████████████░░░░░░░░` |
@@ -50,12 +50,12 @@ Byte match, by size, in each part of the source tree, largest part first.
 | Lua 4.0.1 (scripting library) | 96.9% (61,576 of 63,532 bytes) | `███████████████████░` |
 | FESL (EA online library) | 7.2% (3,051 of 42,125 bytes) | `█░░░░░░░░░░░░░░░░░░░` |
 | STLport 4.6 (C++ library) | 86.4% (28,029 of 32,452 bytes) | `█████████████████░░░` |
-| nbench (benchmark library) | 78.1% (20,529 of 26,290 bytes) | `████████████████░░░░` |
+| nbench (benchmark library) | 78.1% (20,540 of 26,290 bytes) | `████████████████░░░░` |
 | zlib 1.1.4 (compression library) | 100.0% (23,719 of 23,719 bytes) | `████████████████████` |
 | ppmalloc 1.26.11 (memory allocator) | 1.0% (147 of 14,445 bytes) | `░░░░░░░░░░░░░░░░░░░░` |
 | LZHL 1.0 (compression library) | 99.7% (7,125 of 7,150 bytes) | `████████████████████` |
 | Platform layer: Win32Device | 65.3% (1,790 of 2,742 bytes) | `█████████████░░░░░░░` |
-| Not yet placed in a named file | 30.6% (404,108 of 1,322,102 bytes) | `██████░░░░░░░░░░░░░░` |
+| Not yet placed in a named file | 30.6% (404,494 of 1,322,102 bytes) | `██████░░░░░░░░░░░░░░` |
 | Not yet assigned to any file | 0.0% (0 of 104,557 bytes) | `░░░░░░░░░░░░░░░░░░░░` |
 
 Provisional class declarations still in use (files under `include/Draft/` that some source file includes): 48. Each should become a final header.
@@ -64,22 +64,22 @@ Provisional class declarations still in use (files under `include/Draft/` that s
 
 Byte-matched functions whose name comes from an allowlisted evidence family (`N:ledger`, `X:retail PE exports`, `X:proven`, `S:strong`, `L:vendored=`) and has no placeholder shape, split by proof and by placement. The four cells are disjoint and add up to the total. Descriptive (`D:`) names are left out. Policy version 1, checker `8f7b515cf5cf`.
 
-**Clean matched**: `███████░░░░░░░░░░░░░` 33.3% (2,110,317 of 6,333,397 bytes), 14,866 functions
+**Clean matched**: `███████░░░░░░░░░░░░░` 33.3% (2,110,744 of 6,333,397 bytes), 14,871 functions
 
 | Cell | Clean matched |
 | --- | ---: |
 | Proven, in a named file | 20.2% (1,276,283 of 6,333,397 bytes), 9,589 functions |
-| Proven, in `src/unk/` | 4.2% (268,599 of 6,333,397 bytes), 2,433 functions |
-| Not yet proven, in a named file | 8.0% (509,100 of 6,333,397 bytes), 2,390 functions |
+| Proven, in `src/unk/` | 4.2% (268,929 of 6,333,397 bytes), 2,437 functions |
+| Not yet proven, in a named file | 8.0% (509,197 of 6,333,397 bytes), 2,391 functions |
 | Not yet proven, in `src/unk/` | 0.9% (56,335 of 6,333,397 bytes), 454 functions |
-| Subtotal proven | 24.4% (1,544,882 of 6,333,397 bytes), 12,022 functions |
-| Subtotal not yet proven | 8.9% (565,435 of 6,333,397 bytes), 2,844 functions |
+| Subtotal proven | 24.4% (1,545,212 of 6,333,397 bytes), 12,026 functions |
+| Subtotal not yet proven | 8.9% (565,532 of 6,333,397 bytes), 2,845 functions |
 
 Adjusted for emission forcers: unavailable (no emission-forcers.json for this night). The figure above is unadjusted.
 
 Ceiling of the allowlisted, placeholder-free functions: 63.8% (4,043,503 of 6,333,397 bytes), 19,765 functions (62.2% (3,936,397 of 6,333,397 bytes), 19,673 functions in the 3,241 files the state measures).
 
-Since commit `5e01a9fc94b3`: 0 functions entered, 0 left, 0 changed proof, 0 changed placement, 0 changed both.
+Since commit `ad23a7b3d770`: 5 functions entered, 0 left, 0 changed proof, 0 changed placement, 0 changed both.
 
 Partial-match drift, in tenths of a percent: 0 lost against the activation snapshot, 0 against each function's best since the last reset. Pull-request holds and refusals: unavailable (only landed commits are measured here).
 
@@ -95,6 +95,7 @@ Class data members: 0 named from the reviewed table of 22,969 (0.00%; table pres
 
 | Commit | Date | Byte match | Linking | Proven | Finished |
 | --- | --- | ---: | ---: | ---: | ---: |
+| [`baf23d164d9f`](https://github.com/Open-BFME/BFME2-Rebuild/commit/baf23d164d9fc37f0a04a95774f609bfc413137c) | 16 December 2026, 11:11 UTC | 43.89% | 65.46% (build `21d0c95`) | 31.86% | 33.70% |
 | [`ad23a7b3d770`](https://github.com/Open-BFME/BFME2-Rebuild/commit/ad23a7b3d770f3450cc22e0e1dbe3721999fb091) | 16 December 2026, 10:27 UTC | 43.88% | 65.46% (build `21d0c95`) | 31.86% | 33.70% |
 | [`5e01a9fc94b3`](https://github.com/Open-BFME/BFME2-Rebuild/commit/5e01a9fc94b33e8177aa86103e2bc6442748b475) | 16 December 2026, 09:33 UTC | 43.88% | 65.46% (build `21d0c95`) | 31.86% | 33.70% |
 | [`faf0def5562a`](https://github.com/Open-BFME/BFME2-Rebuild/commit/faf0def5562a6b097ed44fc1dcce20354f8392c8) | 16 December 2026, 08:08 UTC | 43.88% | 65.46% (build `21d0c95`) | 31.86% | 33.69% |
@@ -124,6 +125,5 @@ Class data members: 0 named from the reviewed table of 22,969 (0.00%; table pres
 | [`f31ee65cbae4`](https://github.com/Open-BFME/BFME2-Rebuild/commit/f31ee65cbae4c25fa0478b6fb27668b7ff58a8f3) | 15 December 2026, 18:19 UTC | 43.73% | 65.46% (build `21d0c95`) | 31.81% | 33.65% |
 | [`767112f4e4b7`](https://github.com/Open-BFME/BFME2-Rebuild/commit/767112f4e4b7a313560b26bf01d9d3743dbe42b4) | 15 December 2026, 18:15 UTC | 43.73% | 65.46% (build `21d0c95`) | 31.81% | 33.65% |
 | [`d3a001970b8f`](https://github.com/Open-BFME/BFME2-Rebuild/commit/d3a001970b8f8159e4a898d6a6459461e22ca97c) | 15 December 2026, 18:02 UTC | 43.73% | 65.46% (build `21d0c95`) | 31.81% | 33.65% |
-| [`637972941007`](https://github.com/Open-BFME/BFME2-Rebuild/commit/637972941007b3e65fb94349c78cb41eed982804) | 15 December 2026, 18:00 UTC | 43.72% | 65.46% (build `21d0c95`) | 31.81% | 33.64% |
 
 How each figure is computed, with its exact formula: [ci/progress/README.md](https://github.com/Open-BFME/BFME2-Rebuild/blob/main/ci/progress/README.md).
