@@ -516,7 +516,7 @@ referrers	state	rva	file	symbol	first_referrer
 1	owned:MATCH	0x0003B3D0	src/Code/Libraries/Source/debug/debug_debug.cpp	??6Debug@@UAEAAV0@J@Z	src/Code/Libraries/Source/debug/debug_debug.cpp
 1	owned:MATCH	0x0003B420	src/Code/Libraries/Source/debug/debug_debug.cpp	??6Debug@@UAEAAV0@K@Z	src/Code/Libraries/Source/debug/debug_debug.cpp
 1	owned:MISSING	0x0060D565	src/Code/Libraries/Source/xfer/xfer_debug.cpp	??8XferSaveAsText@@UAEAAVXfer@@AAVSnapshot@@@Z	src/Code/Libraries/Source/xfer/xfer_debug.cpp
-1	owned:MISSING	0x007167C0	src/unk/O007166D0.cpp	??9@YAHABVMatrix4x4@@0@Z	src/Code/Libraries/Source/WWVegas/WW3D2/sortingrenderer.cpp
+1	owned:MATCH	0x007167C0	src/unk/O007166D0.cpp	??9@YAHABVMatrix4x4@@0@Z	src/Code/Libraries/Source/WWVegas/WW3D2/sortingrenderer.cpp
 1	owned:MISSING	0x0021C3F7	src/Code/GameEngine/Source/GameLogic/Object/CreateAHero.cpp	??BBFME2WideConcatPair@@QAE?AVUnicodeString@@XZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptSaveLoad.cpp
 1	owned:MISSING	0x005E4300	src/unk/O005E39F3.cpp	??RRva005E4300Cmp@@QBEDHH@Z	src/unk/O005E39F3.cpp
 1	owned:MATCH	0x006D4F00	src/Code/Libraries/Source/Apt/string/EAString.cpp	??YEAStringC@@QAEAAV0@ABV0@@Z	src/Code/Libraries/Source/Apt/AptCharacter.cpp

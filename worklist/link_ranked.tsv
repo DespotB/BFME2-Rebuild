@@ -1,4 +1,4 @@
-# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=32f0bd9ce6 left_out_written=66
+# measured_utc=2026-12-15 revision=21d0c95e401303e48a6d9a21149b7c938f77027f body_checked_against=9f83485d9b left_out_written=66
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -1610,7 +1610,7 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MATCH	0x00709BC0	src/Code/Libraries/Source/Apt/AptObject/AptScriptFunction.cpp	?GetName@AptScriptFunction2@@UBEPBDXZ	src/Code/Libraries/Source/Apt/AptObject/AptScriptFunction.cpp	none-found
 1	owned:MATCH	0x00709D00	src/Code/Libraries/Source/Apt/AptObject/AptScriptFunction.cpp	?GetNumArguments@AptScriptFunction2@@UAEIXZ	src/Code/Libraries/Source/Apt/AptObject/AptScriptFunction.cpp	none-found
 1	owned:MISSING	0x0070F5C0	src/unk/G0070F5C0.cpp	?runFrameControls@AptMovie@@QAEXPAVAptCIH@@H@Z	src/Code/Libraries/Source/Apt/AptActionInterpreter.cpp	none-found
-1	owned:MISSING	0x007167C0	src/unk/O007166D0.cpp	??9@YAHABVMatrix4x4@@0@Z	src/Code/Libraries/Source/WWVegas/WW3D2/sortingrenderer.cpp	unclear
+1	owned:MATCH	0x007167C0	src/unk/O007166D0.cpp	??9@YAHABVMatrix4x4@@0@Z	src/Code/Libraries/Source/WWVegas/WW3D2/sortingrenderer.cpp	unclear
 1	owned:MISSING	0x007277C0	src/unk/O00727400.cpp	?intersect_obb_obb@@YA_NAAUObbIntersectionStruct@@@Z	src/unk/O00727400.cpp	none-found
 1	owned:MISSING	0x0072A5C0	src/unk/O00727400.cpp	?collide_obb_obb@@YA_NAAUObbCollisionStruct@@PAUCastResultStruct@@@Z	src/Code/Libraries/Source/WWVegas/WWMath/colmathobbobb.cpp	none-found
 1	owned:MISSING	0x007397C0	src/Code/Libraries/Source/shroudmanager/shroudmanager_data.cpp	?rva007397C0@PartitionManager@@QAEXH@Z	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp	none-found
