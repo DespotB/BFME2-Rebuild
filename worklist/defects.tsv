@@ -1,4 +1,4 @@
-# measured_utc=2026-12-17T07:32:05Z revision=25adf185f68eace73620970014f000a4f49b7ddb defect_tus=1137 defect_bytes=804255 wrong_reference=357 misnamed=219 partial=101 unproven_match=4193 unproven_unmeasured=0 forcers=historical(4773099fc53f)
+# measured_utc=2026-12-17T08:58:51Z revision=2e1af40ea8f39f0486588f9099b1c8d82c5c2f4e defect_tus=1137 defect_bytes=804134 wrong_reference=357 misnamed=219 partial=101 unproven_match=4192 unproven_unmeasured=0 forcers=historical(4773099fc53f)
 rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match	unproven_match_bytes	partial_min_pct	forcer_holds	category
 1	src/Code/Libraries/Source/Apt/AptActionInterpreter.cpp	18886	58	0	0	0	58	18886			named
 2	src/nbench/Benchmark/nbench1.c	15297	42	0	0	0	42	15297			named
@@ -59,8 +59,8 @@ rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match
 57	src/Code/GameEngine/Source/GameLogic/Object/Update/FlammableUpdate.cpp	3059	11	0	0	0	11	3059			named
 58	src/Code/GameEngine/Source/Common/System/BuildAssistant.cpp	3049	10	2	0	0	8	2860			named
 59	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOptions.cpp	3047	7	0	0	0	7	3047			named
-60	src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp	2974	16	2	0	1	13	2538	66.7		named
-61	src/Code/GameEngine/Source/GameNetwork/GameSpy/GSConfig.cpp	2897	3	2	0	0	1	13			named
+60	src/Code/GameEngine/Source/GameNetwork/GameSpy/GSConfig.cpp	2897	3	2	0	0	1	13			named
+61	src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp	2853	15	2	0	1	12	2417	66.7		named
 62	src/Code/Libraries/Source/WWVegas/WW3D2/meshmdlio.cpp	2760	5	0	0	0	5	2760			named
 63	src/Code/GameEngine/Source/Common/System/SaveGame/GameState.cpp	2735	19	0	1	0	18	2692			named
 64	src/Code/GameEngine/Source/GameLogic/Map/SidesList.cpp	2631	26	2	0	0	24	2559			named

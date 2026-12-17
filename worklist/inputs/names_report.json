@@ -7294,7 +7294,7 @@
    84,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x00842290 DecayBeginTime (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:527)"
+   "game.dat:0x00842290 DecayBeginTime (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:526)"
   ],
   [
    "SlowDeathBehaviorModuleData",
@@ -7302,7 +7302,7 @@
    76,
    "same",
    "fieldparse:zh-offsetof",
-   "game.dat:0x00842290 DestructionDelay (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:525)"
+   "game.dat:0x00842290 DestructionDelay (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:524)"
   ],
   [
    "SlowDeathBehaviorModuleData",
@@ -7310,7 +7310,7 @@
    80,
    "same",
    "fieldparse:zh-offsetof",
-   "game.dat:0x00842290 DestructionDelayVariance (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:526)"
+   "game.dat:0x00842290 DestructionDelayVariance (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:525)"
   ],
   [
    "SlowDeathBehaviorModuleData",
@@ -7318,7 +7318,7 @@
    392,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x00842290 FadeDelay (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:538)"
+   "game.dat:0x00842290 FadeDelay (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:537)"
   ],
   [
    "SlowDeathBehaviorModuleData",
@@ -7326,7 +7326,7 @@
    388,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x00842290 FadeTime (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:539)"
+   "game.dat:0x00842290 FadeTime (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:538)"
   ],
   [
    "SlowDeathBehaviorModuleData",
@@ -7334,7 +7334,7 @@
    280,
    "same",
    "fieldparse:zh-offsetof",
-   "game.dat:0x00842290 FlingForce (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:532)"
+   "game.dat:0x00842290 FlingForce (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:531)"
   ],
   [
    "SlowDeathBehaviorModuleData",
@@ -7342,7 +7342,7 @@
    284,
    "same",
    "fieldparse:zh-offsetof",
-   "game.dat:0x00842290 FlingForceVariance (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:533)"
+   "game.dat:0x00842290 FlingForceVariance (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:532)"
   ],
   [
    "SlowDeathBehaviorModuleData",
@@ -7350,7 +7350,7 @@
    288,
    "same",
    "fieldparse:zh-offsetof",
-   "game.dat:0x00842290 FlingPitch (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:534)"
+   "game.dat:0x00842290 FlingPitch (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:533)"
   ],
   [
    "SlowDeathBehaviorModuleData",
@@ -7358,7 +7358,7 @@
    292,
    "same",
    "fieldparse:zh-offsetof",
-   "game.dat:0x00842290 FlingPitchVariance (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:535)"
+   "game.dat:0x00842290 FlingPitchVariance (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:534)"
   ],
   [
    "SlowDeathBehaviorModuleData",
@@ -7366,7 +7366,7 @@
    64,
    "same",
    "fieldparse:zh-offsetof",
-   "game.dat:0x00842290 ModifierBonusPerOverkillPercent (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:522)"
+   "game.dat:0x00842290 ModifierBonusPerOverkillPercent (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:521)"
   ],
   [
    "SlowDeathBehaviorModuleData",
@@ -7374,7 +7374,7 @@
    60,
    "same",
    "fieldparse:zh-offsetof",
-   "game.dat:0x00842290 ProbabilityModifier (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:521)"
+   "game.dat:0x00842290 ProbabilityModifier (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:520)"
   ],
   [
    "SlowDeathBehaviorModuleData",
@@ -7382,7 +7382,7 @@
    397,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x00842290 ShadowWhenDead (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:537)"
+   "game.dat:0x00842290 ShadowWhenDead (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:536)"
   ],
   [
    "SlowDeathBehaviorModuleData",
@@ -7390,7 +7390,7 @@
    68,
    "same",
    "fieldparse:zh-offsetof",
-   "game.dat:0x00842290 SinkDelay (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:523)"
+   "game.dat:0x00842290 SinkDelay (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:522)"
   ],
   [
    "SlowDeathBehaviorModuleData",
@@ -7398,7 +7398,7 @@
    72,
    "same",
    "fieldparse:zh-offsetof",
-   "game.dat:0x00842290 SinkDelayVariance (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:524)"
+   "game.dat:0x00842290 SinkDelayVariance (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:523)"
   ],
   [
    "SlowDeathBehaviorModuleData",
@@ -7406,7 +7406,7 @@
    56,
    "same",
    "fieldparse:zh-offsetof",
-   "game.dat:0x00842290 SinkRate (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:520)"
+   "game.dat:0x00842290 SinkRate (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:519)"
   ],
   [
    "SoundFXNugget",
@@ -10960,7 +10960,7 @@
    56,
    "interval already named m_fx",
    "fieldparse:ini-token",
-   "game.dat:0x00841fa8 FX (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:101)"
+   "game.dat:0x00841fa8 FX (src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp:100)"
   ],
   [
    "MaxHealthUpgradeModuleData",
