@@ -75,7 +75,7 @@ rank	tu	inferred_class	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	l
 73	src/unk/O00328A8A.cpp	OldPolygonTriggerDataChunkParserBase::Impl	2549	2781	8.3	11	663	2	no
 74	src/unk/O005C1BDE.cpp	unidentified	2493	2493	0.0	1	2493	0	no
 75	src/unk/O006F1530.cpp	unidentified	2484	2484	0.0	7	1892	1	no
-76	src/unk/O0047BEF8.cpp	SiegeEngineContain	2462	3150	21.8	12	1077	5	no
+76	src/unk/O0047BEF8.cpp	SiegeEngineContain	2462	3150	21.8	12	1077	11	no
 77	src/unk/O005E39F3.cpp	StrategicInGameUI::ArmyDetailsPanel::Impl	2462	3219	23.5	32	295	3	no
 78	src/unk/O005778B6.cpp	AptRadialMenu::Impl::ButtonShell	2427	2449	0.9	28	423	1	no
 79	src/unk/O005F8E37.cpp	StrategicHUD::BattlePromptMovieClip::Impl	2418	2902	16.7	31	279	0	no
@@ -156,7 +156,7 @@ rank	tu	inferred_class	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	l
 154	src/unk/O000CFF4C.cpp	W3DStreakDraw	1259	1281	1.7	6	534	2	no
 155	src/unk/O000CF074.cpp	W3DFloorDraw	1242	1415	12.2	18	161	2	no
 156	src/unk/O0047D53A.cpp	HordeSiegeEngineContain	1230	1230	0.0	2	978	0	no
-157	src/unk/O004CD3D5.cpp	TeleportToCasterSpecialPower	1227	1513	18.9	4	622	0	no
+157	src/unk/O004CD3D5.cpp	TeleportToCasterSpecialPower	1227	1513	18.9	4	622	2	no
 158	src/unk/G000034FA.cpp	Matrix4D	1212	5062	76.1	21	150	0	no
 159	src/unk/O00160240.cpp	NodeCompressedMotionStruct	1184	1184	0.0	1	1184	0	no
 160	src/unk/G0011C770.cpp	unidentified	1182	1182	0.0	2	1146	0	no

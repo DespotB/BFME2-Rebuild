@@ -13,9 +13,9 @@ Measured **17 December 2026**. The code figures describe commit [`7a804f2cf2b6`]
 **Byte match**: `█████████░░░░░░░░░░░` 44.0% (2,786,697 of 6,333,397 bytes)  
 How much of the original game's code, by size, our source code compiles back to byte for byte.
 
-**Linking**: `█████████████░░░░░░░` 65.5% (8,580 of 13,094 names)  
+**Linking**: `█████████████░░░░░░░` 66.0% (8,628 of 13,078 names)  
 How many of the names the game needs to be assembled into one program our source already provides.
-Measured by the daily build of commit [`4773099fc53f`](https://github.com/Open-BFME/BFME2-Rebuild/commit/4773099fc53fb3c6dd1249062ec1273944e1ec0b) (17 December 2026), which can be newer or older than the commit the other figures describe.
+Measured by the daily build of commit [`3152b04b8a96`](https://github.com/Open-BFME/BFME2-Rebuild/commit/3152b04b8a9679b97f2fdffd2c819d184222f321) (17 December 2026), which can be newer or older than the commit the other figures describe.
 
 **Code proven**: `██████░░░░░░░░░░░░░░` 32.0% (2,028,167 of 6,333,397 bytes)  
 How much of the code, by size, is byte-matched and also confirmed at every place it refers to other code or data, so the match cannot be a coincidence.
@@ -25,7 +25,7 @@ Functions that are proven, sit in a properly named source file, and belong to a 
 
 ## Does the rebuilt game run?
 
-Nightly build of commit [`4773099fc53f`](https://github.com/Open-BFME/BFME2-Rebuild/commit/4773099fc53fb3c6dd1249062ec1273944e1ec0b) (17 December 2026): Compiles; the game run is not live yet (3,242 of 3,242 source files compile, 1,006 of them match the original completely).
+Nightly build of commit [`3152b04b8a96`](https://github.com/Open-BFME/BFME2-Rebuild/commit/3152b04b8a9679b97f2fdffd2c819d184222f321) (17 December 2026): Compiles; the game run is not live yet (3,242 of 3,242 source files compile, 1,007 of them match the original completely).
 
 - Starts: not run yet
 - Reaches the main menu: not run yet
@@ -75,7 +75,7 @@ Byte-matched functions whose name comes from an allowlisted evidence family (`N:
 | Subtotal proven | 24.5% (1,551,953 of 6,333,397 bytes), 12,069 functions |
 | Subtotal not yet proven | 8.9% (563,187 of 6,333,397 bytes), 2,833 functions |
 
-Adjusted for emission forcers: historical (nightly 4773099fc53f): not applied to this commit (the retained reference-base projection is not complete and bound). Historical is the normal case; the figure above is unadjusted.
+Adjusted for emission forcers: historical (nightly 3152b04b8a96): not applied to this commit (the retained reference-base projection is not complete and bound). Historical is the normal case; the figure above is unadjusted.
 
 Ceiling of the allowlisted, placeholder-free functions: 63.8% (4,043,503 of 6,333,397 bytes), 19,765 functions (62.2% (3,936,397 of 6,333,397 bytes), 19,673 functions in the 3,241 files the state measures).
 
@@ -95,7 +95,7 @@ Class data members: 0 named from the reviewed table of 22,969 (0.00%; table pres
 
 | Commit | Date | Byte match | Linking | Proven | Finished |
 | --- | --- | ---: | ---: | ---: | ---: |
-| [`7a804f2cf2b6`](https://github.com/Open-BFME/BFME2-Rebuild/commit/7a804f2cf2b6468f9815d9e8ef85e9d474cfb3c9) | 17 December 2026, 21:08 UTC | 44.00% | 65.53% (build `4773099`) | 32.02% | 33.82% |
+| [`7a804f2cf2b6`](https://github.com/Open-BFME/BFME2-Rebuild/commit/7a804f2cf2b6468f9815d9e8ef85e9d474cfb3c9) | 17 December 2026, 21:08 UTC | 44.00% | 65.97% (build `3152b04`) | 32.02% | 33.82% |
 | [`713a08a20a85`](https://github.com/Open-BFME/BFME2-Rebuild/commit/713a08a20a85295681bc8a17a88113c6908a972c) | 17 December 2026, 21:07 UTC | 43.99% | 65.53% (build `4773099`) | 32.02% | 33.82% |
 | [`de6dbc691f95`](https://github.com/Open-BFME/BFME2-Rebuild/commit/de6dbc691f95c2e0c0c93093f9f5f12ffea744f7) | 17 December 2026, 20:58 UTC | 43.99% | 65.53% (build `4773099`) | 32.02% | 33.82% |
 | [`68cf7eeb243e`](https://github.com/Open-BFME/BFME2-Rebuild/commit/68cf7eeb243e5a58dda8db22daeb26f203d37674) | 17 December 2026, 20:53 UTC | 43.99% | 65.53% (build `4773099`) | 32.02% | 33.82% |
