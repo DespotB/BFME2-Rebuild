@@ -1,4 +1,4 @@
-# measured_utc=2026-12-17T07:21:05Z revision=c81e3c8b28 finished_files=1006
+# measured_utc=2026-12-17T07:29:18Z revision=b7e7050fe1 finished_files=1006
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/Common/RTS/MpGameRules.cpp	2	1	160	3	real	0
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
@@ -285,6 +285,7 @@ src/Code/GameEngine/Source/GameNetwork/GameSpy/Thread/BuddyThread.cpp	27	6	5384	
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptQuitMenu.cpp	22	6	3223	3	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptInGameChat.cpp	16	6	1949	2	real	1
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptStrategicPlayerStatus.cpp	12	6	2134	2	real	0
+src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptSkirmish.cpp	48	6	3422	2	real	2
 src/Code/GameEngine/Source/GameNetwork/GameSpy/BuddyDefs.cpp	15	6	4452	2	real	1
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOptions.cpp	28	6	5700	2	real	0
 src/Code/GameEngine/Source/GameLogic/Object/WeaponEffects/ProjectileNugget.cpp	9	6	1361	1	real	1
@@ -314,7 +315,6 @@ src/Code/Libraries/Source/WWVegas/WW3D2/render2d.cpp	28	7	11902	3	real	0
 src/Code/GameEngine/Source/GameLogic/System/CarryoverUnit.cpp	12	7	719	2	real	0
 src/Code/GameEngine/Source/GameLogic/System/EmotionNugget.cpp	16	7	1678	2	real	1
 src/Code/GameEngine/Source/GameClient/GameText.cpp	27	7	1744	2	real	4
-src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptSkirmish.cpp	48	7	3439	2	real	3
 src/Code/GameEngine/Source/Common/RTS/playeraitype.cpp	8	7	617	1	real	0
 src/Code/Libraries/Source/assetmanager/assetmanager.cpp	12	7	673	1	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Behavior/SpawnBehavior.cpp	38	7	1900	1	real	5
