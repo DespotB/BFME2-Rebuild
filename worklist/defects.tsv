@@ -1,4 +1,4 @@
-# measured_utc=2026-12-17T02:39:22Z revision=9ea60bcb82a664a45c8a56a76c5760ded253db09 defect_tus=1140 defect_bytes=809262 wrong_reference=359 misnamed=219 partial=101 unproven_match=4221 unproven_unmeasured=0 forcers=historical(4773099fc53f)
+# measured_utc=2026-12-17T02:46:16Z revision=ea092b8d31f8544c16af37f549dc398ff1087e96 defect_tus=1140 defect_bytes=809262 wrong_reference=359 misnamed=219 partial=100 unproven_match=4222 unproven_unmeasured=0 forcers=historical(4773099fc53f)
 rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match	unproven_match_bytes	partial_min_pct	forcer_holds	category
 1	src/Code/Libraries/Source/Apt/AptActionInterpreter.cpp	18886	58	0	0	0	58	18886			named
 2	src/nbench/Benchmark/nbench1.c	15297	42	0	0	0	42	15297			named
@@ -291,7 +291,7 @@ rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match
 289	src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/GrabPassengerSpecialPower.cpp	641	1	0	0	0	1	641			named
 290	src/Code/Libraries/Source/debug/debug_io_con.cpp	640	3	0	0	0	3	640			named
 291	src/Code/GameEngine/Source/GameClient/GameText.cpp	637	5	4	0	0	1	228			named
-292	src/unk/O00418BE3.cpp	630	6	0	1	1	4	374	88.1		unk
+292	src/unk/O00418BE3.cpp	630	6	0	1	0	5	534			unk
 293	src/Code/Libraries/Source/WWVegas/WWMath/wwmath.cpp	630	3	0	0	0	3	630			named
 294	src/unk/O00548FAC.cpp	627	5	2	2	1	0	0	67.9		unk
 295	src/unk/O0045B134.cpp	626	3	0	0	0	3	626			unk
