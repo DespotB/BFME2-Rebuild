@@ -1,4 +1,4 @@
-# measured_utc=2026-12-17 revision=4773099fc53fb3c6dd1249062ec1273944e1ec0b body_checked_against=9b7a66ae89 left_out_written=47
+# measured_utc=2026-12-17 revision=4773099fc53fb3c6dd1249062ec1273944e1ec0b body_checked_against=24df7c0d53 left_out_written=47
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -567,7 +567,7 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 1	owned:MISSING	0x0020FDDF	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldRegionManager.cpp	?CheckForBattles@LivingWorldRegionManager@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldLogic.cpp	none-found
 1	owned:MISSING	0x00215B14	src/Code/GameEngine/Source/Common/RTS/playeraitype.cpp	?rva00215B14@PlayerAITypeSet@@QAEXPAVINI@@@Z	src/Code/GameEngine/Source/Common/RTS/playeraitype.cpp	none-found
 1	owned:MISSING	0x0021BC53	src/Code/GameEngine/Source/GameLogic/Object/CreateAHero.cpp	?GetDefaultBlingId@CreateAHeroSubClass@CreateAHeroManager@@QBEHH@Z	src/Code/GameEngine/Source/GameLogic/Object/CreateAHero.cpp	none-found
-1	owned:MISSING	0x0021C3F7	src/Code/GameEngine/Source/GameLogic/Object/CreateAHero.cpp	??BBFME2WideConcatPair@@QAE?AVUnicodeString@@XZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptSaveLoad.cpp	unclear
+1	owned:MATCH	0x0021C3F7	src/Code/GameEngine/Source/GameLogic/Object/CreateAHero.cpp	??BBFME2WideConcatPair@@QAE?AVUnicodeString@@XZ	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptSaveLoad.cpp	unclear
 1	owned:MISSING	0x0021E50F	src/Code/GameEngine/Source/GameLogic/Object/CreateAHero.cpp	??1CreateAHeroSubClass@CreateAHeroManager@@QAE@XZ	src/Code/GameEngine/Source/GameLogic/Object/CreateAHero.cpp	none-found
 1	owned:MISSING	0x0021F47E	src/Code/GameEngine/Source/GameLogic/Object/CreateAHero.cpp	?LoadMyHeroList@CreateAHeroManager@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/CreateAHero.cpp	none-found
 1	owned:MISSING	0x002239FA	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?rva002239FA@AptPlayer@@QAEXABVAsciiString@@0@Z	src/Code/GameEngine/Source/GameClient/Gui/AptCallbackAdders.cpp	none-found

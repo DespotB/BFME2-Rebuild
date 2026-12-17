@@ -1,4 +1,4 @@
-# measured_utc=2026-12-17T13:58:19Z revision=9b7a66ae89 total_unmatched_tus=2236 top_unmatched_bytes=2454473 total_unmatched_bytes=3442817
+# measured_utc=2026-12-17T14:01:06Z revision=24df7c0d53 total_unmatched_tus=2236 top_unmatched_bytes=2454375 total_unmatched_bytes=3442719
 rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_bytes	has_zh_counterpart	category
 1	src/unk/O001BD670.cpp	99434	99434	0.0	122	11476	no	unk
 2	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	66361	89546	25.9	172	4605	yes	named
@@ -44,7 +44,7 @@ rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_byt
 42	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Shadow/W3DVolumetricShadow.cpp	13972	15412	9.3	14	4116	yes	named
 43	src/Code/GameEngine/Source/Common/GameEngine.cpp	13733	16532	16.9	47	8808	yes	named
 44	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpGameSetup.cpp	13522	25071	46.1	42	1723	no	named
-45	src/Code/GameEngine/Source/GameLogic/Object/CreateAHero.cpp	13435	18891	28.9	97	978	no	named
+45	src/Code/GameEngine/Source/GameLogic/Object/CreateAHero.cpp	13337	18891	29.4	96	978	no	named
 46	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DRoadBuffer.cpp	13334	31025	57.0	9	3139	yes	named
 47	src/unk/O00094C58.cpp	13244	14170	6.5	12	10940	no	unk
 48	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTerrainBackground.cpp	13083	15585	16.1	16	3083	yes	named
