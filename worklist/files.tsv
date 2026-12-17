@@ -1,4 +1,4 @@
-# measured_utc=2026-12-17T03:04:31Z revision=b042dc6223 finished_files=1006
+# measured_utc=2026-12-17T05:23:07Z revision=4d1dc96f7a finished_files=1006
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/Common/RTS/MpGameRules.cpp	2	1	160	3	real	0
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
@@ -1739,6 +1739,7 @@ src/unk/O004B2394.cpp	12	4	893	1	address-named	0
 src/unk/O000D0B63.cpp	10	4	1051	1	address-named	1
 src/unk/G0011C420.cpp	5	4	20	0	address-named	0
 src/unk/G0001CD60.cpp	4	4	26	0	address-named	0
+src/unk/G00306B85.cpp	5	4	26	0	address-named	0
 src/unk/G0053997D.cpp	4	4	26	0	address-named	0
 src/unk/G0031A9CE.cpp	4	4	30	0	address-named	0
 src/unk/G006DBB20.cpp	19	4	30	0	address-named	2
@@ -1829,7 +1830,6 @@ src/unk/O005381DC.cpp	12	5	484	1	address-named	0
 src/unk/O004CEAB7.cpp	8	5	850	1	address-named	0
 src/unk/O00481F82.cpp	12	5	960	1	address-named	0
 src/unk/O001007D5.cpp	6	5	3976	1	address-named	0
-src/unk/G00306B85.cpp	5	5	36	0	address-named	0
 src/unk/G00552C2C.cpp	5	5	42	0	address-named	0
 src/unk/O0028A670.cpp	10	5	45	0	address-named	0
 src/unk/G003F3F83.cpp	7	5	48	0	address-named	0
