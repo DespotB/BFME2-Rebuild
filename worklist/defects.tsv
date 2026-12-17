@@ -1,4 +1,4 @@
-# measured_utc=2026-12-17T07:10:24Z revision=3953e77b805aa21570e92c7dcf010b4aec1ff22a defect_tus=1137 defect_bytes=805895 wrong_reference=359 misnamed=219 partial=100 unproven_match=4197 unproven_unmeasured=0 forcers=historical(4773099fc53f)
+# measured_utc=2026-12-17T07:14:42Z revision=cd2a79be1d62ae4c5a7ec9f5ab4959695f916de9 defect_tus=1137 defect_bytes=805830 wrong_reference=359 misnamed=219 partial=100 unproven_match=4196 unproven_unmeasured=0 forcers=historical(4773099fc53f)
 rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match	unproven_match_bytes	partial_min_pct	forcer_holds	category
 1	src/Code/Libraries/Source/Apt/AptActionInterpreter.cpp	18886	58	0	0	0	58	18886			named
 2	src/nbench/Benchmark/nbench1.c	15297	42	0	0	0	42	15297			named
@@ -205,20 +205,20 @@ rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match
 203	src/Code/GameEngineDevice/Source/W3DDevice/GameLogic/W3DGhostObject.cpp	1043	9	0	0	1	8	931	66.7		named
 204	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptScoreScreen.cpp	1030	7	1	1	0	5	824			named
 205	src/Code/GameEngine/Source/GameNetwork/GameSpy/BuddyDefs.cpp	1028	6	1	0	0	5	792			named
-206	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMapPreview.cpp	1021	6	0	0	0	6	1021			named
-207	src/Code/Libraries/Source/subsystem/SubsystemInterface.cpp	1017	8	0	0	2	6	697	80.4		named
-208	src/Code/Libraries/Source/WWVegas/WWLib/ffactory.cpp	1016	3	0	0	1	2	359	63.7		named
-209	src/Code/GameEngine/Source/GameLogic/Object/Update/DockUpdate/DockUpdate.cpp	1006	4	0	0	0	4	1006			named
-210	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDChecklistUIImpl.cpp	1003	15	0	3	0	12	847			named
-211	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DBridgeBuffer.cpp	999	5	0	0	0	5	999			named
-212	src/Code/GameEngine/Source/GameLogic/AI/AISkirmishPlayer.cpp	994	4	0	0	0	4	994			named
-213	src/Code/GameEngine/Source/GameClient/Gui/ControlBar/ControlBarScheme.cpp	987	9	0	0	0	9	987			named
-214	src/Code/GameEngine/Source/GameLogic/Object/Update/DetachableRiderUpdate.cpp	987	3	2	1	0	0	0			named
-215	src/Code/GameEngine/Source/GameLogic/Object/Upgrade/ObjectCreationUpgrade.cpp	973	5	0	1	0	4	948			named
-216	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Menus/MapSelectMenu.cpp	973	3	0	0	0	3	973			named
-217	src/Code/GameEngine/Source/GameClient/Gui/ControlBar/ControlBarCommand.cpp	968	1	0	0	0	1	968			named
-218	src/Code/Libraries/Source/WWVegas/WW3D2/streak.cpp	966	4	0	0	0	4	966			named
-219	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldRegionManager.cpp	965	20	0	0	0	20	965			named
+206	src/Code/Libraries/Source/subsystem/SubsystemInterface.cpp	1017	8	0	0	2	6	697	80.4		named
+207	src/Code/Libraries/Source/WWVegas/WWLib/ffactory.cpp	1016	3	0	0	1	2	359	63.7		named
+208	src/Code/GameEngine/Source/GameLogic/Object/Update/DockUpdate/DockUpdate.cpp	1006	4	0	0	0	4	1006			named
+209	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDChecklistUIImpl.cpp	1003	15	0	3	0	12	847			named
+210	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DBridgeBuffer.cpp	999	5	0	0	0	5	999			named
+211	src/Code/GameEngine/Source/GameLogic/AI/AISkirmishPlayer.cpp	994	4	0	0	0	4	994			named
+212	src/Code/GameEngine/Source/GameClient/Gui/ControlBar/ControlBarScheme.cpp	987	9	0	0	0	9	987			named
+213	src/Code/GameEngine/Source/GameLogic/Object/Update/DetachableRiderUpdate.cpp	987	3	2	1	0	0	0			named
+214	src/Code/GameEngine/Source/GameLogic/Object/Upgrade/ObjectCreationUpgrade.cpp	973	5	0	1	0	4	948			named
+215	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Menus/MapSelectMenu.cpp	973	3	0	0	0	3	973			named
+216	src/Code/GameEngine/Source/GameClient/Gui/ControlBar/ControlBarCommand.cpp	968	1	0	0	0	1	968			named
+217	src/Code/Libraries/Source/WWVegas/WW3D2/streak.cpp	966	4	0	0	0	4	966			named
+218	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldRegionManager.cpp	965	20	0	0	0	20	965			named
+219	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMapPreview.cpp	956	5	0	0	0	5	956			named
 220	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpClans.cpp	953	5	0	0	0	5	953			named
 221	src/unk/O000A43BC.cpp	950	3	0	0	0	3	950			unk
 222	src/Code/GameEngine/Source/GameNetwork/LANAPIhandlers.cpp	948	2	0	0	0	2	948			named
