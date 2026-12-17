@@ -1,4 +1,4 @@
-# measured_utc=2026-12-17 revision=4773099fc53fb3c6dd1249062ec1273944e1ec0b body_checked_against=2e1af40ea8 left_out_written=45
+# measured_utc=2026-12-17 revision=4773099fc53fb3c6dd1249062ec1273944e1ec0b body_checked_against=11e94e6220 left_out_written=46
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -259,7 +259,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 2	owned:MISSING	0x0046D8AE	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp	?rva0046D8AE@HordeContain@@UAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/AODHordeContain.cpp	none-found
 2	owned:MISSING	0x0046DB6D	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp	?rva0046DB6D@HordeContain@@UAEXABVAsciiString@@PAVObjectFilter@@H@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/AODHordeContain.cpp	none-found
 2	owned:MISSING	0x0046DC92	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp	?rva0046DC92@HordeContain@@UAEXABVAsciiString@@PAVObjectFilter@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/AODHordeContain.cpp	none-found
-2	owned:MISSING	0x0046DF9A	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp	?rva0046DF9A@HordeContain@@UAE_NPAVCoord3D@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/AODHordeContain.cpp	none-found
 2	owned:MISSING	0x0046E253	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp	?rva0046E253@HordeContain@@UAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/AODHordeContain.cpp	none-found
 2	owned:MISSING	0x0046E7E3	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp	?rva0046E7E3@HordeContain@@UAEXPBVUpgradeTemplate@@_N@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/AODHordeContain.cpp	none-found
 2	owned:MISSING	0x0046E8EE	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp	?createPayload@HordeContain@@UAEXXZ	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/AODHordeContain.cpp	none-found
