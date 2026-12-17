@@ -1,4 +1,4 @@
-# measured_utc=2026-12-17T22:12:04Z revision=38e269cf297196d1f089361859b935a2365843f4 defect_tus=1137 defect_bytes=804479 wrong_reference=356 misnamed=217 partial=101 unproven_match=4194 unproven_unmeasured=0 forcers=historical(3152b04b8a96)
+# measured_utc=2026-12-17T22:26:40Z revision=c86f8e8e574b95f52ef0b34fdcf6f61128eb8d8a defect_tus=1137 defect_bytes=804489 wrong_reference=356 misnamed=217 partial=101 unproven_match=4195 unproven_unmeasured=0 forcers=historical(3152b04b8a96)
 rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match	unproven_match_bytes	partial_min_pct	forcer_holds	category
 1	src/Code/Libraries/Source/Apt/AptActionInterpreter.cpp	18886	58	0	0	0	58	18886			named
 2	src/nbench/Benchmark/nbench1.c	15297	42	0	0	0	42	15297			named
@@ -1108,27 +1108,27 @@ rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match
 1106	src/unk/O004B9201.cpp	17	1	0	0	0	1	17			unk
 1107	src/unk/O004BAC83.cpp	17	1	0	0	0	1	17			unk
 1108	src/unk/O005C1A8D.cpp	17	1	0	1	0	0	0			unk
-1109	src/unk/O001B55E0.cpp	16	2	0	0	0	2	16			unk
-1110	src/Code/GameEngine/Source/GameLogic/LargeGroupAudio/LargeGroupAudio.cpp	16	1	0	1	0	0	0			named
-1111	src/unk/G006DBB20.cpp	15	2	0	2	0	0	0			unk
-1112	src/Code/Libraries/Source/WWVegas/WWLib/thread.cpp	15	1	0	0	0	1	15			named
-1113	src/unk/O00104D97.cpp	13	1	0	1	0	0	0			unk
-1114	src/Code/GameEngine/Source/GameLogic/System/DelayedExperienceLevelGrantSystem.cpp	12	1	0	0	0	1	12			named
-1115	src/Code/GameEngineDevice/Source/MilesAudioDevice/MilesAudioCache.cpp	12	1	0	0	0	1	12			named
-1116	src/unk/O0008FC63.cpp	12	1	0	1	0	0	0			unk
-1117	src/unk/G001F34F6.cpp	11	1	0	0	0	1	11			unk
-1118	src/unk/G003B94CD.cpp	11	1	0	0	0	1	11			unk
-1119	src/Code/GameEngine/Source/GameLogic/AI/GroupOrders/MoveToGroupOrder.cpp	10	1	0	0	0	1	10			named
-1120	src/Code/Libraries/Source/WWVegas/WW3D2/fxshadergeometry.cpp	10	1	0	0	0	1	10			named
-1121	src/unk/G003B93BC.cpp	10	1	0	0	0	1	10			unk
-1122	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMessageBoxMovieClip.cpp	8	1	0	0	0	1	8			named
-1123	src/Code/GameEngine/Source/Common/Audio/GameAudio.cpp	7	1	0	0	0	1	7			named
-1124	src/Code/GameEngine/Source/GameLogic/Object/WeaponEffects/ProjectileNugget.cpp	7	1	0	1	0	0	0			named
-1125	src/unk/G0006577F.cpp	7	1	0	0	1	0	0	34.5		unk
-1126	src/unk/G000D1A9A.cpp	7	1	0	0	0	1	7			unk
-1127	src/Code/GameEngine/Source/GameClient/LivingWorld/LivingWorld.cpp	6	1	0	1	0	0	0			named
-1128	src/fesl/source/hubsingle.cpp	6	1	0	0	0	1	6			named
-1129	src/unk/G0006E153.cpp	6	1	0	0	0	1	6			unk
+1109	src/unk/G0006E153.cpp	16	2	0	0	0	2	16			unk
+1110	src/unk/O001B55E0.cpp	16	2	0	0	0	2	16			unk
+1111	src/Code/GameEngine/Source/GameLogic/LargeGroupAudio/LargeGroupAudio.cpp	16	1	0	1	0	0	0			named
+1112	src/unk/G006DBB20.cpp	15	2	0	2	0	0	0			unk
+1113	src/Code/Libraries/Source/WWVegas/WWLib/thread.cpp	15	1	0	0	0	1	15			named
+1114	src/unk/O00104D97.cpp	13	1	0	1	0	0	0			unk
+1115	src/Code/GameEngine/Source/GameLogic/System/DelayedExperienceLevelGrantSystem.cpp	12	1	0	0	0	1	12			named
+1116	src/Code/GameEngineDevice/Source/MilesAudioDevice/MilesAudioCache.cpp	12	1	0	0	0	1	12			named
+1117	src/unk/O0008FC63.cpp	12	1	0	1	0	0	0			unk
+1118	src/unk/G001F34F6.cpp	11	1	0	0	0	1	11			unk
+1119	src/unk/G003B94CD.cpp	11	1	0	0	0	1	11			unk
+1120	src/Code/GameEngine/Source/GameLogic/AI/GroupOrders/MoveToGroupOrder.cpp	10	1	0	0	0	1	10			named
+1121	src/Code/Libraries/Source/WWVegas/WW3D2/fxshadergeometry.cpp	10	1	0	0	0	1	10			named
+1122	src/unk/G003B93BC.cpp	10	1	0	0	0	1	10			unk
+1123	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMessageBoxMovieClip.cpp	8	1	0	0	0	1	8			named
+1124	src/Code/GameEngine/Source/Common/Audio/GameAudio.cpp	7	1	0	0	0	1	7			named
+1125	src/Code/GameEngine/Source/GameLogic/Object/WeaponEffects/ProjectileNugget.cpp	7	1	0	1	0	0	0			named
+1126	src/unk/G0006577F.cpp	7	1	0	0	1	0	0	34.5		unk
+1127	src/unk/G000D1A9A.cpp	7	1	0	0	0	1	7			unk
+1128	src/Code/GameEngine/Source/GameClient/LivingWorld/LivingWorld.cpp	6	1	0	1	0	0	0			named
+1129	src/fesl/source/hubsingle.cpp	6	1	0	0	0	1	6			named
 1130	src/unk/G001EF348.cpp	6	1	0	0	0	1	6			unk
 1131	src/unk/G0029A23E.cpp	6	1	0	0	0	1	6			unk
 1132	src/unk/G00376D10.cpp	6	1	0	0	0	1	6			unk
