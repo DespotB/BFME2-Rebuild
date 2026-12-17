@@ -1,4 +1,4 @@
-# measured_utc=2026-12-17T21:07:14Z revision=713a08a20a finished_files=1007
+# measured_utc=2026-12-17T21:08:32Z revision=7a804f2cf2 finished_files=1007
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/Common/RTS/MpGameRules.cpp	2	1	160	3	real	0
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
@@ -376,6 +376,7 @@ src/Code/GameEngine/Source/GameLogic/SkirmishAI/AIBaseBuilder/AIBase.cpp	10	10	2
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DBuffBuffer.cpp	20	10	5056	0	real	0
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/TargetlessTactics/AIStructureCreepTactic.cpp	16	11	3558	5	real	0
 src/Code/GameEngine/Source/GameLogic/ScriptEngine/VictoryConditions.cpp	22	11	2169	3	real	5
+src/Code/GameEngine/Source/Common/RTS/ScoreKeeper.cpp	66	11	2398	3	real	2
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMessenger.cpp	24	11	2929	3	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineStats.cpp	16	11	3552	3	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineShell.cpp	29	11	2627	2	real	0
@@ -392,7 +393,6 @@ src/Code/Libraries/Source/WWVegas/WW3D2/dxwrapper.cpp	134	12	10739	20	real	0
 src/Code/Libraries/Source/Apt/AptLoad.cpp	63	12	6214	6	real	0
 src/Code/GameEngine/Source/Common/RTS/UnitRevivalTracker.cpp	37	12	3235	4	real	0
 src/Code/Libraries/Source/WWVegas/WW3D2/dx8renderer.cpp	66	12	10168	4	real	0
-src/Code/GameEngine/Source/Common/RTS/ScoreKeeper.cpp	66	12	2940	3	real	3
 src/Code/Libraries/Source/WWVegas/WW3D2/meshgeometry.cpp	58	12	7677	3	real	0
 src/Code/GameEngine/Source/Common/Audio/AudioEventRTS.cpp	49	12	2353	2	real	3
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldBuildingTemplate.cpp	14	12	1528	1	real	0

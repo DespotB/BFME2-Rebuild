@@ -1,4 +1,4 @@
-# measured_utc=2026-12-17T21:07:14Z revision=713a08a20a85295681bc8a17a88113c6908a972c defect_tus=1137 defect_bytes=804479 wrong_reference=356 misnamed=217 partial=102 unproven_match=4193 unproven_unmeasured=0 forcers=historical(4773099fc53f)
+# measured_utc=2026-12-17T21:08:32Z revision=7a804f2cf2b6468f9815d9e8ef85e9d474cfb3c9 defect_tus=1137 defect_bytes=804479 wrong_reference=356 misnamed=217 partial=101 unproven_match=4194 unproven_unmeasured=0 forcers=historical(4773099fc53f)
 rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match	unproven_match_bytes	partial_min_pct	forcer_holds	category
 1	src/Code/Libraries/Source/Apt/AptActionInterpreter.cpp	18886	58	0	0	0	58	18886			named
 2	src/nbench/Benchmark/nbench1.c	15297	42	0	0	0	42	15297			named
@@ -73,7 +73,7 @@ rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match
 71	src/Code/GameEngine/Source/Common/RTS/Team.cpp	2505	25	0	1	0	24	2496			named
 72	src/fesl/source/blobservice.cpp	2500	12	0	0	0	12	2500			named
 73	src/Code/GameEngine/Source/GameClient/Gui/GameFont.cpp	2479	22	10	0	0	12	1732			named
-74	src/Code/GameEngine/Source/Common/RTS/ScoreKeeper.cpp	2385	17	1	0	2	14	1518	91.3		named
+74	src/Code/GameEngine/Source/Common/RTS/ScoreKeeper.cpp	2385	17	1	0	1	15	2060	94.9		named
 75	src/Code/GameEngine/Source/GameNetwork/LANAPICallbacks.cpp	2380	7	0	0	0	7	2380			named
 76	src/Code/GameEngine/Source/Common/RTS/Player.cpp	2379	38	0	5	0	33	2283			named
 77	src/Code/Libraries/Source/WWVegas/WW3D2/meshgeometry.cpp	2370	8	0	0	0	8	2370			named
