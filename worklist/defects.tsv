@@ -1,10 +1,10 @@
-# measured_utc=2026-12-17T05:39:20Z revision=ae06ca722f87f3c8585badbf0afdabd5ca13dc6c defect_tus=1140 defect_bytes=809262 wrong_reference=359 misnamed=219 partial=100 unproven_match=4222 unproven_unmeasured=0 forcers=historical(4773099fc53f)
+# measured_utc=2026-12-17T05:42:09Z revision=8d695ce8aab371c663ff0cd0fff620a9bfb43655 defect_tus=1140 defect_bytes=809673 wrong_reference=359 misnamed=219 partial=100 unproven_match=4223 unproven_unmeasured=0 forcers=historical(4773099fc53f)
 rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match	unproven_match_bytes	partial_min_pct	forcer_holds	category
 1	src/Code/Libraries/Source/Apt/AptActionInterpreter.cpp	18886	58	0	0	0	58	18886			named
 2	src/nbench/Benchmark/nbench1.c	15297	42	0	0	0	42	15297			named
 3	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp	13913	42	0	0	0	42	13913			named
 4	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp	10878	22	0	0	1	21	10622	84.9		named
-5	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	10227	47	0	0	0	47	10227			named
+5	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	10638	48	0	0	0	48	10638			named
 6	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp	9702	39	0	0	1	38	9360	75.1		named
 7	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptEngine.cpp	9657	50	0	0	0	50	9657			named
 8	src/Code/Libraries/Source/Apt/AptCharacter.cpp	9596	17	0	0	0	17	9596			named
