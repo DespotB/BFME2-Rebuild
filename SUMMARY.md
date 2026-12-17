@@ -1,14 +1,16 @@
-# Nightly build of main 2d6945d38f: **FAIL**
+# Nightly build of main 4773099fc5: **PARTIAL**
 
 The nightly job compiles every source file, substitutes each file whose functions all match the original into the original program's link, links that image, plays it and compares the game state with the original program's recording, frame by frame.
 
 | Stage | Result |
 | --- | --- |
-| Compile | failure: 3142 of 3142 files compiled, 963 match completely |
-| Linking | not measured this run |
-| Linking shown | 8,537 of 13,041 from the earlier run of 2026-12-15 (commit 21d0c95e40); the newest run did not measure it |
-| Hybrid link (public inputs) | not measured this run: expected 32 compile shards to link; found 31 |
+| Compile | success: 3242 of 3242 files compiled, 1006 match completely |
+| Linking | 8,580 of 13,094 names our written code refers to are provided (65.5%); 4,514 missing, 45 defined twice |
+| Static providers | 7,321 of 13,094 names have direct candidates with consistent metadata. 25 have conflicting definitions and 8 are ambiguous. 43 have multiple candidates. Actual linker selection remains untested here. |
+| Whole program | 20,725 of 41,563 functions of the original program are defined (49.9%) |
+| Hybrid link (public inputs) | image linked: 830 of 1006 matching files substituted (9289 functions), 0 unresolved, 0 duplicate names, 0 blocking size findings |
+| Emission forcers | 0 redundant candidates, 184 held, 1 dead in source (rebuilt-objects-only) |
+| One-definition census | 1 names defined differently in two files (7,187 files, 6,032 definitions) |
 | Link and play | not live yet: the private game image for this stage is not configured |
 
-Compile shards took 2.3 to 5.5 min; median batch of 8 files 10.5 to 24.8 s across machines.
-Wall time 19.8 min; runner minutes by stage {"compile": 139.8, "publish": 0.0, "hybrid_link": 0.2}.
+Wall time 44.3 min; runner minutes by stage {"compile": 189.8, "hybrid_link": 15.5}.

@@ -1,0 +1,25 @@
+{
+ "collisions": [
+  {
+   "definitions": 2,
+   "files": [
+    [
+     "include/Draft/Rva005D9CD5.h",
+     8,
+     "9c5cde0acf56f3e3dab592e77718d30ce1c6587af6a316f3e7309b9c92a2d8f2"
+    ],
+    [
+     "include/GameLogic/AISpellBookPower.h",
+     13,
+     "c70e80bb752976aac7096d8104a6ca9f8b119289b0407a010185c4d53cdc9f96"
+    ]
+   ],
+   "kind": "class",
+   "name": "Rva005EE816"
+  }
+ ],
+ "definitions": 6032,
+ "files": 7187,
+ "revision": "4773099fc53fb3c6dd1249062ec1273944e1ec0b",
+ "schema": "bfme2-odr-census/1"
+}

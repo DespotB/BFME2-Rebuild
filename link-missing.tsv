@@ -1,15 +1,15 @@
-# link census of 21d0c95e401303e48a6d9a21149b7c938f77027f on 2026-12-15 objects=3242 missing=4504
+# link census of 4773099fc53fb3c6dd1249062ec1273944e1ec0b on 2026-12-17 objects=3242 missing=4514
 symbol	referrers	first_referrer
 ??1ObjectModule@@UAE@XZ	154	src/Code/GameEngine/Source/GameLogic/Object/AISpecialPower/AISpecialPowerUpdate.cpp
-?allocate@?$allocator@D@_STL@@SAPADIPBX@Z	113	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DRopeDraw.cpp
+?allocate@?$allocator@D@_STL@@SAPADIPBX@Z	111	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DRopeDraw.cpp
 ?loadPostProcess@UpdateModule@@MAEXXZ	94	src/Code/GameEngine/Source/GameLogic/Object/AISpecialPower/AISpecialPowerUpdate.cpp
 ?getDrawable@Object@@QBEPAVDrawable@@XZ	86	src/Code/GameEngineDevice/Source/MilesAudioDevice/MilesAudioManager.cpp
 ??0INIException@@QAA@HPBDZZ	69	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DHordeModelDraw.cpp
 ??0INIException@@QAE@ABV0@@Z	69	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DHordeModelDraw.cpp
 ?FreelistPoolChunkAlloc@@YAPAXHH@Z	59	src/Code/GameEngine/Source/Common/RTS/Player.cpp
 ?FreelistPoolChunkFree@@YAXPAXH@Z	59	src/Code/GameEngine/Source/Common/RTS/Player.cpp
+?_M_increment@?$_Rb_global@_N@_STL@@SAPAU_Rb_tree_node_base@2@PAU32@@Z	53	src/Code/GameEngine/Source/Common/INI/INIMapCache.cpp
 ?_M_decrement@?$_Rb_global@_N@_STL@@SAPAU_Rb_tree_node_base@2@PAU32@@Z	52	src/Code/GameEngine/Source/Common/INI/INIMapCache.cpp
-?_M_increment@?$_Rb_global@_N@_STL@@SAPAU_Rb_tree_node_base@2@PAU32@@Z	52	src/Code/GameEngine/Source/Common/INI/INIMapCache.cpp
 ??1AudioEventRTS@@UAE@XZ	50	src/Code/GameEngine/Source/Common/Audio/AudioEventRTS.cpp
 ?ReleaseRef@AssetFactoryBase@@QAEXXZ	49	src/Code/GameEngineDevice/Source/W3DDevice/Common/System/W3DRadar.cpp
 ?_Rebalance@?$_Rb_global@_N@_STL@@SAXPAU_Rb_tree_node_base@2@AAPAU32@@Z	47	src/Code/GameEngine/Source/Common/INI/INIMapCache.cpp
@@ -35,14 +35,14 @@ symbol	referrers	first_referrer
 ?__stl_throw_length_error@_STL@@YAXPBD@Z	19	src/Code/GameEngine/Source/Common/System/XferSave.cpp
 ?key@StaticNameKey@@QBE?AW4NameKeyType@@XZ	18	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DRopeDraw.cpp
 ?Sin@@YAMM@Z	16	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DRopeDraw.cpp
+?_bfme_debugRecordCallsite@@YAXH@Z	16	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DTruckDraw.cpp
 __imp_?deallocate@?$__node_alloc@$00$0A@@_STL@@SAXPAXI@Z	16	src/Code/GameEngine/Source/Common/GameEngine.cpp
 ?Cos@@YAMM@Z	15	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DRopeDraw.cpp
 ?Update_Sub_Object_Transforms@RenderObjClass@@UAEXXZ	15	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DDynamicLight.cpp
-?_bfme_debugRecordCallsite@@YAXH@Z	15	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DTruckDraw.cpp
+?rva0023C6FD@GameLogic@@QAEDXZ	15	src/Code/GameEngine/Source/Common/RTS/Player.cpp
 ?Get_Bone_Transform@RenderObjClass@@UAE?AVMatrix3D@@H@Z	14	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DDynamicLight.cpp
 ?Get_Bone_Transform@RenderObjClass@@UAE?AVMatrix3D@@PBD@Z	14	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DDynamicLight.cpp
 ?TheTerrainRenderObject@@3PAVBaseHeightMapRenderObjClass@@A	14	src/Code/GameEngineDevice/Source/W3DDevice/Common/System/W3DRadar.cpp
-?rva0023C6FD@GameLogic@@QAEDXZ	14	src/Code/GameEngine/Source/Common/RTS/Player.cpp
 ??0PartitionFilterAcceptByKindOf@@QAE@ABV?$BitFlags@$0NK@@@0@Z	13	src/Code/GameEngine/Source/Common/System/BuildAssistant.cpp
 ?SetRampMeshOverload@DrawModule@@UAEXPBDH@Z	13	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DDebrisDraw.cpp
 ?TheBuildAssistant@@3PAVBuildAssistant@@A	13	src/Code/GameEngine/Source/Common/RTS/Player.cpp
@@ -116,6 +116,7 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ?_bfme_closeAptScreen@@YAXABVAsciiString@@@Z	9	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCampaignReview.cpp
 ?end@AITactic@@QAEX_N0@Z	9	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/AITactic.cpp
 ?exitObjectViaDoor@OpenContain@@UAEXPAVObject@@W4ExitDoorType@@@Z	9	src/Code/GameEngine/Source/GameLogic/Object/Contain/CaveContain.cpp
+?getID@Drawable@@QBE?AW4DrawableID@@XZ	9	src/Code/GameEngineDevice/Source/MilesAudioDevice/MilesAudioManager.cpp
 ?isLeftHUD@GameWindow@@UBE_NXZ	9	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCampaignMenu.cpp
 ?isPushButton@GameWindow@@UBE_NXZ	9	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCampaignMenu.cpp
 ?onRemoving@OpenContain@@UAEXPAVObject@@@Z	9	src/Code/GameEngine/Source/GameLogic/Object/Contain/CaveContain.cpp
@@ -127,18 +128,18 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ?winGetStyle@GameWindow@@QAEIXZ	9	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpGameRules.cpp
 ??1State@@UAE@XZ	8	src/Code/GameEngine/Source/Common/StateMachine.cpp
 ?Rva00524EF4AptCall@@YAHPAVAptPlayer@@HPBD1@Z	8	src/Code/GameEngine/Source/GameClient/Gui/InGame/AptLoadMovieFrame.cpp
+?clearGameData@GameLogic@@QAEX_N0@Z	8	src/Code/GameEngine/Source/Common/Recorder.cpp
 ?create@ObjectCreationList@@QAEXPAVObject@@PBVCoord3D@@1H@Z	8	src/Code/GameEngine/Source/GameLogic/Object/Behavior/BridgeBehavior.cpp
 ?dlink_next_TeamInstanceList@Team@@QBEPAV1@XZ	8	src/Code/GameEngine/Source/Common/RTS/Player.cpp
 ?findPositionAround@PartitionManager@@SA_NPBVCoord3D@@PBUFindPositionOptions@@PAV2@@Z	8	src/Code/GameEngine/Source/GameLogic/Object/Collide/CrateCollide/UnitCrateCollide.cpp
-?getID@Drawable@@QBE?AW4DrawableID@@XZ	8	src/Code/GameEngineDevice/Source/MilesAudioDevice/MilesAudioManager.cpp
 ?rva0028DCC4@Object@@QAEXXZ	8	src/Code/GameEngine/Source/GameLogic/Object/Contain/CaveContain.cpp
 ?rva00524306@AptCallbackAdders@@QAEXABV?$StringBase@D@@@Z	8	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDArmyUnitIconMovieClip.cpp
 ?setPlayerIndex@AudioEventRTS@@QAEXH@Z	8	src/Code/GameEngine/Source/Common/RTS/Player.cpp
 ?tooltip@GameWindow@@UAEHPAVWinInstanceData@@I@Z	8	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCampaignMenu.cpp
 ?writeReal@DataChunkOutput@@QAEXM@Z	8	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp
 ?Rva005FB5E6AptCall@@YAHPAVAptPlayer@@HPBD11@Z	7	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDArmyDetailsMovieClip.cpp
+?TheLivingWorldManager@@3PAVLivingWorldManager@@A	7	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DDisplay.cpp
 ?affectedByUpgrade@Object@@QBE_NPBVUpgradeTemplate@@@Z	7	src/Code/GameEngine/Source/GameClient/Gui/ControlBar/CommandButton.cpp
-?clearGameData@GameLogic@@QAEX_N0@Z	7	src/Code/GameEngine/Source/Common/Recorder.cpp
 ?g_00E01EA8@@3EA	7	src/Code/GameEngine/Source/Common/INI/INIWater.cpp
 ?g_bfmeCritterDesyncLog@@3_NA	7	src/Code/GameEngine/Source/GameLogic/AI/AIDock.cpp
 ?getAsciiString@Dict@@QBE?AVAsciiString@@HPA_N@Z	7	src/Code/GameEngine/Source/Common/MapObject.cpp
@@ -154,7 +155,6 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ?Get@TextureAsset@@SA?AV1@PBDHH@Z	6	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DProjectileStreamDraw.cpp
 ?Lookup@AptNativeHash@@QBEPAVAptValue@@QBVEAStringC@@@Z	6	src/Code/Libraries/Source/Apt/AptActionInterpreter.cpp
 ?MessageBoxOk@@YAXVUnicodeString@@0P6AXXZ@Z	6	src/Code/GameEngine/Source/Common/System/SaveGame/GameState.cpp
-?TheLivingWorldManager@@3PAVLivingWorldManager@@A	6	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DDisplay.cpp
 ?_PresetAdditiveSpriteShader@ShaderClass@@2V1@A	6	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DProjectileStreamDraw.cpp
 ?begin@AIPlayerObjectList@@QBEPBQAW4ObjectID@@XZ	6	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/TargetlessTactics/AIFarmKillSquad.cpp
 ?createPayloadMember@TransportContain@@UAEPAVObject@@PBVThingTemplate@@PAVPayloadContainView@@PAV2@PBDH@Z	6	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/AODHordeContain.cpp
@@ -191,6 +191,7 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ?GetAssetList@ThingTemplate@@QAEXHH@Z	5	src/Code/GameEngine/Source/GameClient/FXList.cpp
 ?GetSnapshotName@GameSlot@@UBEPBDXZ	5	src/Code/GameEngine/Source/GameNetwork/GameInfo.cpp
 ?Rva00527925Fire@@YAHPAVAptPlayer@@HPBD1PBM@Z	5	src/Code/GameEngine/Source/GameClient/Gui/InGame/InGameHelpBoxMovieClip.cpp
+?TheLinearCampaignManager@@3PAVLinearCampaignManager@@A	5	src/Code/GameEngine/Source/Common/System/SaveGame/GameState.cpp
 ?_PresetOpaqueShader@ShaderClass@@2V1@A	5	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DShader/W3DScreenBWZoomFilter.cpp
 ?aiAttackMoveToPosition@AICommandInterface@@QAEXPBVCoord3D@@HW4CommandSourceType@@@Z	5	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp
 ?aiMoveToObject@AICommandInterface@@QAEXPAVObject@@W4CommandSourceType@@@Z	5	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
@@ -213,6 +214,7 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ??0GameSlot@@QAE@ABV0@@Z	4	src/Code/GameEngine/Source/GameNetwork/GameInfo.cpp
 ??0HordeGarrisonContain@@QAE@PAVThing@@PBVModuleData@@@Z	4	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/ProductionQueueHordeContain.cpp
 ??0HordeGarrisonContainModuleData@@QAE@XZ	4	src/Code/GameEngine/Source/Common/Thing/ModuleFactory.cpp
+??0IPEnumeration@@QAE@XZ	4	src/Code/GameEngine/Source/Common/CRCDebug.cpp
 ??0ModelConditionFlags@@QAE@W4InitType@0@II@Z	4	src/Code/GameEngine/Source/GameLogic/Object/Behavior/RebuildHoleBehavior.cpp
 ??0OpenContain@@QAE@PAVThing@@PBVModuleData@@@Z	4	src/Code/GameEngine/Source/GameLogic/Object/Contain/CaveContain.cpp
 ??0Rva002390CB@@QAE@XZ	4	src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/SpecialPowerModule.cpp
@@ -233,6 +235,7 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ?DoXfer@ObjectFilter@@QAEXPAVXfer@@@Z	4	src/Code/GameEngine/Source/GameLogic/Map/TerrainLogic.cpp
 ?GSMessageBoxOk@@YAXVUnicodeString@@0P6AXXZ@Z	4	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineCustomMatch.cpp
 ?GetNumValues@AptValueVector@@QBEHXZ	4	src/Code/Libraries/Source/Apt/Apt.cpp
+?HideControlBar@@YAX_N@Z	4	src/Code/GameEngine/Source/Common/System/SaveGame/GameState.cpp
 ?IsLoaded@AssetFactoryBase@@UAE_NXZ	4	src/Code/Libraries/Source/WWVegas/WW3D2/fxshaderasset.cpp
 ?LoadPostProcess@EmissionVolumeInfo@FXParticleSystem@@UAEXXZ	4	src/unk/G003A664A.cpp
 ?Pixel_Shader_Constants@DXWrapper@@1PAVVector4@@A	4	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DShaderManager.cpp
@@ -243,7 +246,6 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ?Rva0043DB23@@YAHPAVAptPlayer@@PAXPBD@Z	4	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpClans.cpp
 ?Rva00516E92Enable@@YAXXZ	4	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineLogin.cpp
 ?TheExperienceLevelStore@@3PAVExperienceLevelStore@@A	4	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp
-?TheLinearCampaignManager@@3PAVLinearCampaignManager@@A	4	src/Code/GameEngine/Source/Common/System/SaveGame/GameState.cpp
 ?TheMapObjectListPtr@MapObject@@2PAPAV1@A	4	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DBridgeBuffer.cpp
 ?Vertex_Shader_Constants@DXWrapper@@1PAVVector4@@A	4	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DShaderManager.cpp
 ?beginSlowDeath@SlowDeathBehavior@@UAEXPBVDamageInfo@@@Z	4	src/Code/GameEngine/Source/GameLogic/Object/Behavior/ShipSlowDeathBehavior.cpp
@@ -262,14 +264,12 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ?onDie@SlowDeathBehavior@@UAEXPBVDamageInfo@@@Z	4	src/Code/GameEngine/Source/GameLogic/Object/Behavior/ShipSlowDeathBehavior.cpp
 ?onEnter@AIInternalMoveToState@@UAE?AW4StateReturnType@@XZ	4	src/Code/GameEngine/Source/GameLogic/AI/AIDock.cpp
 ?parseScience@INI@@SAXPAV1@PAX1PBX@Z	4	src/Code/GameEngine/Source/GameLogic/AI/ai.cpp
-?rva0004D664@W3DDisplay@@QAEXMMMMMH@Z	4	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DView.cpp
 ?rva0023D0C2@GameLogic@@QAEXPAVObject@@H@Z	4	src/Code/GameEngine/Source/GameLogic/Object/Update/ProductionUpdate.cpp
 ?rva00275DCE@Drawable@@QAEXHMMM@Z	4	src/Code/GameEngine/Source/GameLogic/Object/Body/SymbioticStructureBody.cpp
 ?rva0027675F@Drawable@@QAE?AVRva002390CB@@H@Z	4	src/Code/GameEngine/Source/GameClient/Drawable.cpp
 ?rva0028CFB2@Object@@QAEXABVModelConditionFlags@@0@Z	4	src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp
 ?rva00297000@Object@@QAEXPBVCommandButton@@PAV1@HH@Z	4	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp
 ?rva002C6ACB@SkirmishAI@@QAEPAVPlayer@@XZ	4	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/OffensiveTactics/AISiegeGatesTactic.cpp
-?rva0039B315@ExperienceTracker@@QAEXM_N000@Z	4	src/Code/GameEngine/Source/GameLogic/Object/ExperienceTracker.cpp
 ?set@ModelConditionFlags@@QAEXHH@Z	4	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DScriptedModelDraw.cpp
 ?slot8@GameInfo@@UBEHXZ	4	src/Code/GameEngine/Source/Common/GameEngine.cpp
 ?slot9@GameInfo@@UBEHXZ	4	src/Code/GameEngine/Source/Common/GameEngine.cpp
@@ -285,7 +285,6 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ??0DynamicIBAccessClass@@QAE@GG@Z	3	src/Code/Libraries/Source/WWVegas/WW3D2/boxrobj.cpp
 ??0HordeContain@@QAE@PAVThing@@PBVModuleData@@@Z	3	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/AODHordeContain.cpp
 ??0HordeMeleeBase@@QAE@PAVHordeContain@@@Z	3	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeMeleeAmoeba.cpp
-??0IPEnumeration@@QAE@XZ	3	src/Code/GameEngine/Source/Common/CRCDebug.cpp
 ??0InGameSimpleHelp@@QAE@ABVUnicodeString@@0@Z	3	src/unk/G005E16B9.cpp
 ??0MapMetaData@@QAE@ABV0@@Z	3	src/Code/GameEngine/Source/Common/INI/INIMapCache.cpp
 ??0PartitionFilterStatus@@QAE@ABVObjectStatusMask@@0@Z	3	src/Code/GameEngine/Source/GameLogic/Object/Behavior/ReplenishUnitsBehavior.cpp
@@ -303,6 +302,7 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ?Add_Prototype@@YAXPAVAssetFactoryBase@@@Z	3	src/unk/G001809EA.cpp
 ?Allocate_Object_Memory@?$ObjectPoolClass@VPathNode@@$0IA@@@QAEPAVPathNode@@XZ	3	src/Code/GameEngine/Source/GameLogic/AI/AIPathfind.cpp
 ?Allocator@?$AutoPoolClass@VPathNode@@$0IA@@@0V?$ObjectPoolClass@VPathNode@@$0IA@@@A	3	src/Code/GameEngine/Source/GameLogic/AI/AIPathfind.cpp
+?ApplicationHWnd@@3PAUHWND__@@A	3	src/Code/GameEngineDevice/Source/Win32Device/Common/Win32GameEngine.cpp
 ?ControlBarInventoryEntries@@3PAUControlBarInventoryEntry@@A	3	src/Code/GameEngine/Source/GameClient/Gui/ControlBar/ControlBarCommand.cpp
 ?Delete@AssetFactoryBase@@UAEXXZ	3	src/Code/Libraries/Source/WWVegas/WW3D2/fxshaderasset.cpp
 ?FindFinalLevelByKey@ExperienceLevelStore@@QAEPBVExperienceLevel@@W4NameKeyType@@@Z	3	src/Code/GameEngine/Source/GameLogic/Object/ExperienceTracker.cpp
@@ -315,7 +315,6 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ?GetSnapshotName@Squad@@MBEPBDXZ	3	src/Code/GameEngine/Source/Common/RTS/Player.cpp
 ?GetText@EAStringC@@QBEPBDXZ	3	src/Code/Libraries/Source/Apt/AptArray.cpp
 ?Get_Obj_Space_Bounding_Box@RenderObjClass@@UBEXAAVAABoxClass@@@Z	3	src/Code/Libraries/Source/WWVegas/WW3D2/boxrobj.cpp
-?HideControlBar@@YAX_N@Z	3	src/Code/GameEngine/Source/Common/System/SaveGame/GameState.cpp
 ?InitGadgets@AptMpGameSetup@@QAEXXZ	3	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp
 ?IsCurrentlyRenderingShadowMap@WW3D@@0_NA	3	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DScene.cpp
 ?LODTextureReduction@@3HA	3	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DScene.cpp
@@ -338,6 +337,7 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ?TheWeatherSetting@@3V?$OVERRIDE@VWeatherSetting@@@@A	3	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DScene.cpp
 ?TheWorldDict@@3VDict@@A	3	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DRopeDraw.cpp
 ?UnloadNow@AssetFactoryBase@@UAEXXZ	3	src/Code/Libraries/Source/WWVegas/WW3D2/fxshaderasset.cpp
+?ZValue@Render2DClass@@2MA	3	src/Code/Libraries/Source/WWVegas/WW3D2/render2d.cpp
 ?_FastSinTable@@3PAMA	3	src/Code/Libraries/Source/WWVegas/WW3D2/mapper.cpp
 ?adjustModelConditionForWeaponStatus@Object@@QAEXXZ	3	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
 ?aiAttackFollowWaypointPath@AICommandInterface@@QAEXPBVWaypoint@@HW4CommandSourceType@@@Z	3	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp
@@ -361,6 +361,7 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ?getCommandAvailability@ControlBar@@QBE?AW4CommandAvailability@@PBVCommandButton@@PAVGameWindow@@PAVObject@@PAM_N@Z	3	src/Code/GameEngine/Source/GameClient/Gui/ControlBar/ControlBar.cpp
 ?getCommandID@NetAckStage2CommandMsg@@QBEGXZ	3	src/Code/GameEngine/Source/GameNetwork/ConnectionManager.cpp
 ?getOriginalPlayerID@NetAckStage2CommandMsg@@QBEEXZ	3	src/Code/GameEngine/Source/GameNetwork/ConnectionManager.cpp
+?getTemplateName@BuildListInfo@@QBE?AVAsciiString@@XZ	3	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp
 ?initiateIntentToDoSpecialPower@SpecialPowerUpdateModule@@UAEXPBVSpecialPowerTemplate@@PBVObject@@PBVCoord3D@@IPBVWaypoint@@@Z	3	src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/SiegeDeploySpecialPower.cpp
 ?internalChangeHealth@RespawnBody@@UAEXMPAVDamageInfo@@@Z	3	src/unk/O004C1315.cpp
 ?isPlayerObserver@Player@@QBE_NXZ	3	src/Code/GameEngine/Source/Common/RTS/PlayerList.cpp
@@ -374,9 +375,8 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ?orMask@UpgradeMaskType@@QAEXABU1@@Z	3	src/Code/GameEngine/Source/GameLogic/Object/Upgrade/ObjectCreationUpgrade.cpp
 ?placeObjectNCXForm@AptDisplayList@@QAEPAVAptCIH@@PAV2@HPAUAptCharacter@@PAVEAStringC@@0HHPBIPBMPAXMPAVAptValue@@@Z	3	src/Code/Libraries/Source/Apt/AptCIH.cpp
 ?reset@?$OwnedLockPtr@VLockClass@MutexClass@@@@QAEXPAVLockClass@MutexClass@@@Z	3	src/Code/GameEngine/Source/GameNetwork/GameSpy/Thread/BuddyThread.cpp
-?rva00085124@GameLogic@@QAE_NXZ	3	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DStatusCircle.cpp
 ?rva001E2EF1@FXList@@QBE_NXZ	3	src/Code/GameEngine/Source/GameClient/FXList.cpp
-?rva0020424FF@ScriptEngine@@QAE_NXZ	3	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DTankDraw.cpp
+?rva0021427A@LivingWorldManager@@QAEXXZ	3	src/Code/GameEngine/Source/GameClient/LivingWorld/LivingWorld.cpp
 ?rva0021A428@CreateAHeroManager@@QAEXABVCreateAHeroData@@@Z	3	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCreateAHeroManager.cpp
 ?rva00274CD8@Drawable@@QAE?AVDrawableAudioEvent@@ABVAsciiString@@@Z	3	src/Code/GameEngine/Source/GameLogic/AI/TurretAI.cpp
 ?rva0027F108@TerrainLogic@@QAEHPAXMHH@Z	3	src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/GrabPassengerSpecialPower.cpp
@@ -478,7 +478,6 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ?AllocateRawBytes@@YAPAXIPBX@Z	2	src/Code/GameEngine/Source/GameLogic/Object/Update/AutoPickUpUpdate.cpp
 ?Append@EAStringC@@QAEAAV1@ABV1@@Z	2	src/Code/Libraries/Source/Apt/AptActionInterpreter.cpp
 ?Append@EAStringC@@QAEAAV1@PBD@Z	2	src/Code/Libraries/Source/Apt/AptActionInterpreter.cpp
-?ApplicationHWnd@@3PAUHWND__@@A	2	src/Code/GameEngineDevice/Source/Win32Device/Common/Win32GameEngine.cpp
 ?ApplyPowerToObject@UntamedAllegianceSpecialPower@@UAEXPAVObject@@HPBV?$BitFlags@$0L@@@@Z	2	src/unk/G004C7AEB.cpp
 ?AptInvokeLevelMethod@@YAXPAVAptPlayer@@HPBD1@Z	2	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUD.cpp
 ?BFME2PreferLocalFiles@@3_NA	2	src/Code/Libraries/Source/file/FileSystem.cpp
@@ -490,6 +489,7 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ?Change@AptMessageBox@@SAXHABVUnicodeString@@0@Z	2	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp
 ?ClassifyBridgeCells@PathfindLayer@@QAEXXZ	2	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_classify.cpp
 ?Clear@AssetHandle@@QAEXXZ	2	src/Code/Libraries/Source/WWVegas/WW3D2/renderasset.cpp
+?Clear@FeslMessage@@QAEXXZ	2	src/fesl/source/blobservice.cpp
 ?ColorConvert@Render2DClass@@2P6AKK@ZA	2	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DDisplayString.cpp
 ?CreateFrameStack@AptScriptFunctionBase@@QAEXXZ	2	src/Code/Libraries/Source/Apt/AptActionInterpreter.cpp
 ?Create_Render_Obj@@YAPAVRenderObjClass@@PBDMABURenderObjRecolor@@@Z	2	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DMouse.cpp
@@ -505,6 +505,7 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ?GadgetListBoxMultiInput@@YA?AW4WindowMsgHandledType@@PAVGameWindow@@III@Z	2	src/Code/GameEngine/Source/GameClient/Gui/Gadget/GadgetListBox.cpp
 ?GetAnim@AnimationAsset@@SAPAVHAnimClass@@PBD@Z	2	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DMouse.cpp
 ?GetCurrentStrategicScenario@AptMapPreview@@QAEHXZ	2	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMapPreview.cpp
+?GetFeslLog@@YAPAVFeslLog@@XZ	2	src/fesl/source/blobservice.cpp
 ?GetSnapshotName@EmissionVelocityInfo@FXParticleSystem@@UAEPBDXZ	2	src/unk/G001F34F6.cpp
 ?GetSnapshotName@SpecialAbilityUpdate@@MBEPBDXZ	2	src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp
 ?GetUsableSize@GeneralAllocator@Allocator@EA@@QAEIPBX@Z	2	src/Code/GameEngine/Source/Common/System/GameMemory.cpp
@@ -528,6 +529,7 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ?Reset@Render2DClass@@QAEXXZ	2	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DDisplay.cpp
 ?Reset_Device@DXWrapper@@SA_N_N@Z	2	src/Code/Libraries/Source/WWVegas/WW3D2/dxwrapper.cpp
 ?Rva00030830GameFree@@YAXPAH@Z	2	src/Code/GameEngine/Source/GameLogic/Object/Weapon.cpp
+?Rva000B9468Parse@@YAXPAVINI@@PAX1PBX@Z	2	src/Code/GameEngine/Source/GameLogic/Object/Upgrade/ModelConditionUpgrade.cpp
 ?Rva0010E87A_SetOpacity@@YA_NPAVRenderObjClass@@M@Z	2	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTreeBuffer.cpp
 ?Rva002C8C06Parse@@YAXPAVINI@@PAX1PBX@Z	2	src/Code/GameEngine/Source/GameLogic/Object/Update/StealthUpdate.cpp
 ?Rva002DBFAD@@YA?AVUnicodeString@@USYSTEMTIME@@@Z	2	src/Code/GameEngine/Source/Common/UserPreferences.cpp
@@ -550,6 +552,7 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ?Rva005B23D7@@YAXPBVCommandButton@@ABVAsciiString@@1@Z	2	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCreateAHero.cpp
 ?Rva005F8EDAAptCall@@YAHPAVAptPlayer@@HPBD11PAPBD@Z	2	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDArmyUnitSwapperMovieClip.cpp
 ?SetGoal@PathfinderPosGoalManager@@QAEXHMH@Z	2	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp
+?SetString@FeslMessage@@QAEXPBD0@Z	2	src/fesl/source/blobservice.cpp
 ?Set_Texture@SegmentedLineClass@@QAEXPAVTextureClass@@@Z	2	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DProjectileStreamDraw.cpp
 ?ShowControlBar@@YAX_N@Z	2	src/Code/GameEngine/Source/Common/RTS/PlayerList.cpp
 ?SkipBadBlock@Xfer@@UAEXAAVSnapshot@@I@Z	2	src/Code/GameEngine/Source/Common/System/XferSave.cpp
@@ -577,7 +580,6 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ?TheWaterRenderObj@@3PAVWaterRenderObjClass@@A	2	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DGameClient.cpp
 ?TheWaterTransparency@@3V?$OVERRIDE@VWaterTransparencySetting@@@@A	2	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Water/W3DWater.cpp
 ?Unregister_FX_Shader_Parameter_Source@@YAXPBD@Z	2	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DVegetationBufferBase.cpp
-?ZValue@Render2DClass@@2MA	2	src/Code/Libraries/Source/WWVegas/WW3D2/render2d.cpp
 ?_Get_Current_Thread_ID@ThreadClass@@SAIXZ	2	src/Code/GameEngine/Source/Common/System/WatchdogThread.cpp
 ?_Invalidate_Textures@WW3D@@SAXXZ	2	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DDisplay.cpp
 ?_PresetAlphaShader@ShaderClass@@2V1@A	2	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp
@@ -617,6 +619,7 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ?damageTeamMembers@Team@@QAE_NM@Z	2	src/Code/GameEngine/Source/Common/RTS/Team.cpp
 ?dissolveComboHordeIfNeeded@HordeContain@@UAE_NXZ	2	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/AODHordeContain.cpp
 ?doDrawModule@W3DScriptedModelDraw@@UAEXPBVMatrix3D@@@Z	2	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DTankDraw.cpp
+?doPartialUpdate@W3DTerrainBackground@@QAEXABUIRegion2D@@PAVWorldHeightMap@@_N2@Z	2	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/FlatHeightMap.cpp
 ?doShroudReveal@PartitionManager@@QAEXPBVCoord2D@@MH@Z	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp
 ?doShroudRevealRegion@PartitionManager@@QAEXPBURegion2D@@HI@Z	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp
 ?dumpToCSV@ThingFactory@@UAE_NPBD@Z	2	src/Code/GameEngineDevice/Source/W3DDevice/Common/Thing/W3DThingFactory.cpp
@@ -629,7 +632,6 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ?g_009C0758@@3HA	2	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineCustomMatch.cpp
 ?g_009C075C@@3HA	2	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineCustomMatch.cpp
 ?g_Va00A04450@@3PAVAptPlayerStatus@@A	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp
-?g_Va00A04908@@3HA	2	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOptions.cpp
 ?g_Va00DBD0F4@@3PAURva002E373CHolder@@A	2	src/Code/GameEngine/Source/GameLogic/Map/PolygonTrigger.cpp
 ?g_Va00E046BC@@3HA	2	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMessenger.cpp
 ?g_Va00E048DC@@3HA	2	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMainMenu.cpp
@@ -656,6 +658,7 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ?getFileLength@NetFileCommandMsg@@QAEIXZ	2	src/Code/GameEngine/Source/GameNetwork/ConnectionManager.cpp
 ?getFirst@NetGameSpyStatsAuthKeyCommandMsg@@QBE?AVAsciiString@@XZ	2	src/Code/GameEngine/Source/GameNetwork/ConnectionManager.cpp
 ?getHelp@InGameHelpBox@@QAEPAVInGameSimpleHelp@@XZ	2	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDStatsDisplayImpl.cpp
+?getIPstring@EnumeratedIP@@QBE?AVAsciiString@@XZ	2	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOptions.cpp
 ?getIgnoredObstacleID@AIUpdateInterface@@QBE?AW4ObjectID@@XZ	2	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
 ?getLeaveFrame@NetInformPlayerLeaveFrameCommandMsg@@QAEIXZ	2	src/Code/GameEngine/Source/GameNetwork/ConnectionManager.cpp
 ?getLeavingPlayerID@NetInformPlayerLeaveFrameCommandMsg@@QAEHXZ	2	src/Code/GameEngine/Source/GameNetwork/ConnectionManager.cpp
@@ -672,7 +675,6 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ?getShroudedStatus@PartitionData@@QAE?AW4ObjectShroudStatus@@H@Z	2	src/Code/GameEngineDevice/Source/W3DDevice/GameLogic/W3DGhostObject.cpp
 ?getSingleBitFromName@?$BitFlags@$0BDA@@@SAHPBD@Z	2	src/Code/GameEngine/Source/GameLogic/Object/Upgrade/ModelConditionUpgrade.cpp
 ?getSlot@NetDisconnectVoteCommandMsg@@QAEEXZ	2	src/Code/GameEngine/Source/GameNetwork/DisconnectManager.cpp
-?getTemplateName@BuildListInfo@@QBE?AVAsciiString@@XZ	2	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp
 ?getText@NetDisconnectChatCommandMsg@@QBE?AVUnicodeString@@XZ	2	src/Code/GameEngine/Source/GameNetwork/ConnectionManager.cpp
 ?getVoteFrame@NetDisconnectVoteCommandMsg@@QAEIXZ	2	src/Code/GameEngine/Source/GameNetwork/DisconnectManager.cpp
 ?getWatchedObjectID@SlaveWatcherBehavior@@QBE?AW4ObjectID@@XZ	2	src/Code/GameEngine/Source/GameLogic/Object/Upgrade/ObjectCreationUpgrade.cpp
@@ -750,14 +752,13 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ?returnToFormation@HordeContain@@UAEX_N@Z	2	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/AODHordeContain.cpp
 ?rva001E11F8@FXList@@QBEXAAVAssetList@@H@Z	2	src/Code/GameEngine/Source/GameLogic/Object/Update/StructureCollapseUpdate.cpp
 ?rva002034E9@GameLogic@@QBE_NXZ	2	src/Code/GameEngine/Source/Common/RTS/Player.cpp
-?rva0021427A@LivingWorldManager@@QAEXXZ	2	src/Code/GameEngine/Source/GameNetwork/GameSpy/StagingRoomGameInfo.cpp
 ?rva002197A6@CreateAHeroManager@@QAEPAVCreateAHeroData@@H@Z	2	src/Code/GameEngine/Source/Common/Thing/ThingTemplate.cpp
 ?rva002239E2@AptPlayer@@QAEXABVAsciiString@@PBVImage@@@Z	2	src/Code/GameEngine/Source/GameClient/Gui/AptCallbackAdders.cpp
 ?rva0028CDB6@Object@@QAEXXZ	2	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
-?rva0028DA28@Object@@QAEXXZ	2	src/Code/GameEngine/Source/GameLogic/Object/Body/ActiveBody.cpp
 ?rva0028EBDA@Object@@QAEX_N@Z	2	src/Code/GameEngine/Source/GameLogic/Object/Update/FlammableUpdate.cpp
 ?rva0028F326@Object@@QAEEIM@Z	2	src/Code/GameEngine/Source/GameLogic/Object/Update/StealthUpdate.cpp
 ?rva00293003@Object@@QAEXPBVUpgradeTemplate@@@Z	2	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp
+?rva00294C1A@Object@@QAEXPAV1@_NM@Z	2	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp
 ?rva00295F05@Object@@QAEX_N@Z	2	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeMeleeHoldGround.cpp
 ?rva002972B1@Object@@QAEMM@Z	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp
 ?rva00298893@Object@@QAE_NXZ	2	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
@@ -781,10 +782,7 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ?rva0043FA68@AptMpGameSetup@@QAEXPAVGameInfo@@@Z	2	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp
 ?rva0044303D@AptMpGameSetup@@QAEXXZ	2	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp
 ?rva0044D774@GameModePreferences@@QAE_NPAVGameSlot@@@Z	2	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp
-?rva0044D836@GameModePreferences@@QAEHXZ	2	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp
-?rva0044D88C@GameModePreferences@@QAEHXZ	2	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp
 ?rva0044D986@GameModePreferences@@QAE?AVAsciiString@@XZ	2	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp
-?rva0044DDFB@GameModePreferences@@QAEXPAH@Z	2	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp
 ?rva0045537F@FoundationAIUpdate@@UAEXXZ	2	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/FoundationAIUpdate.cpp
 ?rva0046094C@DynamicPortalBehaviour@@QAEXXZ	2	src/Code/GameEngine/Source/GameLogic/Object/Behavior/DynamicPortalBehaviour.cpp
 ?rva00468B5B@HordeContain@@UAEMM@Z	2	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/AODHordeContain.cpp
@@ -837,13 +835,13 @@ __imp_?allocate@?$__node_alloc@$00$0A@@_STL@@SAPAXI@Z	12	src/Code/GameEngine/Sou
 ?s_bitNameList@?$BitFlags@$0M@@@2PAPBDA	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/Scripts.cpp
 ?s_bitNameList@?$BitFlags@$0P@@@2PAPBDA	2	src/Code/GameEngine/Source/GameLogic/System/GlobalWeatherSystem.cpp
 ?s_instance@AptLanLobby@@0PAV1@A	2	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp
+?s_instance@AptOptions@@2PAV1@A	2	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOptions.cpp
 ?selectTeamToReinforce@AIPlayer@@MAE_NH@Z	2	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp
 ?set@Rva003FF0E7DwordSlot@@QAEXH@Z	2	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpGameSetup.cpp
 ?set@Rva00504EADCurve@@QAE_NMMMM@Z	2	src/unk/G004ACBF8.cpp
 ?setDisconnectFrame@NetDisconnectFrameCommandMsg@@QAEXI@Z	2	src/Code/GameEngine/Source/GameNetwork/ConnectionManager.cpp
 ?setDragSelecting@SelectionTranslator@@QAEXXZ	2	src/Code/GameEngine/Source/GameClient/Gui/GameWindow.cpp
 ?setFileID@NetFileProgressCommandMsg@@QAEXG@Z	2	src/Code/GameEngine/Source/GameNetwork/ConnectionManager.cpp
-?setFiringConditionForCurrentWeapon@Object@@QAEXXZ	2	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
 ?setFirst@NetRequestPlayerLeaveCommandMsg@@QAEXH@Z	2	src/Code/GameEngine/Source/GameNetwork/ConnectionManager.cpp
 ?setFirstFrame@NetRequestFrameDataCommandMsg@@QAEXI@Z	2	src/Code/GameEngine/Source/GameNetwork/ConnectionManager.cpp
 ?setLastFrame@NetRequestFrameDataCommandMsg@@QAEXI@Z	2	src/Code/GameEngine/Source/GameNetwork/ConnectionManager.cpp
@@ -932,6 +930,7 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ??0AITNGuardIdleState@@QAE@PAVStateMachine@@@Z	1	src/Code/GameEngine/Source/GameLogic/AI/AITNGuard.cpp
 ??0AITNGuardOuterState@@QAE@PAVStateMachine@@@Z	1	src/Code/GameEngine/Source/GameLogic/AI/AITNGuard.cpp
 ??0AITNGuardReturnState@@QAE@PAVStateMachine@@@Z	1	src/Code/GameEngine/Source/GameLogic/AI/AITNGuard.cpp
+??0AITargetHeuristic@@QAE@H@Z	1	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITargetChooser/AITargetHeuristics/AITargetHeuristicExpansionBase.cpp
 ??0AIUpgradeHeuristicFactoryUnlock@@QAE@PAX@Z	1	src/unk/O00597147.cpp
 ??0AODCrushCollide@@QAE@PAVThing@@PBVModuleData@@@Z	1	src/unk/O0024EEBB.cpp
 ??0AllowBannerSpawnUpgrade@@QAE@PAVThing@@PBVModuleData@@@Z	1	src/unk/O0024EEBB.cpp
@@ -1279,6 +1278,7 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ??1?$numpunct@G@_STL@@MAE@XZ	1	src/stlport-4.6/STLport-4.6/src/locale_impl.cpp
 ??1AIBuilder@@QAE@XZ	1	src/Code/GameEngine/Source/GameLogic/SkirmishAI/SkirmishAI.cpp
 ??1AIFlankAttackTactic@@UAE@XZ	1	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/OffensiveTactics/AIFlankAttackTactic.cpp
+??1AITargetHeuristicExpansionBase@@UAE@XZ	1	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITargetChooser/AITargetHeuristics/AITargetHeuristicExpansionBase.cpp
 ??1AODHordeContain@@UAE@XZ	1	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/AODHordeContain.cpp
 ??1AnimationSoundModuleManager@@UAE@XZ	1	src/unk/O00432FEF.cpp
 ??1AptArray@@MAE@XZ	1	src/Code/Libraries/Source/Apt/AptArray.cpp
@@ -1474,8 +1474,8 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ??6@YAAAVDebug@@AAV0@ABVSignature@DebugStackwalk@@@Z	1	src/Code/Libraries/Source/debug/debug_debug.cpp
 ??6Debug@@UAEAAV0@J@Z	1	src/Code/Libraries/Source/debug/debug_debug.cpp
 ??6Debug@@UAEAAV0@K@Z	1	src/Code/Libraries/Source/debug/debug_debug.cpp
+??8@YAHABVMatrix4x4@@0@Z	1	src/unk/O007166D0.cpp
 ??8XferSaveAsText@@UAEAAVXfer@@AAVSnapshot@@@Z	1	src/Code/Libraries/Source/xfer/xfer_debug.cpp
-??9@YAHABVMatrix4x4@@0@Z	1	src/Code/Libraries/Source/WWVegas/WW3D2/sortingrenderer.cpp
 ??A?$hash_map@HPAVGroupOrder@@U?$hash@H@_STL@@U?$equal_to@H@3@V?$allocator@U?$pair@$$CBHPAVGroupOrder@@@_STL@@@3@@_STL@@QAEAAPAVGroupOrder@@ABH@Z	1	src/unk/O003557B7.cpp
 ??BBFME2WideConcatPair@@QAE?AVUnicodeString@@XZ	1	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptSaveLoad.cpp
 ??CEmissiveGlowDataRef@@QBEPBUEmissiveGlowData@@XZ	1	src/unk/O003FA776.cpp
@@ -1522,6 +1522,8 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?AttributeModifierNuggetFieldParse@@3QBUFieldParse@@B	1	src/unk/O00508B9E.cpp
 ?AutoResolveBattle@LivingWorldLogic@@QAEXPAVLivingWorldBattle@@@Z	1	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldRegionManager.cpp
 ?BFME2CommandFlags@@3IA	1	src/unk/G003B94CD.cpp
+?Base64Decode@@YAHHPBDPAD@Z	1	src/fesl/source/blobservice.cpp
+?Base64Encode@@YAXIPBDPAD@Z	1	src/fesl/source/blobservice.cpp
 ?BattlePlanMaxHealthChangeTypeNames@@3QBQBDB	1	src/Code/GameEngine/Source/GameLogic/Object/Update/BattlePlanUpdate.cpp
 ?Begin@AssetRegistry@@QAEXI@Z	1	src/Code/Libraries/Source/assetmanager/assetmanager.cpp
 ?BfmeAIExitDoorFlag@@3_NA	1	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
@@ -1576,7 +1578,6 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?Class_ID@ParticleBufferClass@@UBEHXZ	1	src/Code/Libraries/Source/WWVegas/WW3D2/part_buf.cpp
 ?Class_ID@SegmentedLineClass@@UBEHXZ	1	src/Code/Libraries/Source/WWVegas/WW3D2/segline.cpp
 ?Class_ID@W3DStatusCircle@@UBEHXZ	1	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DStatusCircle.cpp
-?Clear@FeslMessage@@QAEXXZ	1	src/unk/O00656300.cpp
 ?ClearClickedHandler@EndTurnButtonImpl@StrategicHUD@@UAEXXZ	1	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDEndTurnButtonImpl.cpp
 ?ClipStackMakeUnit@AptMath@@SAXXZ	1	src/Code/Libraries/Source/Apt/AptMath.cpp
 ?Clone@GridWSClassicEnvironmentMapperClass@@UBEPAVTextureMapperClass@@XZ	1	src/Code/Libraries/Source/WWVegas/WW3D2/mapper.cpp
@@ -1686,6 +1687,7 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?GameFreeBlock@@YAXPAVCoord2D@@@Z	1	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldRegion.cpp
 ?GameLogic_tacticalBattleComplete@LivingWorldLogic@@QAEXXZ	1	src/unk/O0023C8DA.cpp
 ?GamesListTooltipFunc@AptOnlineCustomMatch@@SAXPAVGameWindow@@PAVWinInstanceData@@I@Z	1	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineCustomMatch.cpp
+?Gen007EFFC0@@YAPAVGenAlloc@@XZ	1	src/fesl/source/blobservice.cpp
 ?Generate_Texture_Categories@DX8FVFCategoryContainer@@IAEXAAVVertex_Split_Table@@I@Z	1	src/Code/Libraries/Source/WWVegas/WW3D2/dx8renderer.cpp
 ?Get2DBorderVectorTo@Object@@QBE?AVCoord3D@@PBV2@@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Weapon.cpp
 ?GetAddress@Id@ProfileFuncLevel@@QBEIXZ	1	src/Code/Libraries/Source/profile/profile_result.cpp
@@ -1702,13 +1704,13 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?GetDefaultBlingId@CreateAHeroSubClass@CreateAHeroManager@@QBEHH@Z	1	src/Code/GameEngine/Source/GameLogic/Object/CreateAHero.cpp
 ?GetDeliveryTarget@GiveUpgradeUpdate@@QAEXXZ	1	src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/GiveUpgradeUpdate.cpp
 ?GetEndPhaseButton@ManualPhaseEndHud@@QBEPAVEndPhaseButton@@XZ	1	src/unk/O005CD841.cpp
-?GetFeslLog@@YAPAVFeslLog@@XZ	1	src/fesl/source/transactor.cpp
 ?GetFunction@Id@ProfileFuncLevel@@QBEPBDXZ	1	src/Code/Libraries/Source/profile/profile_result.cpp
 ?GetFunctionTime@Id@ProfileFuncLevel@@QBE_KI@Z	1	src/Code/Libraries/Source/profile/profile_result.cpp
 ?GetGameLogicRandomValue@@YAHHHPBDH@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Update/StealthDetectorUpdate.cpp
 ?GetHordeUnitPath@Pathfinder@@QAEPAVPath@@PAVObject@@PBVCoord3D@@@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp
 ?GetIcon@Impl@BuildQueueDetailsPanel@StrategicInGameUI@@QAEPAVIcon@123@H@Z	1	src/unk/O005E704E.cpp
 ?GetItemListHeight@ChecklistUIImpl@StrategicHUD@@QBEMXZ	1	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDChecklistUIImpl.cpp
+?GetLengthEstimate2D@Coord3D@@QBEMXZ	1	src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp
 ?GetLine@Id@ProfileFuncLevel@@QBEIXZ	1	src/Code/Libraries/Source/profile/profile_result.cpp
 ?GetMemorySize@Factory@NullAsset@@UAEIXZ	1	src/unk/O001810D0.cpp
 ?GetMoveAwayFromPath@Pathfinder@@QAEPAVPath@@PAVObject@@0PAV2@01@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp
@@ -1779,6 +1781,7 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?GetSnapshotName@Weapon@@MBEPBDXZ	1	src/Code/GameEngine/Source/GameLogic/Object/Weapon.cpp
 ?GetSnapshotName@WeaponFireSpecialAbilityUpdate@@MBEPBDXZ	1	src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/WeaponFireSpecialAbilityUpdate.cpp
 ?GetSource@Id@ProfileFuncLevel@@QBEPBDXZ	1	src/Code/Libraries/Source/profile/profile_result.cpp
+?GetString@FeslMessage@@QAE_NPBDPADH@Z	1	src/fesl/source/blobservice.cpp
 ?GetSymbol@Signature@DebugStackwalk@@SAXIPADI@Z	1	src/Code/Libraries/Source/debug/debug_except.cpp
 ?GetThingTemplate@Rva0037DCA5@@QAEPBVThingTemplate@@XZ	1	src/unk/G002206F9.cpp
 ?GetTime@Id@ProfileFuncLevel@@QBE_KI@Z	1	src/Code/Libraries/Source/profile/profile_result.cpp
@@ -1825,6 +1828,7 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?HideRollOver@Icon@Impl@BuildQueueDetailsPanel@StrategicInGameUI@@QAEXXZ	1	src/unk/O005E704E.cpp
 ?HostValidateColors@AptMpGameSetup@@QAEXXZ	1	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpGameSetup.cpp
 ?IDLE_COUNTDOWN_DELAY@@3HA	1	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
+?IgnoreAllocatorAssertion@@YAXPBDPAX@Z	1	src/Code/GameEngine/Source/Common/System/GameMemory.cpp
 ?InGameNotificationBoxFieldParse@@3QBUFieldParse@@B	1	src/Code/GameEngine/Source/GameClient/Gui/InGame/InGameNotificationType.cpp
 ?Init@Command@@QAEXH_N@Z	1	src/Code/GameEngine/Source/Common/RTS/Player.cpp
 ?Init@FXShaderGeometry@@QAE_NPAVMeshModelClass@@@Z	1	src/Code/Libraries/Source/WWVegas/WW3D2/fxshaderrenderer.cpp
@@ -1894,6 +1898,7 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?OnRegionFortressRollOver@RegionDetailsStructuresMovieClip@StrategicHUD@@UAEXXZ	1	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDRegionDetailsStructuresMovieClip.cpp
 ?OnRegionFortressTypeRollOut@RegionDetailsStructuresMovieClip@StrategicHUD@@UAEXXZ	1	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDRegionDetailsStructuresMovieClip.cpp
 ?OnRegionFortressTypeRollOver@RegionDetailsStructuresMovieClip@StrategicHUD@@UAEXXZ	1	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDRegionDetailsStructuresMovieClip.cpp
+?On_Frame_Update@BaseHeightMapRenderObjClass@@UAEXXZ	1	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/FlatHeightMap.cpp
 ?Open@InGameNotificationBoxMovieClip@@QAEXABVUnicodeString@@ABVInGameNotificationData@@H_NH@Z	1	src/Code/GameEngine/Source/GameClient/Gui/InGame/InGameNotificationBoxMovieClip.cpp
 ?OpenScreen@AptPlayerTribute@@SAXXZ	1	src/Code/GameEngine/Source/GameClient/Gui/InGame/Tactical/Palantir.cpp
 ?Overlap_Test@CollisionMath@@SA?AW4OverlapType@1@ABVAABoxClass@@ABVLineSegClass@@@Z	1	src/Code/Libraries/Source/WWVegas/WW3D2/aabtree.cpp
@@ -1999,7 +2004,6 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?Rva000A8F58Get@@YAPBVCoord2D@@XZ	1	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/GUI/W3DAptComponentColorPicker.cpp
 ?Rva000A8F5EGet@@YAPBVCoord2D@@XZ	1	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/GUI/W3DAptComponentColorPicker.cpp
 ?Rva000B2CBDGet@@YA_NXZ	1	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DScriptedModelDraw.cpp
-?Rva000B9468Parse@@YAXPAVINI@@PAX1PBX@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Upgrade/ModelConditionUpgrade.cpp
 ?Rva000BD22FFind@@YAPAV?$StringBase@D@@PAV1@0ABV1@@Z	1	src/Code/GameEngine/Source/GameLogic/Object/ObjectTypes.cpp
 ?Rva000D06C6Parse@@YAXPAVINI@@PAX1PBX@Z	1	src/unk/O000D0496.cpp
 ?Rva00102215Get@@YAPAVRva001021F7@@XZ	1	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DView.cpp
@@ -2063,7 +2067,6 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?Rva00460216XferList@@YAPAVXfer@@PAV1@PAV?$list@HV?$allocator@H@_STL@@@_STL@@@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Behavior/SpawnBehavior.cpp
 ?Rva00464574Parse@@YAXPAVINI@@PAX1PBX@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Contain/OpenContain.cpp
 ?Rva00468908Parse@@YAXPAVINI@@PAX1PBX@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Contain/TransportContain.cpp
-?Rva0048B97A_InitObject@@YAXPAVINI@@PAXHH@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Update/FireWeaponUpdate.cpp
 ?Rva0049DE6DParse@@YAXPAVINI@@PAX1PBX@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Update/ProductionUpdate.cpp
 ?Rva0049FDF9Parse@@YAXPAVINI@@PAVProductionUpdateModuleData@@@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Update/ProductionUpdate.cpp
 ?Rva004A1828Get@@YAHPAVObject@@@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Behavior/SpawnBehavior.cpp
@@ -2075,6 +2078,7 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?Rva004CA798Parse@@YAXPAVINI@@PAX1@Z	1	src/unk/G004CAB2C.cpp
 ?Rva004CB047Parse@@YAXPAVINI@@PAX1PBX@Z	1	src/unk/G004CB0F3.cpp
 ?Rva004CC371Parse@@YAXPAVINI@@PAX1PBX@Z	1	src/unk/G004CC583.cpp
+?Rva004CE245@@YAXPAVUpgradeModuleInterface@@@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp
 ?Rva004D9367Less@@YAEPBURva004D9367Key@@0@Z	1	src/unk/O004D93B5.cpp
 ?Rva004E4179Get@@YAPAXXZ	1	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptObjectivesMenu.cpp
 ?Rva004E41AB@@YAXXZ	1	src/Code/GameEngine/Source/GameClient/Gui/InGame/Tactical/Palantir.cpp
@@ -2140,10 +2144,13 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?SetDebugPath@Pathfinder@@QAEXPAVPath@@@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp
 ?SetEnabled@Impl@AptScrollBar@@QAEX_N@Z	1	src/unk/O005D4867.cpp
 ?SetExtern@AptPlayer@@QAEXPBDH@Z	1	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/GUI/W3DAptAux.cpp
+?SetFlag@FeslMessage@@QAEXPBDE@Z	1	src/fesl/source/blobservice.cpp
 ?SetFocusedPlayers@GameStatsTable@@QAEXPBV?$vector@HV?$allocator@H@_STL@@@_STL@@@Z	1	src/unk/O005BE20B.cpp
 ?SetFrame@W3DAptComponentView3D@@UAEXHABVAsciiString@@@Z	1	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/GUI/W3DAptComponentView3D.cpp
+?SetInt64@FeslMessage@@QAEXPBD_J@Z	1	src/fesl/source/blobservice.cpp
+?SetInt@FeslMessage@@QAEXPBDH@Z	1	src/fesl/source/blobservice.cpp
 ?SetPlayerNameString@StrategicHUD@@YAXHABVAsciiString@@ABVUnicodeString@@@Z	1	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDBattlePromptPlayerTabsMovieClip.cpp
-?SetString@FeslMessage@@QAEXPBD0@Z	1	src/unk/O00656300.cpp
+?SetRaw@FeslMessage@@QAEXPBD0@Z	1	src/fesl/source/blobservice.cpp
 ?SetString@StrategicHUD@@YAXIABVAsciiString@@PBDABVUnicodeString@@@Z	1	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDRegionStatsTrayMovieClip.cpp
 ?SetTabsState@Impl@RegionDetailsMovieClip@StrategicHUD@@QAEXH@Z	1	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDRegionDetailsMovieClip.cpp
 ?SetTreeDepth@PartitionManagerImpl@@QAEXI@Z	1	src/Code/GameEngine/Source/GameLogic/Object/PartitionManager.cpp
@@ -2352,6 +2359,7 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?TheSideNames@@3QBQBDB	1	src/unk/G0033A3EE.cpp
 ?TheSnowManager@@3PAVSnowManager@@A	1	src/Code/GameEngine/Source/GameClient/Snow.cpp
 ?TheStanceTemplateStore@@3PAVStanceTemplateStore@@A	1	src/unk/O00425DDD.cpp
+?TheTimingLog@@3VTimingLog@@A	1	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/FlatHeightMap.cpp
 ?TheVictorySystem@@3PAVVictorySystem@@A	1	src/Code/GameEngine/Source/Common/INI/INIVictorySystem.cpp
 ?TheW3DFileSystem@@3PAVW3DFileSystem@@A	1	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DFileSystem.cpp
 ?TheW3DProjectedDecalManager@@3PAVW3DProjectedShadowManager@@A	1	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Shadow/W3DProjectedShadow.cpp
@@ -2499,7 +2507,6 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?allocate@?$allocator@URva0048D48FRecord@@@_STL@@QAEPAURva0048D48FRecord@@IPBX@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Update/FlammableUpdate.cpp
 ?allocateRoadBuffers@W3DRoadBuffer@@IAEXXZ	1	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DRoadBuffer.cpp
 ?allow@FilePathGate@@QAE_NPBD@Z	1	src/Code/Libraries/Source/file/FileSystem.cpp
-?allow@PartitionFilterHordeMember@@UAE_NPAVObject@@@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Behavior/ReplenishUnitsBehavior.cpp
 ?allow@PartitionFilterRepulsor@@UAE_NPAVObject@@@Z	1	src/Code/GameEngine/Source/GameLogic/AI/ai.cpp
 ?allow@PartitionFilterUnmannedObject@@UAE_NPAVObject@@@Z	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp
 ?allow@Rva00260E44Filter@@UAE_NPAVObject@@@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Collide/CrateCollide/SalvageCrateCollide.cpp
@@ -2549,6 +2556,7 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?bfmeGoEBNb@@YADPAVBfmeObjEBN@@@Z	1	src/Code/GameEngine/Source/GameClient/Gui/Gadget/GadgetListBox.cpp
 ?bfmeGoENK@@YAXPAVGameWindow@@D@Z	1	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMapPreview.cpp
 ?bfmeHash00010AFA@@YAIII@Z	1	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptSaveLoad.cpp
+?bfmeMoveZK@ScriptList@@QAEXPAV1@PAPAUScriptLink@@1@Z	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/Scripts.cpp
 ?bfmeNotify1209Callback@@3P6AXPAX@ZA	1	src/Code/Libraries/Source/Apt/AptRenderingContext.cpp
 ?bfmePopulateGameReport@GameLogic@@QAEXPAVGameInfo@@PAH@Z	1	src/Code/GameEngine/Source/GameLogic/System/GameLogic.cpp
 ?bfmeProjectionBias@@3MA	1	src/unk/G000D1A9A.cpp
@@ -2609,7 +2617,6 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?chatActionColor@@3HB	1	src/Code/GameEngine/Source/GameNetwork/LANAPICallbacks.cpp
 ?chatLocalActionColor@@3HB	1	src/Code/GameEngine/Source/GameNetwork/LANAPICallbacks.cpp
 ?chatSystemColor@@3HB	1	src/Code/GameEngine/Source/GameNetwork/LANAPICallbacks.cpp
-?checkForAutoPack@CastleBehavior@@QAE_NXZ	1	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp
 ?checkPossibleDestinationCell@Pathfinder@@QAE_NPBUPathfindMoveCheck@@H_NHHW4PathfindLayerEnum@@PAVCoord3D@@1@Z	1	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp
 ?checkTargetPosition@AISpellBookBuffTerrain@@QAE_NPBVCoord3D@@PAVObject@@@Z	1	src/unk/G005D796F.cpp
 ?checkTargetPosition@AISpellBookHeal@@QAE_NPBVCoord3D@@PAVObject@@@Z	1	src/unk/G005D81A4.cpp
@@ -2715,7 +2722,6 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?doEffectPosition@WeaponOCLNugget@@UAEXPBUProjectileNuggetFireInfo@@PBVCoord3D@@@Z	1	src/unk/G0050968B.cpp
 ?doLoadGame@GameState@@QAEHUSaveGameEntry@@@Z	1	src/Code/GameEngine/Source/Common/System/SaveGame/GameState.cpp
 ?doModPriorityByCombatChain@AttackPriorityInfo@@QBEMMPBVObject@@0@Z	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptEngineSupport.cpp
-?doPartialUpdate@W3DTerrainBackground@@QAEXABUIRegion2D@@PAVWorldHeightMap@@_N2@Z	1	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTerrainBackground.cpp
 ?doSpecialPowerAtLocation@DevastateSpecialPower@@UAEXPBVCoord3D@@I@Z	1	src/unk/O004C820D.cpp
 ?doSpecialPowerAtLocation@OCLSpecialPower@@UAEXPBVCoord3D@@I@Z	1	src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/OCLSpecialPower.cpp
 ?doSpecialSlaveAIUpdate@SkirmishAI@@QAEXXZ	1	src/Code/GameEngine/Source/GameLogic/SkirmishAI/SkirmishAI.cpp
@@ -2776,7 +2782,6 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?evaluateHasDelayedCarryoverUnitOfType@ScriptConditions@@IAE_NABVAsciiString@@PAVParameter@@@Z	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp
 ?evaluateIsNumOfUnitsBelongingToPlayerNearEvaEventLastPlayedLocationComparisonInt@ScriptConditions@@QAE_NPAVParameter@@MPBVAsciiString@@HH@Z	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp
 ?evaluatePlayerHasNumberUnitsDistanceFromObject@ScriptConditions@@IAE_NPAVParameter@@0000@Z	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp
-?evaluatePlayerHasUnitKindInArea@ScriptConditions@@IAE_NPAVCondition@@PAVParameter@@1111@Z	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp
 ?evaluatePlayerLostObjectType@ScriptConditions@@IAE_NPAVParameter@@0@Z	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp
 ?evaluatePlayerUnitCondition@ScriptConditions@@IAE_NPAVCondition@@PAVParameter@@111@Z	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp
 ?evaluateSkirmishPlayerHasUnitsInArea@ScriptConditions@@IAE_NPAVCondition@@PAVParameter@@1@Z	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp
@@ -2795,6 +2800,7 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?find@ThreatFinderManager@@QAEPAVThreatFinder@@ABVAsciiString@@@Z	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptEngine.cpp
 ?findArmySummary@ArmySummarySystem@@AAEPAVArmySummary@@H@Z	1	src/Code/GameEngine/Source/GameLogic/System/ArmySummary.cpp
 ?findBannerCarrierUpdate@HordeContain@@QAEPAVUpdateModule@@PAVObject@@@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp
+?findBestTarget@AITargetHeuristicExpansionBase@@UAEXPAVAITarget@@PAVPlayer@@1@Z	1	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITargetChooser/AITargetHeuristics/AITargetHeuristicExpansionBase.cpp
 ?findClosestByKindOf@Player@@QAEPAVObject@@PAV2@V?$BitFlags@$0NK@@@1@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/SupplyTruckAIUpdate.cpp
 ?findClosestEnemy@AI@@QAEPAVObject@@PBV2@PBVCoord3D@@MIPBVAttackPriorityInfo@@PAVPartitionFilter@@H@Z	1	src/Code/GameEngine/Source/GameLogic/AI/ai.cpp
 ?findDamageModule@Object@@QBEPAVDamageModule@@W4NameKeyType@@@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Update/BoneFXUpdate.cpp
@@ -2944,7 +2950,6 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?g_comboRulesSecond@@3QBQBURuleCombo@@B	1	src/unk/G00559D0C.cpp
 ?g_csfFile@@3PBDB	1	src/Code/GameEngine/Source/GameClient/GameText.cpp
 ?g_defaultRankPoints@@3VRva00559AC1@@A	1	src/unk/O005C1A8D.cpp
-?g_degreesToRadians@@3MA	1	src/unk/G003389AC.cpp
 ?g_firstSwitch@@3HA	1	src/unk/G002A87EA.cpp
 ?g_fourthSwitch@@3HA	1	src/unk/G002A87EA.cpp
 ?g_hostNotifyInterval@@3IA	1	src/Code/GameEngine/Source/GameNetwork/NAT.cpp
@@ -3008,7 +3013,6 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?garrisonAllUnits@Player@@QAEXW4CommandSourceType@@@Z	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp
 ?generateSamples@W3DViewMotionState@@QAEXXZ	1	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DView.cpp
 ?get@LargeGroupAudioUpdate@@UBEHXZ	1	src/unk/O004AB897.cpp
-?get@MeshClass@@QBEHXZ	1	src/unk/O0018021C.cpp
 ?get@Rva003821B9AsciiField@@QBE?AVAsciiString@@XZ	1	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpGameSetup.cpp
 ?get@Waypoint@@QBE_NXZ	1	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp
 ?getAIDifficulty@AIPlayer@@QBE?AW4GameDifficulty@@XZ	1	src/Code/GameEngine/Source/Common/RTS/Player.cpp
@@ -3029,6 +3033,7 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?getCRC@GameLogic@@QAEIH@Z	1	src/Code/GameEngine/Source/Common/CRCDebug.cpp
 ?getCachedLocalPlayerStats@GameSpyInfo@@UAE?AVPSPlayerStats@@XZ	1	src/Code/GameEngine/Source/GameNetwork/GameSpy/PeerDefs.cpp
 ?getCell@Pathfinder@@QAEPAVPathfindCell@@W4PathfindLayerEnum@@PBVCoord3D@@@Z	1	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp
+?getClearFiringConditionForWeapon@@YA?AVModelConditionFlags@@W4WeaponSlotType@@@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp
 ?getClosestObject@PartitionManagerImpl@@QAEPAVObject@@PBVCoord3D@@MPBUPartitionDistanceRange@@HPAVPartitionFilter@@@Z	1	src/Code/GameEngine/Source/GameLogic/Object/PartitionManager.cpp
 ?getClusterCenter@AIStructureClusterSet@@QAEPAVCoord3D@@PAV2@H@Z	1	src/unk/G005EE9CE.cpp
 ?getClusterObjectCount@AIStructureClusterSet@@QAEHH@Z	1	src/unk/G005EE9CE.cpp
@@ -3065,6 +3070,7 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?getFileListInDirectory@Win32LocalFileSystem@@UAEXPAG000PAVFilenameList@@_N@Z	1	src/Code/Libraries/Source/file/Win32LocalFileSystem.cpp
 ?getFilename@Rva004D67D0@@QBE?AVUnicodeString@@XZ	1	src/Code/GameEngine/Source/GameNetwork/NetPacket.cpp
 ?getFilename@WindowLayout@@QBE?AVAsciiString@@XZ	1	src/Code/GameEngine/Source/GameClient/Gui/Shell/Shell.cpp
+?getFiringConditionForWeapon@@YA?AVModelConditionFlags@@W4WeaponSlotType@@_N@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp
 ?getFirstFrame@NetRequestFrameDataCommandMsg@@QAEIXZ	1	src/Code/GameEngine/Source/GameNetwork/ConnectionManager.cpp
 ?getFirstGhostObject@W3DGhostObjectManager@@UBEPAVGhostObject@@XZ	1	src/Code/GameEngineDevice/Source/W3DDevice/GameLogic/W3DGhostObject.cpp
 ?getFirstWaypoint@TerrainLogic@@UAEPAVWaypoint@@XZ	1	src/Code/GameEngineDevice/Source/W3DDevice/GameLogic/W3DTerrainLogic.cpp
@@ -3079,7 +3085,6 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?getHelpBoxNameFont@InGameUI@@QAE?AUHelpBoxFontDesc@@XZ	1	src/unk/O0056C716.cpp
 ?getHelpBoxShortcutFont@InGameUI@@QAE?AUHelpBoxFontDesc@@XZ	1	src/unk/O0056C716.cpp
 ?getHighestHeight@W3DTerrainLogic@@UBEMPBVCoord3D@@0@Z	1	src/Code/GameEngineDevice/Source/W3DDevice/GameLogic/W3DTerrainLogic.cpp
-?getIPstring@EnumeratedIP@@QBE?AVAsciiString@@XZ	1	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Menus/OptionsMenu.cpp
 ?getIconInfo@Drawable@@QAEPAVDrawableIconInfo@@XZ	1	src/Code/GameEngine/Source/GameClient/Drawable.cpp
 ?getIconSubObjectTemplateBaseFieldParse@@YAPBUFieldParse@@XZ	1	src/unk/O0056BDC8.cpp
 ?getLastFrame@NetRequestFrameDataCommandMsg@@QAEIXZ	1	src/Code/GameEngine/Source/GameNetwork/ConnectionManager.cpp
@@ -3389,6 +3394,7 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?onRemovingAreaFromSet@TerrainLogic@@UAEXHPAVRiverArea@@@Z	1	src/Code/GameEngineDevice/Source/W3DDevice/GameLogic/W3DTerrainLogic.cpp
 ?onRemovingAreaFromSet@TerrainLogic@@UAEXHPAVStandingWaterArea@@@Z	1	src/Code/GameEngineDevice/Source/W3DDevice/GameLogic/W3DTerrainLogic.cpp
 ?onStructureCreated@Player@@QAEXPAVObject@@0@Z	1	src/unk/G004B37CA.cpp
+?onStructureUndone@Player@@QAEXPAVObject@@@Z	1	src/Code/GameEngine/Source/GameLogic/AI/AISkirmishPlayer.cpp
 ?orderAllToExit@ExitState@HordeGarrisonContain@@QAEXPAV2@PAVObject@@W4CommandSourceType@@@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeGarrisonContain.cpp
 ?outOfWeaponRangeObject@@YA_NPAVState@@PAX@Z	1	src/Code/GameEngine/Source/GameLogic/AI/TurretAI.cpp
 ?outOfWeaponRangeObject@@YA_NPAX0@Z	1	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
@@ -3569,7 +3575,6 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?rva0006ABE7@BaseHeightMapRenderObjClass@@QAEXVAsciiString@@_N@Z	1	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/WorldHeightMap.cpp
 ?rva0006ACBD@BaseHeightMapRenderObjClass@@QAEXVAsciiString@@@Z	1	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/WorldHeightMap.cpp
 ?rva0006B187@BaseHeightMapRenderObjClass@@QAEEMM@Z	1	src/Code/GameEngineDevice/Source/W3DDevice/GameLogic/W3DTerrainLogic.cpp
-?rva00094AE3@VictoryConditions@@UBE_NXZ	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/VictoryConditions.cpp
 ?rva000C0386@W3DScriptedModelDraw@@QAEXXZ	1	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DScriptedModelDraw.cpp
 ?rva000C48DB@@YAXPAX000@Z	1	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DScriptedModelDraw.cpp
 ?rva000D0091@W3DStreakDraw@@QAEXXZ	1	src/unk/O000CFF4C.cpp
@@ -3581,7 +3586,6 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?rva0015B8C0@MeshMatDescClass@@QAEXXZ	1	src/Code/Libraries/Source/WWVegas/WW3D2/meshmdl.cpp
 ?rva00170EFE@Rva00170BFF@@QAE?AURva00170EFEIter@@U2@ABVRva00170999@@@Z	1	src/unk/O00170999.cpp
 ?rva001DDAE1@Eva@@QAEXPAVCoord3D@@@Z	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp
-?rva001E3511@PathPoint@@QAEHXZ	1	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp
 ?rva001E7ECA@Locomotor@@QAE_NPAVObject@@PBVCoord3D@@@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp
 ?rva001E9083@Locomotor@@QAEXPAVObject@@PBVCoord3D@@MM@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp
 ?rva001F0410@ObjectCreationList@@QBEXAAUAssetList@@PAX@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Behavior/SlowDeathBehavior.cpp
@@ -3608,7 +3612,6 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?rva00239A10@GameClient@@QAEXPAVBuffManager@@@Z	1	src/Code/GameEngine/Source/GameClient/BuffManager.cpp
 ?rva00239FE4@Rva00239FE4@@QAEXPBVModuleData@@@Z	1	src/Code/GameEngine/Source/GameClient/BuffManager.cpp
 ?rva0023D007@GameLogic@@QAEXH@Z	1	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldPlayer.cpp
-?rva0023D30F@GameLogic@@QAEXHHPAVUnicodeString@@@Z	1	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptSaveLoad.cpp
 ?rva00249B08@LANAPI@@UAEXPAVLivingWorldBattle@@@Z	1	src/Code/GameEngine/Source/GameNetwork/LANAPI.cpp
 ?rva0025C97E@Display@@UAE_NVAsciiString@@HHH@Z	1	src/Code/GameEngine/Source/GameClient/Display.cpp
 ?rva0025CF2A@Display@@UAEIH@Z	1	src/Code/GameEngine/Source/GameClient/Display.cpp
@@ -3633,9 +3636,7 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?rva00286CC4@FireLogicSystem@@QAEXXZ	1	src/Code/GameEngine/Source/GameLogic/Map/FireLogicSystem.cpp
 ?rva0028D680@Object@@QAEXXZ	1	src/Code/GameEngine/Source/GameLogic/System/GameLogic.cpp
 ?rva0028FC18@Object@@QAEXXZ	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp
-?rva00294759@Object@@QAEXH@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp
 ?rva00294ADD@Object@@QAEHPBVCommandButton@@@Z	1	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AIUpgrade/AIUpgrade.cpp
-?rva00294C1A@Object@@QAEXPAV1@_NM@Z	1	src/unk/O0044E12F.cpp
 ?rva0029660C@Object@@QAEXPBVCoord3D@@H@Z	1	src/unk/O00491AD0.cpp
 ?rva0029D9F9@InGameUI@@QAE?AVCoord2D@@XZ	1	src/Code/GameEngine/Source/GameClient/InGameUI.cpp
 ?rva0029FCB4@SpecialPowerTemplate@@QBE?AV?$vector@W4ScienceType@@V?$allocator@W4ScienceType@@@_STL@@@_STL@@XZ	1	src/Code/GameEngine/Source/Common/RTS/SpecialPower.cpp
@@ -3658,7 +3659,6 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?rva002B5BBA@LivingWorldLogic@@QAEXXZ	1	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldLogic.cpp
 ?rva002B5C1D@LivingWorldLogic@@QAEHXZ	1	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCampaignReview.cpp
 ?rva002B89E1@LivingWorldLogic@@QAE_NPAVLivingWorldBattle@@@Z	1	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldLogic.cpp
-?rva002BED10@LivingWorld@@QAEXXZ	1	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldLogic.cpp
 ?rva002BF652@LivingWorld@@QAEXPAVLivingWorldRegion@@@Z	1	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldLogic.cpp
 ?rva002C5761@GameWindowManager@@QAEXPAVGameWindow@@@Z	1	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineQuickMatch.cpp
 ?rva002C5CF7@AITarget@@QAEXPBVCoord3D@@MH@Z	1	src/unk/O002C58B3.cpp
@@ -3707,11 +3707,8 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?rva003A3717@Team@@QAE_NABVAsciiString@@@Z	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp
 ?rva003A38E9@Team@@QAEXABVAsciiString@@E@Z	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp
 ?rva003B1820@Rva003B1820@@QAEPAVRva000C2A30Owner@@ABV?$StringBase@D@@@Z	1	src/Code/GameEngine/Source/Common/INI/INITerrain.cpp
-?rva003B8E2B@LivingWorldCampaignManager@@AAEHABVAsciiString@@@Z	1	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldCampaignManager.cpp
 ?rva003C35F7@ScriptActions@@UAEXHH@Z	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptActions.cpp
 ?rva003E59B0@ScriptConditions@@IAE_NPAVParameter@@00_N@Z	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp
-?rva003E5D95@ScriptConditions@@IAE_NPAVParameter@@0@Z	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp
-?rva003E63CD@ScriptConditions@@IAE_NPAVCondition@@PAVParameter@@11@Z	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp
 ?rva003E6835@ScriptConditions@@IAE_NPAVParameter@@00@Z	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp
 ?rva003E6ED0@ScriptConditions@@IAE_NPAVParameter@@00_N1@Z	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp
 ?rva003E86A3@ScriptConditions@@IAE_NPAVParameter@@00@Z	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp
@@ -3744,6 +3741,7 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?rva00425842@@YAXPAVINI@@PAX1PBX@Z	1	src/unk/O00421744.cpp
 ?rva00435224@AptSaveLoad@@QAEXXZ	1	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptSaveLoad.cpp
 ?rva0043684C@AptSaveLoad@@QAEXXZ	1	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptSaveLoad.cpp
+?rva00438758@Rva004382FC@@QAEXPAVXfer@@@Z	1	src/Code/GameEngine/Source/GameLogic/System/InvisibilityManager.cpp
 ?rva004389DB@InvisibilityManager@@QAEXPAVObject@@PAURva004389DBInfo@@H@Z	1	src/Code/GameEngine/Source/GameLogic/System/InvisibilityManager.cpp
 ?rva00438E5B@InvisibilityManager@@QAE_NPAVObject@@HPAURva004393D6@@PAURva004389DBInfo@@I@Z	1	src/Code/GameEngine/Source/GameLogic/System/InvisibilityManager.cpp
 ?rva00439428@InvisibilityManager@@QAE_NPAVObject@@PBVCoord3D@@PAURva004393D6Entry@@HHPAW4ObjectID@@@Z	1	src/Code/GameEngine/Source/GameLogic/System/InvisibilityManager.cpp
@@ -3773,7 +3771,6 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?rva00469F3A@HordeContain@@QAEXPAVObject@@@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp
 ?rva0046E740@HordeContain@@QAEXH@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp
 ?rva00472620@HordeContain@@QAE?AVCoord3D@@PAVObject@@PAM@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp
-?rva004884B7@@YA_NPAVObject@@@Z	1	src/unk/G00596095.cpp
 ?rva00491AD0@AttachUpdate@@QAEXXZ	1	src/unk/O00491AD0.cpp
 ?rva00496E05@BannerCarrierUpdate@@QAEXPBVThingTemplate@@_N@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp
 ?rva00498802@SpawnBehavior@@UAE_NXZ	1	src/Code/GameEngine/Source/GameLogic/Object/Behavior/SpawnBehavior.cpp
@@ -3794,7 +3791,6 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?rva004B9DA9@TransitionDamageFX@@QAEX_N@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Damage/TransitionDamageFX.cpp
 ?rva004C1B60@ControlBar@@QAEXPAVGameWindow@@PAX@Z	1	src/Code/GameEngine/Source/GameClient/Gui/ControlBar/ControlBar.cpp
 ?rva004C4621@CloudBreakSpecialPower@@QAEXPBVCoord3D@@@Z	1	src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/CloudBreakSpecialPower.cpp
-?rva004C4E93@DarknessSpecialPower@@QAEXPBVCoord3D@@@Z	1	src/unk/O004C4E93.cpp
 ?rva004CA167@AnimationSoundTree@@QAEXPAX@Z	1	src/unk/O004C9DC9.cpp
 ?rva004DCAD2@EmotionTrackerUpdateEntry@@QAEXPAVINI@@@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Update/EmotionTrackerUpdate.cpp
 ?rva004DD637@PathfinderPosGoalManager@@QAE_NXZ	1	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp
@@ -3916,6 +3912,7 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?s_bitNameList@?$BitFlags@$05@@2PAPBDA	1	src/Code/GameEngine/Source/GameLogic/System/EmotionNugget.cpp
 ?s_bitNameList@?$BitFlags@$06@@2PAPBDA	1	src/unk/O003FB3B8.cpp
 ?s_bitNameList@?$BitFlags@$0JK@@@2PAPBDA	1	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp
+?s_blobTransactions@@3PAPAUFeslTransaction@@A	1	src/fesl/source/blobservice.cpp
 ?s_castleBehaviorModuleDataFieldParse@@3QBUFieldParse@@B	1	src/unk/G0039ABC5.cpp
 ?s_cellTypeSurfaces@@3PAIA	1	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp
 ?s_commandButtonStates@@3PAPBDA	1	src/unk/O005C78C9.cpp
@@ -3925,6 +3922,8 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?s_fieldParseTable@GlobalData@@2QBUFieldParse@@B	1	src/Code/GameEngine/Source/Common/GlobalData.cpp
 ?s_firstStream@@3PAVVideoStreamInterface@@A	1	src/Code/Libraries/Source/VideoPlayer/VideoPlayer.cpp
 ?s_freeList@PathfindCellInfo@@2PAV1@A	1	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_cell.cpp
+?s_getBlobContent@@3UFeslTransaction@@A	1	src/fesl/source/blobservice.cpp
+?s_getBlobInfo@@3UFeslTransaction@@A	1	src/fesl/source/blobservice.cpp
 ?s_getCountryListTxn@@3QBDB	1	src/unk/O00656300.cpp
 ?s_getEntitlementsTxn@@3QBDB	1	src/unk/O00656300.cpp
 ?s_getPersonasTxn@@3QBDB	1	src/unk/O00656300.cpp
@@ -3943,9 +3942,15 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?s_otherSemantics@@3PAY0CA@DA	1	src/unk/G00190F8E.cpp
 ?s_pageNames@StrategicHUD@@3QBUPageNameEntry@1@B	1	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDRegionDetailsMovieClip.cpp
 ?s_playerPageLayoutStates@StrategicHUD@@3PAPBDA	1	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDBattlePromptPlayerPageMovieClip.cpp
+?s_removeBlob@@3UFeslTransaction@@A	1	src/fesl/source/blobservice.cpp
 ?s_specialPowerFieldTable@@3QBUFieldParse@@B	1	src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/SpecialPowerModule.cpp
 ?s_timestamp64@@3_KA	1	src/unk/G00075295.cpp
+?s_topNBlobDownloads@@3UFeslTransaction@@A	1	src/fesl/source/blobservice.cpp
+?s_topNBlobRatings@@3UFeslTransaction@@A	1	src/fesl/source/blobservice.cpp
 ?s_transportAiFieldTable@@3QBUFieldParse@@B	1	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate.cpp
+?s_updateBlobContent@@3UFeslTransaction@@A	1	src/fesl/source/blobservice.cpp
+?s_updateBlobInfo@@3UFeslTransaction@@A	1	src/fesl/source/blobservice.cpp
+?s_updateBlobRating@@3UFeslTransaction@@A	1	src/fesl/source/blobservice.cpp
 ?s_videosAvailableForPlay@@3V?$vector@UVideo@@V?$allocator@UVideo@@@_STL@@@_STL@@A	1	src/Code/Libraries/Source/VideoPlayer/VideoPlayer.cpp
 ?sacrificeHorde@BloodthirstyUpdate@@UAEXPAVObject@@W4CommandSourceType@@@Z	1	src/unk/O0044DFE0.cpp
 ?saveGame@GameState@@QAEHVUnicodeString@@ABV2@H_NH@Z	1	src/Code/GameEngine/Source/Common/System/SaveGame/GameState.cpp
@@ -4026,12 +4031,10 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?setTemplateName@BuildListInfo@@QAEXVAsciiString@@@Z	1	src/Code/GameEngine/Source/Common/RTS/Player.cpp
 ?setTimeOfDay@WaterRenderObjClass@@QAEXW4TimeOfDay@@@Z	1	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DGameClient.cpp
 ?setVerticalSpeed@BridgeScaffoldBehavior@@UAEXM@Z	1	src/Code/GameEngine/Source/GameLogic/Object/Behavior/BridgeScaffoldBehavior.cpp
-?setVtblIndex@AptValue@@AAEXW4AptVirtualFunctionTable_Indices@@@Z	1	src/Code/Libraries/Source/Apt/AptValue.cpp
 ?setWaterHeight@TerrainLogic@@UAEXPBVWaterHandle@@MM_N@Z	1	src/Code/GameEngineDevice/Source/W3DDevice/GameLogic/W3DTerrainLogic.cpp
 ?setWeaponSetFlags@Object@@QAEXABV?$BitFlags@$0GI@@@@Z	1	src/unk/O004CD11B.cpp
 ?show@Page@AptCreateAHero@@UAEXXZ	1	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCreateAHeroAppearance.cpp
 ?showEndGame@VictoryConditions@@UAEXABVAsciiString@@_N00@Z	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/VictoryConditions.cpp
-?showShellMap@Shell@@QAE_N_N0@Z	1	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Menus/MapSelectMenu.cpp
 ?shutdown@GameEngine@@UAEXXZ	1	src/unk/O00225AD5.cpp
 ?shutdown@Win32GameEngine@@UAEXXZ	1	src/Code/GameEngineDevice/Source/Win32Device/Common/Win32GameEngine.cpp
 ?size@AIPlayerObjectList@@QBEIXZ	1	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/TargetlessTactics/AIRingHeroTactic.cpp
@@ -4139,7 +4142,6 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?update@AIAttackSquadState@@UAE?AW4StateReturnType@@XZ	1	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
 ?update@AIDockMoveToRallyState@@UAE?AW4StateReturnType@@XZ	1	src/Code/GameEngine/Source/GameLogic/AI/AIDock.cpp
 ?update@AIFarmKillSquad@@UAEXXZ	1	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/TargetlessTactics/AIFarmKillSquad.cpp
-?update@AIFlankAttackTactic@@UAEXXZ	1	src/Code/GameEngine/Source/GameLogic/SkirmishAI/AITacticalAI/AITacticsGenerator/OffensiveTactics/AIFlankAttackTactic.cpp
 ?update@AIFollowPathAsTeamState@@UAE?AW4StateReturnType@@XZ	1	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp
 ?update@AIGateUpdate@@UAE?AW4UpdateSleepTime@@XZ	1	src/unk/O004B0876.cpp
 ?update@AIGiantBirdFollowThruState@@UAE?AW4StateReturnType@@XZ	1	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/GiantBirdAIUpdate.cpp
@@ -4223,6 +4225,7 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?updateShrubFade@W3DShrubBuffer@@QAEXH@Z	1	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DShrubBuffer.cpp
 ?updateState@Team@@QAEXXZ	1	src/Code/GameEngine/Source/Common/RTS/Team.cpp
 ?updateTexture@W3DProjectedShadow@@QAEXAAVVector3@@@Z	1	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Shadow/W3DProjectedShadow.cpp
+?updateTexture@W3DTerrainBackground@@QAE_NXZ	1	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/FlatHeightMap.cpp
 ?upgradeImplementation@AttributeModifierAuraUpdate@@MAEXXZ	1	src/unk/G0049B517.cpp
 ?upgradeImplementation@DetachableRiderBody@@MAEXXZ	1	src/Code/GameEngine/Source/GameLogic/Object/Body/DetachableRiderBody.cpp
 ?upgradeImplementation@FireWeaponWhenDamagedBehavior@@UAEXXZ	1	src/Code/GameEngine/Source/GameLogic/Object/Behavior/FireWeaponWhenDamagedBehavior.cpp
@@ -4428,6 +4431,13 @@ _FPEmulation_request_secs	1	src/nbench/Benchmark/nbench0.c
 _Fourier_request_secs	1	src/nbench/Benchmark/nbench0.c
 _GS_ASSERT	1	src/Code/Libraries/Source/GameSpy/GameSpy/peer/peerMain.c
 _GUID_SysKeyboard	1	src/Code/GameEngineDevice/Source/Win32Device/GameClient/Win32DIKeyboard.cpp
+_GdipBitmapLockBits@20	1	src/unk/G00001236.cpp
+_GdipBitmapUnlockBits@8	1	src/unk/G00001236.cpp
+_GdipGetImageHeight@8	1	src/unk/G00001236.cpp
+_GdipGetImagePalette@12	1	src/unk/G00001236.cpp
+_GdipGetImagePaletteSize@8	1	src/unk/G00001236.cpp
+_GdipGetImagePixelFormat@8	1	src/unk/G00001236.cpp
+_GdipGetImageWidth@8	1	src/unk/G00001236.cpp
 _Huffman_request_secs	1	src/nbench/Benchmark/nbench0.c
 _IID_IDirect3DBaseTexture9	1	src/Code/Libraries/Source/WWVegas/WW3D2/texture.cpp
 _IID_IDirectInput8A	1	src/Code/GameEngineDevice/Source/Win32Device/GameClient/Win32DIKeyboard.cpp
