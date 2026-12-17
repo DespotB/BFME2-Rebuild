@@ -1,4 +1,4 @@
-# measured_utc=2026-12-17T22:26:40Z revision=c86f8e8e574b95f52ef0b34fdcf6f61128eb8d8a defect_tus=1137 defect_bytes=804489 wrong_reference=356 misnamed=217 partial=101 unproven_match=4195 unproven_unmeasured=0 forcers=historical(3152b04b8a96)
+# measured_utc=2026-12-17T22:32:15Z revision=67679ce5e60de1848aceedd87329bb99773e9e91 defect_tus=1138 defect_bytes=804495 wrong_reference=356 misnamed=217 partial=101 unproven_match=4196 unproven_unmeasured=0 forcers=historical(3152b04b8a96)
 rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match	unproven_match_bytes	partial_min_pct	forcer_holds	category
 1	src/Code/Libraries/Source/Apt/AptActionInterpreter.cpp	18886	58	0	0	0	58	18886			named
 2	src/nbench/Benchmark/nbench1.c	15297	42	0	0	0	42	15297			named
@@ -1129,11 +1129,12 @@ rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match
 1127	src/unk/G000D1A9A.cpp	7	1	0	0	0	1	7			unk
 1128	src/Code/GameEngine/Source/GameClient/LivingWorld/LivingWorld.cpp	6	1	0	1	0	0	0			named
 1129	src/fesl/source/hubsingle.cpp	6	1	0	0	0	1	6			named
-1130	src/unk/G001EF348.cpp	6	1	0	0	0	1	6			unk
-1131	src/unk/G0029A23E.cpp	6	1	0	0	0	1	6			unk
-1132	src/unk/G00376D10.cpp	6	1	0	0	0	1	6			unk
-1133	src/unk/G0051E2B7.cpp	6	1	0	0	0	1	6			unk
-1134	src/unk/O00200BBA.cpp	6	1	0	0	0	1	6			unk
-1135	src/unk/O0020D4E3.cpp	6	1	0	0	0	1	6			unk
-1136	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDPalantir.cpp	4	1	0	1	0	0	0			named
-1137	src/unk/G001D7520.cpp	3	1	0	1	0	0	0			unk
+1130	src/unk/G000E0E64.cpp	6	1	0	0	0	1	6			unk
+1131	src/unk/G001EF348.cpp	6	1	0	0	0	1	6			unk
+1132	src/unk/G0029A23E.cpp	6	1	0	0	0	1	6			unk
+1133	src/unk/G00376D10.cpp	6	1	0	0	0	1	6			unk
+1134	src/unk/G0051E2B7.cpp	6	1	0	0	0	1	6			unk
+1135	src/unk/O00200BBA.cpp	6	1	0	0	0	1	6			unk
+1136	src/unk/O0020D4E3.cpp	6	1	0	0	0	1	6			unk
+1137	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDPalantir.cpp	4	1	0	1	0	0	0			named
+1138	src/unk/G001D7520.cpp	3	1	0	1	0	0	0			unk
