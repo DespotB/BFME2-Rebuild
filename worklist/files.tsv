@@ -1,4 +1,4 @@
-# measured_utc=2026-12-17T01:38:26Z revision=7f476c94e6 finished_files=1005
+# measured_utc=2026-12-17T02:12:47Z revision=9883217350 finished_files=1006
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/Common/RTS/MpGameRules.cpp	2	1	160	3	real	0
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
@@ -38,6 +38,7 @@ src/Code/GameEngine/Source/GameNetwork/GameSpy/LadderDefs.cpp	5	1	2234	1	real	0
 src/Code/GameEngine/Source/GameClient/Gui/ControlBar/ControlBarScheme.cpp	23	1	2583	1	real	0
 src/Code/Libraries/Source/WWVegas/WW3D2/linegrp.cpp	17	1	4371	1	real	0
 src/Code/Libraries/Source/WWVegas/WW3D2/part_buf.cpp	55	1	4768	1	real	0
+src/Code/GameEngine/Source/GameClient/System/Anim2D.cpp	35	1	6	0	real	0
 src/stlport-4.6/STLport-4.6/src/num_get.cpp	6	1	6	0	none	0
 src/stlport-4.6/STLport-4.6/src/time_facets.cpp	5	1	6	0	none	0
 src/Code/GameEngine/Source/Common/RTS/Energy.cpp	11	1	7	0	real	0
@@ -196,7 +197,6 @@ src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/ProductionQueue
 src/Code/Libraries/Source/WWVegas/WWMath/wwmath.cpp	13	3	182	0	real	0
 src/Code/Libraries/Source/WWVegas/WW3D2/surfaceclass.cpp	9	3	227	0	real	0
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/AutoResolve/LivingWorldAutoResolveSciencePurchasePointBonus.cpp	4	3	258	0	real	0
-src/Code/GameEngine/Source/GameClient/System/Anim2D.cpp	35	3	311	0	real	2
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptConnectionScreen.cpp	9	3	415	0	real	0
 src/Code/GameEngine/Source/Common/Audio/GameAudio.cpp	5	3	417	0	real	0
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AIUnitBuilder/AIBuildableUnit.cpp	7	3	456	0	real	1
@@ -328,6 +328,7 @@ src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DMouse.cpp	20	8	3532	4	r
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptStats.cpp	11	8	1555	3	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineHome.cpp	19	8	3630	3	real	0
 src/Code/GameEngine/Source/GameClient/Gui/ControlBar/ControlBarCommand.cpp	11	8	6509	3	real	0
+src/Code/GameEngine/Source/GameLogic/Object/Update/ReplaceObjectUpdate.cpp	12	8	913	2	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DVegetationBufferBase.cpp	11	8	1707	2	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeMeleeSwarm.cpp	23	8	2700	2	real	1
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptScoreScreen.cpp	26	8	4800	2	real	2
@@ -348,7 +349,6 @@ src/Code/GameEngine/Source/GameLogic/System/ObjectFilter.cpp	21	9	2213	8	real	0
 src/Code/GameEngine/Source/GameClient/Gui/ControlBar/CommandButton.cpp	34	9	704	7	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptObjectivesMenu.cpp	20	9	2747	4	real	0
 src/Code/GameEngine/Source/GameNetwork/GameInfo.cpp	72	9	5140	3	real	3
-src/Code/GameEngine/Source/GameLogic/Object/Update/ReplaceObjectUpdate.cpp	12	9	962	2	real	1
 src/Code/GameEngine/Source/GameNetwork/GameSpy/MainMenuUtils.cpp	21	9	3553	2	none	0
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDArmyUnitSwapperMovieClip.cpp	33	9	247	1	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp	63	9	1911	1	real	0
@@ -636,7 +636,6 @@ src/Code/Libraries/Source/GameSpy/GameSpy/peer/peerMain.c	52	1	7	0	real	1
 src/Code/GameEngine/Source/GameNetwork/NetCommandMsg.cpp	52	1	17	0	real	1
 src/Code/Libraries/Source/WWVegas/WW3D2/shader.cpp	15	1	18	0	real	1
 src/Code/GameEngine/Source/GameLogic/Object/Upgrade/ObjectCreationUpgrade.cpp	20	1	25	0	real	1
-src/Code/GameEngine/Source/GameLogic/Object/Update/ProneUpdate.cpp	9	1	46	0	real	1
 src/Code/GameEngine/Source/GameLogic/Object/Die/CreateObjectDie.cpp	18	1	55	0	real	1
 src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/ToggleHiddenSpecialAbilityUpdate.cpp	8	1	56	0	real	1
 src/Code/GameEngine/Source/GameLogic/System/AttributeModifierStore.cpp	10	1	84	0	real	1
