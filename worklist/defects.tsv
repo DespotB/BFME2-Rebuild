@@ -1,4 +1,4 @@
-# measured_utc=2026-12-17T11:18:05Z revision=11e94e6220da16646f2e442d862f5a399a9ff9ea defect_tus=1137 defect_bytes=804134 wrong_reference=357 misnamed=219 partial=101 unproven_match=4192 unproven_unmeasured=0 forcers=historical(4773099fc53f)
+# measured_utc=2026-12-17T11:18:30Z revision=fb43e1cb2320a29abcfb46aeabddf287489672c0 defect_tus=1137 defect_bytes=804514 wrong_reference=357 misnamed=219 partial=101 unproven_match=4193 unproven_unmeasured=0 forcers=historical(4773099fc53f)
 rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match	unproven_match_bytes	partial_min_pct	forcer_holds	category
 1	src/Code/Libraries/Source/Apt/AptActionInterpreter.cpp	18886	58	0	0	0	58	18886			named
 2	src/nbench/Benchmark/nbench1.c	15297	42	0	0	0	42	15297			named
@@ -26,13 +26,13 @@ rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match
 24	src/Code/Libraries/Source/Apt/AptInput.cpp	5044	11	0	0	1	10	4772	85.3		named
 25	src/Code/Libraries/Source/WWVegas/WW3D2/hlod.cpp	4919	11	0	1	0	10	4720			named
 26	src/Code/Libraries/Source/Apt/AptString.cpp	4878	13	0	0	0	13	4878			named
-27	src/Code/Libraries/Source/Apt/string/EAString.cpp	4695	31	0	0	1	30	4394	98.3		named
-28	src/Code/Libraries/Source/GameSpy/GameSpy/serverbrowsing/sb_serverlist.c	4683	19	0	0	0	19	4683			named
-29	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTreeBuffer.cpp	4624	5	0	0	0	5	4624			named
-30	src/Code/GameEngine/Source/GameLogic/Object/Weapon.cpp	4615	29	0	0	1	28	4492	97.6		named
-31	src/Code/GameEngine/Source/GameNetwork/ConnectionManager.cpp	4590	21	10	1	1	9	1646	99.8		named
-32	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	4497	27	2	0	1	24	3898	90.1		named
-33	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	4433	34	0	4	1	29	4185	94.7		named
+27	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	4813	35	0	4	1	30	4565	94.7		named
+28	src/Code/Libraries/Source/Apt/string/EAString.cpp	4695	31	0	0	1	30	4394	98.3		named
+29	src/Code/Libraries/Source/GameSpy/GameSpy/serverbrowsing/sb_serverlist.c	4683	19	0	0	0	19	4683			named
+30	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DTreeBuffer.cpp	4624	5	0	0	0	5	4624			named
+31	src/Code/GameEngine/Source/GameLogic/Object/Weapon.cpp	4615	29	0	0	1	28	4492	97.6		named
+32	src/Code/GameEngine/Source/GameNetwork/ConnectionManager.cpp	4590	21	10	1	1	9	1646	99.8		named
+33	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	4497	27	2	0	1	24	3898	90.1		named
 34	src/Code/Libraries/Source/WWVegas/WW3D2/boxrobj.cpp	4379	16	0	0	0	16	4379			named
 35	src/Code/GameEngine/Source/GameLogic/ScriptEngine/Scripts.cpp	4086	38	4	2	0	32	3518			named
 36	src/Code/Libraries/Source/Apt/AptArray.cpp	4038	9	0	0	0	9	4038			named

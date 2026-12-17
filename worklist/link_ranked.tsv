@@ -1,4 +1,4 @@
-# measured_utc=2026-12-17 revision=4773099fc53fb3c6dd1249062ec1273944e1ec0b body_checked_against=11e94e6220 left_out_written=46
+# measured_utc=2026-12-17 revision=4773099fc53fb3c6dd1249062ec1273944e1ec0b body_checked_against=fb43e1cb23 left_out_written=47
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -100,7 +100,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 3	owned:MISSING	0x0028D412	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028D412@Object@@QAEXPBVMatrix3D@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp	none-found
 3	owned:MISSING	0x0028DB3C	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?adjustModelConditionForWeaponStatus@Object@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp	none-found
 3	owned:MISSING	0x0028FB6F	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?onRemovedFrom@Object@@QAEXPAV1@@Z	src/Code/GameEngine/Source/Common/RTS/TunnelTracker.cpp	none-found
-3	owned:MISSING	0x0028FCD9	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028FCD9@Object@@QAEXHH@Z	src/Code/GameEngine/Source/GameLogic/Object/Body/ActiveBody.cpp	none-found
 3	owned:MISSING	0x00293105	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva00293105@Object@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp	none-found
 3	owned:MISSING	0x00298979	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?defect@Object@@QAEXPAV1@_N@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp	none-found
 3	owned:MISSING	0x002A7461	src/unk/G002A71B1.cpp	?rva002A7461@Command@@QAEHXZ	src/Code/GameEngine/Source/Common/RTS/Command.cpp	none-found

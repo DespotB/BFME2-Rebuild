@@ -135,7 +135,7 @@ referrers	state	rva	file	symbol	first_referrer
 3	owned:MISSING	0x00274CD8	src/Code/GameEngine/Source/GameClient/Drawable.cpp	?rva00274CD8@Drawable@@QAE?AVDrawableAudioEvent@@ABVAsciiString@@@Z	src/Code/GameEngine/Source/GameLogic/AI/TurretAI.cpp
 3	owned:MISSING	0x0027F108	src/Code/GameEngine/Source/GameLogic/Map/TerrainLogic.cpp	?rva0027F108@TerrainLogic@@QAEHPAXMHH@Z	src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/GrabPassengerSpecialPower.cpp
 3	owned:MISSING	0x0028D412	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028D412@Object@@QAEXPBVMatrix3D@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeContain.cpp
-3	owned:MISSING	0x0028FCD9	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028FCD9@Object@@QAEXHH@Z	src/Code/GameEngine/Source/GameLogic/Object/Body/ActiveBody.cpp
+3	owned:MATCH	0x0028FCD9	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva0028FCD9@Object@@QAEXHH@Z	src/Code/GameEngine/Source/GameLogic/Object/Body/ActiveBody.cpp
 3	owned:MISSING	0x00293105	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp	?rva00293105@Object@@QAEXXZ	src/Code/GameEngine/Source/GameLogic/AI/AIGroup.cpp
 3	owned:MISSING	0x002A7461	src/unk/G002A71B1.cpp	?rva002A7461@Command@@QAEHXZ	src/Code/GameEngine/Source/Common/RTS/Command.cpp
 3	owned:MISSING	0x002AB2D9	src/Code/GameEngine/Source/Common/RTS/Player.cpp	?rva002AB2D9@Player@@QBE_NPAVBfmeTab1026@@_N@Z	src/Code/GameEngine/Source/GameLogic/Object/SpecialPower/SpecialPowerModule.cpp
