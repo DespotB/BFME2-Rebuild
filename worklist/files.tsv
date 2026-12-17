@@ -1,4 +1,4 @@
-# measured_utc=2026-12-17T07:14:42Z revision=cd2a79be1d finished_files=1006
+# measured_utc=2026-12-17T07:21:05Z revision=c81e3c8b28 finished_files=1006
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/Common/RTS/MpGameRules.cpp	2	1	160	3	real	0
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
@@ -481,11 +481,11 @@ src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DShrubBuffer.cpp	31	20	1
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDDynamicAutoResolvePlayerPanelMovieClip.cpp	30	20	634	0	real	0
 src/Code/Libraries/Source/file/Win32BIGFileSystem.cpp	25	20	2179	0	real	0
 src/Code/Libraries/Source/WWVegas/WWMath/matrix3.cpp	26	20	2546	0	real	0
+src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	78	21	7029	17	real	2
 src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/HordeMeleeFormation.cpp	27	21	4463	3	real	2
 src/Code/GameEngine/Source/Common/Thing/ModuleFactory.cpp	62	21	18351	2	real	0
 src/Code/GameEngine/Source/GameLogic/LargeGroupAudio/LargeGroupAudio.cpp	23	21	2351	1	real	1
 src/Code/Libraries/Source/WWVegas/WW3D2/texture.cpp	55	21	5300	1	real	1
-src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	78	22	8014	19	real	2
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/GameTeams.cpp	23	22	1869	3	real	0
 src/Code/GameEngine/Source/GameClient/LivingWorld/LivingWorldArmyIcon.cpp	25	22	1751	2	real	0
 src/Code/GameEngine/Source/GameLogic/AI/ai.cpp	45	22	5892	2	real	5

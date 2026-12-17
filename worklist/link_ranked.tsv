@@ -1,4 +1,4 @@
-# measured_utc=2026-12-17 revision=4773099fc53fb3c6dd1249062ec1273944e1ec0b body_checked_against=cd2a79be1d left_out_written=44
+# measured_utc=2026-12-17 revision=4773099fc53fb3c6dd1249062ec1273944e1ec0b body_checked_against=c81e3c8b28 left_out_written=45
 referrers	state	rva	file	symbol	first_referrer	body_check
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	none-found
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp	none-found
@@ -313,7 +313,6 @@ referrers	state	rva	file	symbol	first_referrer	body_check
 2	owned:MISSING	0x004F2464	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	?buildSpecificAITeam@AIPlayer@@UAEXPAVTeamPrototype@@_N@Z	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	none-found
 2	owned:MISSING	0x004F2FC4	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	?checkReadyTeams@AIPlayer@@MAEXXZ	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	none-found
 2	owned:MISSING	0x004F33EC	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	?onStructureProduced@AIPlayer@@UAEXPAVObject@@0@Z	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	none-found
-2	owned:MISSING	0x004F3DB1	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	?selectTeamToReinforce@AIPlayer@@MAE_NH@Z	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	none-found
 2	owned:MISSING	0x004F46A9	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	?queueUnits@AIPlayer@@IAEXXZ	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	none-found
 2	owned:MISSING	0x004F4962	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	?onUnitProduced@AIPlayer@@UAEXPAVObject@@0@Z	src/Code/GameEngine/Source/GameLogic/AI/AIPlayer.cpp	none-found
 2	owned:MISSING	0x004F571B	src/Code/GameEngine/Source/Common/RTS/TunnelTracker.cpp	?onTunnelDestroyed@TunnelTracker@@QAE_NPBVObject@@@Z	src/Code/GameEngine/Source/GameLogic/Object/Contain/CaveContain.cpp	none-found
