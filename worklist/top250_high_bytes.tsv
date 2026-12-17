@@ -1,4 +1,4 @@
-# measured_utc=2026-12-17T02:46:16Z revision=ea092b8d31 total_unmatched_tus=2236 top_unmatched_bytes=2456857 total_unmatched_bytes=3445303
+# measured_utc=2026-12-17T02:53:08Z revision=fffe65c386 total_unmatched_tus=2236 top_unmatched_bytes=2456823 total_unmatched_bytes=3445269
 rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_bytes	has_zh_counterpart	category
 1	src/unk/O001BD670.cpp	99434	99434	0.0	122	11476	no	unk
 2	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	66772	89546	25.4	173	4605	yes	named
@@ -74,7 +74,7 @@ rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_byt
 72	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldRegion.cpp	10153	13573	25.2	88	772	no	named
 73	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DView.cpp	10110	33454	69.8	24	2690	yes	named
 74	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_zonemanager.cpp	10004	12744	21.5	65	1759	yes	named
-75	src/Code/Libraries/Source/shroudmanager/shroudmanager_impl.cpp	9983	11494	13.1	42	1181	no	named
+75	src/Code/Libraries/Source/shroudmanager/shroudmanager_impl.cpp	9949	11494	13.4	40	1181	no	named
 76	src/unk/O0064E91A.cpp	9617	9617	0.0	1	9617	no	unk
 77	src/unk/O00651603.cpp	9617	9617	0.0	1	9617	no	unk
 78	src/Code/Libraries/Source/core/source/dirtysock/pc/dirtynetwin.c	9548	9548	0.0	52	790	no	named

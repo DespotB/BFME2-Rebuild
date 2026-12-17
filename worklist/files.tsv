@@ -1,4 +1,4 @@
-# measured_utc=2026-12-17T02:46:16Z revision=ea092b8d31 finished_files=1006
+# measured_utc=2026-12-17T02:53:08Z revision=fffe65c386 finished_files=1006
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/Common/RTS/MpGameRules.cpp	2	1	160	3	real	0
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
@@ -560,13 +560,13 @@ src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldBuilding.cpp	
 src/Code/GameEngine/Source/GameLogic/Object/Contain/OpenContain.cpp	110	39	7593	43	real	3
 src/Code/GameEngine/Source/GameLogic/SkirmishAI/AIWallBuilder/AIWall.cpp	46	39	7320	4	real	0
 src/Code/Libraries/Source/partitionmanager/partitionmanager_impl.cpp	41	39	6338	3	real	0
+src/Code/Libraries/Source/shroudmanager/shroudmanager_impl.cpp	54	40	9949	3	real	0
 src/Code/Libraries/Source/assetmanager/assetmanager_impl.cpp	48	40	17606	1	real	0
 src/Code/GameEngine/Source/GameClient/LivingWorld/InGameUI/StrategicInGameUIPlanningPhaseArmySelection.cpp	40	40	2564	0	none	0
 src/Code/GameEngine/Source/GameLogic/ScriptEngine/Scripts.cpp	161	41	3705	2	real	6
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMpGameSetup.cpp	110	42	13522	23	real	0
 src/Code/Libraries/Source/geometry/Geometry.cpp	66	42	9189	8	real	2
 src/Code/GameEngine/Source/Common/Thing/ThingTemplate.cpp	95	42	6918	6	real	0
-src/Code/Libraries/Source/shroudmanager/shroudmanager_impl.cpp	54	42	9983	3	real	0
 src/Code/GameEngine/Source/GameLogic/System/ExperienceLevelSystem.cpp	53	42	4312	2	real	0
 src/Code/GameEngine/Source/GameLogic/Map/StandingWaterArea.cpp	43	42	5653	0	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/FlatHeightMap.cpp	58	42	11394	0	real	0
