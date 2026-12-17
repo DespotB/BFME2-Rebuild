@@ -1,4 +1,4 @@
-# measured_utc=2026-12-16T19:37:43Z revision=2c924f25653527ed66bf62c04d6cf220f043d12c ready=66 candidates=1936 already_applied=1249 conflicts=226 unknown_no_source=2028 baseline=pinned
+# measured_utc=2026-12-17T01:38:26Z revision=7f476c94e6bd2544f45e177437f3ee865f5df2b7 ready=51 candidates=1921 already_applied=1249 conflicts=226 unknown_no_source=2028 baseline=pinned
 declaring_qualified_class	derived_name	offset	width	source_kind	locator
 AIAttackMoveToState	m_retryCount	0x5c	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp AIAttackMoveToState::update m_unk0x5C
 AIFollowPathState	m_index	0x4c	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp AIFollowPathState::onEnter m_unk0x4C;src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp AIFollowPathState::update m_unk0x4C
@@ -37,21 +37,6 @@ Locomotor	m_maintainPos	0x8	12	zh:matched-body	src/Code/GameEngine/Source/GameLo
 Locomotor	m_maxLift	0x24	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp Locomotor::getMaxLift m_unk0x24
 Locomotor	m_maxAccel	0x30	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp Locomotor::getMaxAcceleration m_unk0x30
 Locomotor	m_maxTurnRate	0x38	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Object/Locomotor.cpp Locomotor::getMaxTurnRate m_unk0x38
-ModelConditionFlagType	MODELCONDITION_DYING	62	enum	retail:modelcondition-table	game.dat:0x009bab90 (include/Common/GameType.h:248 MODELCONDITION_62)
-ModelConditionFlagType	MODELCONDITION_EMOTION_AFRAID	64	enum	retail:modelcondition-table	game.dat:0x009bab98 (include/Common/GameType.h:248 MODELCONDITION_40)
-ModelConditionFlagType	MODELCONDITION_FREEFALL	72	enum	retail:modelcondition-table	game.dat:0x009babb8 (include/Common/GameType.h:248 MODELCONDITION_72)
-ModelConditionFlagType	MODELCONDITION_SPLATTED	122	enum	retail:modelcondition-table	game.dat:0x009bac80 (include/Common/GameType.h:248 MODELCONDITION_122)
-ModelConditionFlagType	MODELCONDITION_STUNNED_FLAILING	127	enum	retail:modelcondition-table	game.dat:0x009bac94 (include/Common/GameType.h:248 MODELCONDITION_127)
-ModelConditionFlagType	MODELCONDITION_STUNNED	128	enum	retail:modelcondition-table	game.dat:0x009bac98 (include/Common/GameType.h:248 MODELCONDITION_128)
-ModelConditionFlagType	MODELCONDITION_CHARGING	132	enum	retail:modelcondition-table	game.dat:0x009baca8 (include/Common/GameType.h:248 MODELCONDITION_132)
-ModelConditionFlagType	MODELCONDITION_STUNNED_STANDING_UP	163	enum	retail:modelcondition-table	game.dat:0x009bad24 (include/Common/GameType.h:248 MODELCONDITION_163)
-ModelConditionFlagType	MODELCONDITION_HERO	220	enum	retail:modelcondition-table	game.dat:0x009bae08 (include/Common/GameType.h:248 MODELCONDITION_220)
-ModelConditionFlagType	MODELCONDITION_SPECIAL_WEAPON_ONE	244	enum	retail:modelcondition-table	game.dat:0x009bae68 (include/Common/GameType.h:248 MODELCONDITION_244)
-ModelConditionFlagType	MODELCONDITION_SPECIAL_WEAPON_TWO	245	enum	retail:modelcondition-table	game.dat:0x009bae6c (include/Common/GameType.h:248 MODELCONDITION_245)
-ModelConditionFlagType	MODELCONDITION_SPECIAL_WEAPON_THREE	246	enum	retail:modelcondition-table	game.dat:0x009bae70 (include/Common/GameType.h:248 MODELCONDITION_246)
-ModelConditionFlagType	MODELCONDITION_SPECIAL_WEAPON_FOUR	588	enum	retail:modelcondition-table	game.dat:0x009bb3c8 (include/Common/GameType.h:248 MODELCONDITION_588)
-ModelConditionFlagType	MODELCONDITION_SPECIAL_WEAPON_FIVE	589	enum	retail:modelcondition-table	game.dat:0x009bb3cc (include/Common/GameType.h:248 MODELCONDITION_589)
-ModelConditionFlagType	MODELCONDITION_SPECIAL_WEAPON_SIX	590	enum	retail:modelcondition-table	game.dat:0x009bb3d0 (include/Common/GameType.h:248 MODELCONDITION_590)
 MultiplayerSettings	m_isShroudInMultiplayer	0x10	4	zh:matched-body	src/Code/GameEngine/Source/Common/MultiplayerSettings.cpp MultiplayerSettings::MultiplayerSettings m_unk0x10
 PathfindLayer	m_startCell	0x18	8	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_path.cpp PathfindLayer::PathfindLayer m_unk0x18;src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_path.cpp PathfindLayer::reset m_unk0x18
 PathfindLayer	m_endCell	0x20	8	zh:matched-body	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_path.cpp PathfindLayer::PathfindLayer m_unk0x20;src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_path.cpp PathfindLayer::reset m_unk0x20

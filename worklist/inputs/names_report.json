@@ -3894,7 +3894,7 @@
    64,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x008402a0 DisallowRebuildFilter (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:32)"
+   "game.dat:0x008402a0 DisallowRebuildFilter (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:34)"
   ],
   [
    "GettingBuiltBehaviorModuleData",
@@ -3902,7 +3902,7 @@
    68,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x008402a0 DisallowRebuildRange (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:33)"
+   "game.dat:0x008402a0 DisallowRebuildRange (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:35)"
   ],
   [
    "GettingBuiltBehaviorModuleData",
@@ -3910,7 +3910,7 @@
    24,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x008402a0 EvilWorkerName (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:19)"
+   "game.dat:0x008402a0 EvilWorkerName (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:21)"
   ],
   [
    "GettingBuiltBehaviorModuleData",
@@ -3918,7 +3918,7 @@
    40,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x008402a0 HealWeapon (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:23)"
+   "game.dat:0x008402a0 HealWeapon (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:25)"
   ],
   [
    "GettingBuiltBehaviorModuleData",
@@ -3926,7 +3926,7 @@
    52,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x008402a0 PercentOfBuildCostToRebuildDamaged (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:29)"
+   "game.dat:0x008402a0 PercentOfBuildCostToRebuildDamaged (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:31)"
   ],
   [
    "GettingBuiltBehaviorModuleData",
@@ -3934,7 +3934,7 @@
    48,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x008402a0 PercentOfBuildCostToRebuildPristine (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:28)"
+   "game.dat:0x008402a0 PercentOfBuildCostToRebuildPristine (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:30)"
   ],
   [
    "GettingBuiltBehaviorModuleData",
@@ -3942,7 +3942,7 @@
    56,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x008402a0 PercentOfBuildCostToRebuildReallyDamaged (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:30)"
+   "game.dat:0x008402a0 PercentOfBuildCostToRebuildReallyDamaged (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:32)"
   ],
   [
    "GettingBuiltBehaviorModuleData",
@@ -3950,7 +3950,7 @@
    60,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x008402a0 PercentOfBuildCostToRebuildRubble (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:31)"
+   "game.dat:0x008402a0 PercentOfBuildCostToRebuildRubble (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:33)"
   ],
   [
    "GettingBuiltBehaviorModuleData",
@@ -3958,7 +3958,7 @@
    36,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x008402a0 RebuildTimeSeconds (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:24)"
+   "game.dat:0x008402a0 RebuildTimeSeconds (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:26)"
   ],
   [
    "GettingBuiltBehaviorModuleData",
@@ -3966,7 +3966,7 @@
    44,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x008402a0 RebuildWhenDead (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:22)"
+   "game.dat:0x008402a0 RebuildWhenDead (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:24)"
   ],
   [
    "GettingBuiltBehaviorModuleData",
@@ -3974,7 +3974,7 @@
    8,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x008402a0 SelfBuildingLoop (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:25)"
+   "game.dat:0x008402a0 SelfBuildingLoop (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:27)"
   ],
   [
    "GettingBuiltBehaviorModuleData",
@@ -3982,7 +3982,7 @@
    12,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x008402a0 SelfRepairFromDamageLoop (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:26)"
+   "game.dat:0x008402a0 SelfRepairFromDamageLoop (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:28)"
   ],
   [
    "GettingBuiltBehaviorModuleData",
@@ -3990,7 +3990,7 @@
    16,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x008402a0 SelfRepairFromRubbleLoop (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:27)"
+   "game.dat:0x008402a0 SelfRepairFromRubbleLoop (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:29)"
   ],
   [
    "GettingBuiltBehaviorModuleData",
@@ -3998,7 +3998,7 @@
    32,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x008402a0 SpawnTimer (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:21)"
+   "game.dat:0x008402a0 SpawnTimer (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:23)"
   ],
   [
    "GettingBuiltBehaviorModuleData",
@@ -4006,7 +4006,7 @@
    28,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x008402a0 TestFaction (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:20)"
+   "game.dat:0x008402a0 TestFaction (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:22)"
   ],
   [
    "GettingBuiltBehaviorModuleData",
@@ -4014,7 +4014,7 @@
    72,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x008402a0 UseSpawnTimerWithoutWorker (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:34)"
+   "game.dat:0x008402a0 UseSpawnTimerWithoutWorker (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:36)"
   ],
   [
    "GettingBuiltBehaviorModuleData",
@@ -4022,7 +4022,7 @@
    20,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x008402a0 WorkerName (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:18)"
+   "game.dat:0x008402a0 WorkerName (src/Code/GameEngine/Source/GameLogic/Object/Behavior/GettingBuiltBehavior.cpp:20)"
   ],
   [
    "GiantBirdAIUpdateModuleData",
@@ -8494,7 +8494,7 @@
    72,
    "same",
    "fieldparse:zh-offsetof",
-   "game.dat:0x00852790 BigBurstFrequency (src/Code/GameEngine/Source/GameLogic/Object/Update/StructureCollapseUpdate.cpp:58)"
+   "game.dat:0x00852790 BigBurstFrequency (src/Code/GameEngine/Source/GameLogic/Object/Update/StructureCollapseUpdate.cpp:55)"
   ],
   [
    "StructureCollapseUpdateModuleData",
@@ -8502,7 +8502,7 @@
    76,
    "same",
    "fieldparse:zh-offsetof",
-   "game.dat:0x00852790 CollapseDamping (src/Code/GameEngine/Source/GameLogic/Object/Update/StructureCollapseUpdate.cpp:56)"
+   "game.dat:0x00852790 CollapseDamping (src/Code/GameEngine/Source/GameLogic/Object/Update/StructureCollapseUpdate.cpp:53)"
   ],
   [
    "StructureCollapseUpdateModuleData",
@@ -8510,7 +8510,7 @@
    248,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x00852790 CollapseHeight (src/Code/GameEngine/Source/GameLogic/Object/Update/StructureCollapseUpdate.cpp:62)"
+   "game.dat:0x00852790 CollapseHeight (src/Code/GameEngine/Source/GameLogic/Object/Update/StructureCollapseUpdate.cpp:59)"
   ],
   [
    "StructureCollapseUpdateModuleData",
@@ -8518,7 +8518,7 @@
    244,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x00852790 DestroyObjectWhenDone (src/Code/GameEngine/Source/GameLogic/Object/Update/StructureCollapseUpdate.cpp:61)"
+   "game.dat:0x00852790 DestroyObjectWhenDone (src/Code/GameEngine/Source/GameLogic/Object/Update/StructureCollapseUpdate.cpp:58)"
   ],
   [
    "StructureCollapseUpdateModuleData",
@@ -8526,7 +8526,7 @@
    68,
    "same",
    "fieldparse:zh-offsetof",
-   "game.dat:0x00852790 MaxBurstDelay (src/Code/GameEngine/Source/GameLogic/Object/Update/StructureCollapseUpdate.cpp:55)"
+   "game.dat:0x00852790 MaxBurstDelay (src/Code/GameEngine/Source/GameLogic/Object/Update/StructureCollapseUpdate.cpp:52)"
   ],
   [
    "StructureCollapseUpdateModuleData",
@@ -8534,7 +8534,7 @@
    60,
    "same",
    "fieldparse:zh-offsetof",
-   "game.dat:0x00852790 MaxCollapseDelay (src/Code/GameEngine/Source/GameLogic/Object/Update/StructureCollapseUpdate.cpp:53)"
+   "game.dat:0x00852790 MaxCollapseDelay (src/Code/GameEngine/Source/GameLogic/Object/Update/StructureCollapseUpdate.cpp:50)"
   ],
   [
    "StructureCollapseUpdateModuleData",
@@ -8542,7 +8542,7 @@
    80,
    "same",
    "fieldparse:zh-offsetof",
-   "game.dat:0x00852790 MaxShudder (src/Code/GameEngine/Source/GameLogic/Object/Update/StructureCollapseUpdate.cpp:57)"
+   "game.dat:0x00852790 MaxShudder (src/Code/GameEngine/Source/GameLogic/Object/Update/StructureCollapseUpdate.cpp:54)"
   ],
   [
    "StructureCollapseUpdateModuleData",
@@ -8550,7 +8550,7 @@
    64,
    "same",
    "fieldparse:zh-offsetof",
-   "game.dat:0x00852790 MinBurstDelay (src/Code/GameEngine/Source/GameLogic/Object/Update/StructureCollapseUpdate.cpp:54)"
+   "game.dat:0x00852790 MinBurstDelay (src/Code/GameEngine/Source/GameLogic/Object/Update/StructureCollapseUpdate.cpp:51)"
   ],
   [
    "StructureCollapseUpdateModuleData",
@@ -8558,7 +8558,7 @@
    56,
    "same",
    "fieldparse:zh-offsetof",
-   "game.dat:0x00852790 MinCollapseDelay (src/Code/GameEngine/Source/GameLogic/Object/Update/StructureCollapseUpdate.cpp:52)"
+   "game.dat:0x00852790 MinCollapseDelay (src/Code/GameEngine/Source/GameLogic/Object/Update/StructureCollapseUpdate.cpp:49)"
   ],
   [
    "StructureToppleUpdateModuleData",
@@ -9998,10 +9998,9 @@
   "accessor:get": 5,
   "fieldparse:ini-token": 1453,
   "fieldparse:zh-offsetof": 292,
-  "retail:modelcondition-table": 15,
   "zh:matched-body": 171
  },
- "candidates": 1936,
+ "candidates": 1921,
  "conflicts": [
   [
    "AIAttackMoveToState",
@@ -11834,7 +11833,7 @@
   },
   "modelconditions": {
    "names": 591,
-   "numbered_enumerators": 15
+   "numbered_enumerators": 0
   },
   "pe_exports": {
    "distinct_rvas": 1396,
@@ -11843,12 +11842,11 @@
   "zh_matched_body": {
    "bodies_compared": 352,
    "candidates": 171,
-   "matched_functions": 23502
+   "matched_functions": 23515
   }
  },
- "ready": 66,
+ "ready": 51,
  "ready_by_kind": {
-  "retail:modelcondition-table": 15,
   "zh:matched-body": 51
  },
  "unknown_no_source": {
