@@ -1,4 +1,4 @@
-# measured_utc=2026-12-17T06:12:52Z revision=0a46084288dfb1a1a91b16da0cb947ce25bca199 defect_tus=1140 defect_bytes=809673 wrong_reference=359 misnamed=219 partial=100 unproven_match=4223 unproven_unmeasured=0 forcers=historical(4773099fc53f)
+# measured_utc=2026-12-17T06:51:29Z revision=eb1f77496b1aae6e04c95a6b57768bcbfa4c9e24 defect_tus=1140 defect_bytes=809267 wrong_reference=359 misnamed=219 partial=100 unproven_match=4214 unproven_unmeasured=0 forcers=historical(4773099fc53f)
 rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match	unproven_match_bytes	partial_min_pct	forcer_holds	category
 1	src/Code/Libraries/Source/Apt/AptActionInterpreter.cpp	18886	58	0	0	0	58	18886			named
 2	src/nbench/Benchmark/nbench1.c	15297	42	0	0	0	42	15297			named
@@ -112,52 +112,52 @@ rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match
 110	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineLogin.cpp	1677	38	0	0	0	38	1677			named
 111	src/Code/GameEngine/Source/GameLogic/Object/ExperienceTracker.cpp	1664	24	13	3	0	8	761			named
 112	src/Code/GameEngine/Source/GameClient/Terrain/TerrainRoads.cpp	1653	8	0	0	0	8	1653			named
-113	src/Code/GameEngine/Source/GameClient/Gui/Gadget/GadgetPushButton.cpp	1649	10	0	0	0	10	1649			named
-114	src/Code/GameEngine/Source/GameNetwork/FirewallHelper.cpp	1649	7	0	0	0	7	1649			named
-115	src/Code/Libraries/Source/Apt/AptDisplayList.cpp	1644	4	0	0	0	4	1644			named
-116	src/Code/GameEngine/Source/GameClient/Gui/GameWindowTransitions.cpp	1623	10	2	0	0	8	1274			named
-117	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DMouse.cpp	1617	12	0	0	0	12	1617			named
-118	src/Code/Libraries/Source/WWVegas/WW3D2/agg_def.cpp	1590	5	0	0	0	5	1590			named
-119	src/Code/Libraries/Source/WWVegas/WW3D2/dxwrapper.cpp	1562	8	0	0	0	8	1562			named
-120	src/Code/Libraries/Source/WWVegas/WW3D2/matinfo.cpp	1551	7	2	0	0	5	716			named
-121	src/unk/G005D9D81.cpp	1547	4	0	0	0	4	1547			unk
-122	src/Code/GameEngine/Source/Common/Thing/ThingTemplate.cpp	1528	11	0	0	0	11	1528			named
-123	src/Code/GameEngine/Source/GameLogic/Object/Update/BoneFXUpdate.cpp	1521	6	0	0	0	6	1521			named
-124	src/Code/Libraries/Source/debug/debug_except.cpp	1515	4	0	0	0	4	1515			named
-125	src/Code/GameEngine/Source/GameLogic/Object/Update/RubbleRiseUpdate.cpp	1512	4	0	0	0	4	1512			named
-126	src/Code/GameEngine/Source/GameLogic/System/ObjectFilter.cpp	1502	8	0	0	0	8	1502			named
-127	src/Code/Libraries/Source/Apt/AptLoad.cpp	1502	8	0	0	0	8	1502			named
-128	src/Code/Libraries/Source/GameSpy/GameSpy/peer/peerSB.c	1494	7	0	0	0	7	1494			named
-129	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DShader/W3DScreenBWZoomFilter.cpp	1494	3	1	0	0	2	1056			named
-130	src/Code/GameEngine/Source/GameNetwork/GameInfo.cpp	1488	7	2	1	0	4	975			named
-131	src/Code/GameEngine/Source/GameLogic/Object/Contain/OpenContain.cpp	1484	10	2	1	0	7	1209			named
-132	src/Code/GameEngine/Source/GameLogic/AI/ai.cpp	1478	14	0	4	1	9	1013	91.8		named
-133	src/Code/GameEngine/Source/GameClient/Gui/IMEManager.cpp	1453	6	0	0	0	6	1453			named
-134	src/Code/Libraries/Source/GameSpy/GameSpy/chat/chatMain.c	1451	6	0	0	0	6	1451			named
-135	src/Code/GameEngine/Source/GameClient/GlobalLanguage.cpp	1446	4	2	0	0	2	498			named
-136	src/Code/GameEngine/Source/GameClient/Gui/GameWindowManagerScript.cpp	1444	5	0	0	0	5	1444			named
-137	src/Code/GameEngine/Source/GameLogic/Object/WeaponSet.cpp	1442	5	0	0	0	5	1442			named
-138	src/Code/Libraries/Source/WWVegas/WW3D2/part_ldr.cpp	1438	5	3	1	0	1	768			named
-139	src/Code/GameEngine/Source/Common/System/GameMemory.cpp	1436	9	0	0	0	9	1436			named
-140	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/DozerAIUpdate.cpp	1413	7	0	0	0	7	1413			named
-141	src/Code/Libraries/Source/Apt/AptObject/AptScriptColour.cpp	1412	3	0	0	0	3	1412			named
-142	src/Code/GameEngine/Source/GameLogic/Object/Behavior/BridgeBehavior.cpp	1394	9	0	0	0	9	1394			named
-143	src/Code/GameEngine/Source/GameNetwork/GameSpy/Chat.cpp	1393	3	0	2	0	1	674			named
-144	src/Code/Libraries/Source/profile/profile_cmd.cpp	1391	1	0	0	0	1	1391			named
-145	src/Code/Libraries/Source/WWVegas/WWLib/pk.cpp	1390	3	0	0	0	3	1390			named
-146	src/Code/GameEngine/Source/GameLogic/System/GameLogic.cpp	1383	12	0	0	0	12	1383			named
-147	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	1382	16	0	0	2	14	1092	84.7		named
-148	src/Code/GameEngineDevice/Source/MilesAudioDevice/MilesAudioManager.cpp	1365	18	0	0	0	18	1365			named
-149	src/Code/GameEngine/Source/Common/RTS/ActionManager.cpp	1359	4	0	0	0	4	1359			named
-150	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Menus/WOLLoginMenu.cpp	1358	8	0	0	0	8	1358			named
-151	src/Code/GameEngine/Source/GameLogic/Object/Behavior/SpawnBehavior.cpp	1339	9	2	1	2	4	651	86.2		named
-152	src/Code/GameEngine/Source/Common/GameEngine.cpp	1328	22	0	0	0	22	1328			named
-153	src/unk/O0055A0DD.cpp	1317	3	0	0	0	3	1317			unk
-154	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DScriptedModelDraw.cpp	1312	11	0	0	0	11	1312			named
-155	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldRegion.cpp	1307	22	1	1	0	20	1137			named
-156	src/unk/G004AFC5F.cpp	1283	3	3	0	0	0	0			unk
-157	src/Code/GameEngine/Source/GameNetwork/LANAPI.cpp	1244	5	0	0	0	5	1244			named
-158	src/Code/GameEngine/Source/GameNetwork/PortNegotiationSchema.cpp	1243	6	0	0	0	6	1243			named
+113	src/Code/GameEngine/Source/GameNetwork/FirewallHelper.cpp	1649	7	0	0	0	7	1649			named
+114	src/Code/Libraries/Source/Apt/AptDisplayList.cpp	1644	4	0	0	0	4	1644			named
+115	src/Code/GameEngine/Source/GameClient/Gui/GameWindowTransitions.cpp	1623	10	2	0	0	8	1274			named
+116	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DMouse.cpp	1617	12	0	0	0	12	1617			named
+117	src/Code/Libraries/Source/WWVegas/WW3D2/agg_def.cpp	1590	5	0	0	0	5	1590			named
+118	src/Code/Libraries/Source/WWVegas/WW3D2/dxwrapper.cpp	1562	8	0	0	0	8	1562			named
+119	src/Code/Libraries/Source/WWVegas/WW3D2/matinfo.cpp	1551	7	2	0	0	5	716			named
+120	src/unk/G005D9D81.cpp	1547	4	0	0	0	4	1547			unk
+121	src/Code/GameEngine/Source/Common/Thing/ThingTemplate.cpp	1528	11	0	0	0	11	1528			named
+122	src/Code/GameEngine/Source/GameLogic/Object/Update/BoneFXUpdate.cpp	1521	6	0	0	0	6	1521			named
+123	src/Code/Libraries/Source/debug/debug_except.cpp	1515	4	0	0	0	4	1515			named
+124	src/Code/GameEngine/Source/GameLogic/Object/Update/RubbleRiseUpdate.cpp	1512	4	0	0	0	4	1512			named
+125	src/Code/GameEngine/Source/GameLogic/System/ObjectFilter.cpp	1502	8	0	0	0	8	1502			named
+126	src/Code/Libraries/Source/Apt/AptLoad.cpp	1502	8	0	0	0	8	1502			named
+127	src/Code/Libraries/Source/GameSpy/GameSpy/peer/peerSB.c	1494	7	0	0	0	7	1494			named
+128	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DShader/W3DScreenBWZoomFilter.cpp	1494	3	1	0	0	2	1056			named
+129	src/Code/GameEngine/Source/GameNetwork/GameInfo.cpp	1488	7	2	1	0	4	975			named
+130	src/Code/GameEngine/Source/GameLogic/Object/Contain/OpenContain.cpp	1484	10	2	1	0	7	1209			named
+131	src/Code/GameEngine/Source/GameLogic/AI/ai.cpp	1478	14	0	4	1	9	1013	91.8		named
+132	src/Code/GameEngine/Source/GameClient/Gui/IMEManager.cpp	1453	6	0	0	0	6	1453			named
+133	src/Code/Libraries/Source/GameSpy/GameSpy/chat/chatMain.c	1451	6	0	0	0	6	1451			named
+134	src/Code/GameEngine/Source/GameClient/GlobalLanguage.cpp	1446	4	2	0	0	2	498			named
+135	src/Code/GameEngine/Source/GameClient/Gui/GameWindowManagerScript.cpp	1444	5	0	0	0	5	1444			named
+136	src/Code/GameEngine/Source/GameLogic/Object/WeaponSet.cpp	1442	5	0	0	0	5	1442			named
+137	src/Code/Libraries/Source/WWVegas/WW3D2/part_ldr.cpp	1438	5	3	1	0	1	768			named
+138	src/Code/GameEngine/Source/Common/System/GameMemory.cpp	1436	9	0	0	0	9	1436			named
+139	src/Code/GameEngine/Source/GameLogic/Object/Update/AIUpdate/DozerAIUpdate.cpp	1413	7	0	0	0	7	1413			named
+140	src/Code/Libraries/Source/Apt/AptObject/AptScriptColour.cpp	1412	3	0	0	0	3	1412			named
+141	src/Code/GameEngine/Source/GameLogic/Object/Behavior/BridgeBehavior.cpp	1394	9	0	0	0	9	1394			named
+142	src/Code/GameEngine/Source/GameNetwork/GameSpy/Chat.cpp	1393	3	0	2	0	1	674			named
+143	src/Code/Libraries/Source/profile/profile_cmd.cpp	1391	1	0	0	0	1	1391			named
+144	src/Code/Libraries/Source/WWVegas/WWLib/pk.cpp	1390	3	0	0	0	3	1390			named
+145	src/Code/GameEngine/Source/GameLogic/System/GameLogic.cpp	1383	12	0	0	0	12	1383			named
+146	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	1382	16	0	0	2	14	1092	84.7		named
+147	src/Code/GameEngineDevice/Source/MilesAudioDevice/MilesAudioManager.cpp	1365	18	0	0	0	18	1365			named
+148	src/Code/GameEngine/Source/Common/RTS/ActionManager.cpp	1359	4	0	0	0	4	1359			named
+149	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Menus/WOLLoginMenu.cpp	1358	8	0	0	0	8	1358			named
+150	src/Code/GameEngine/Source/GameLogic/Object/Behavior/SpawnBehavior.cpp	1339	9	2	1	2	4	651	86.2		named
+151	src/Code/GameEngine/Source/Common/GameEngine.cpp	1328	22	0	0	0	22	1328			named
+152	src/unk/O0055A0DD.cpp	1317	3	0	0	0	3	1317			unk
+153	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DScriptedModelDraw.cpp	1312	11	0	0	0	11	1312			named
+154	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldRegion.cpp	1307	22	1	1	0	20	1137			named
+155	src/unk/G004AFC5F.cpp	1283	3	3	0	0	0	0			unk
+156	src/Code/GameEngine/Source/GameNetwork/LANAPI.cpp	1244	5	0	0	0	5	1244			named
+157	src/Code/GameEngine/Source/GameNetwork/PortNegotiationSchema.cpp	1243	6	0	0	0	6	1243			named
+158	src/Code/GameEngine/Source/GameClient/Gui/Gadget/GadgetPushButton.cpp	1243	1	0	0	0	1	1243			named
 159	src/unk/O000A3E43.cpp	1241	3	0	0	0	3	1241			unk
 160	src/Code/Libraries/Source/Apt/AptValue.cpp	1235	7	0	0	0	7	1235			named
 161	src/Code/GameEngine/Source/GameNetwork/GameSpy/StagingRoomGameInfo.cpp	1231	5	2	0	0	3	693			named
