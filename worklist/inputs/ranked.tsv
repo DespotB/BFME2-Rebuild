@@ -1,4 +1,4 @@
-# generated=2026-12-17 standalone=3152b04b8a9679b97f2fdffd2c819d184222f321
+# generated=2026-12-18 standalone=90b010b700defe7e033c54f1d9f153f5484415b2
 referrers	state	rva	file	symbol	first_referrer
 35	owned:MISSING	0x00225301	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp	?bfmeSetText@AptPlayer@@QAEXABVAsciiString@@ABVUnicodeString@@_N@Z	src/Code/GameEngine/Source/GameClient/Gui/AptPlayer.cpp
 28	owned:MISSING	0x0004233A	src/unk/G000421F2.cpp	?Inv_Sqrt@WWMath@@SIMM@Z	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/BaseHeightMap.cpp
