@@ -1,4 +1,4 @@
-# measured_utc=2026-12-18T01:00:23Z revision=47bb66a0bf32afe8c51db5f86b6a7490d110b249 ready=51 candidates=1921 already_applied=1249 conflicts=226 unknown_no_source=2028 baseline=pinned
+# measured_utc=2026-12-18T01:07:57Z revision=6452908eb925ff8bd97a5622d7ef4f5e5c24ab40 ready=51 candidates=1921 already_applied=1249 conflicts=226 unknown_no_source=2028 baseline=pinned
 declaring_qualified_class	derived_name	offset	width	source_kind	locator
 AIAttackMoveToState	m_retryCount	0x5c	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp AIAttackMoveToState::update m_unk0x5C
 AIFollowPathState	m_index	0x4c	4	zh:matched-body	src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp AIFollowPathState::onEnter m_unk0x4C;src/Code/GameEngine/Source/GameLogic/AI/AIStates.cpp AIFollowPathState::update m_unk0x4C
