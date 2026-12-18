@@ -1,4 +1,4 @@
-# measured_utc=2026-12-18T15:10:06Z revision=be13714e87bcebbccf780de545c13acf20c88c99 defect_tus=1141 defect_bytes=804532 wrong_reference=356 misnamed=217 partial=101 unproven_match=4200 unproven_unmeasured=0 forcers=historical(3152b04b8a96)
+# measured_utc=2026-12-18T20:35:18Z revision=90b010b700defe7e033c54f1d9f153f5484415b2 defect_tus=1142 defect_bytes=804544 wrong_reference=356 misnamed=217 partial=101 unproven_match=4202 unproven_unmeasured=0 forcers=historical(3152b04b8a96)
 rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match	unproven_match_bytes	partial_min_pct	forcer_holds	category
 1	src/Code/Libraries/Source/Apt/AptActionInterpreter.cpp	18886	58	0	0	0	58	18886			named
 2	src/nbench/Benchmark/nbench1.c	15297	42	0	0	0	42	15297			named
@@ -405,10 +405,10 @@ rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match
 403	src/unk/O00461EA0.cpp	395	2	0	0	0	2	395			unk
 404	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptQuitMenu.cpp	394	8	0	0	0	8	394			named
 405	src/Code/GameEngine/Source/GameLogic/Object/Update/BattlePlanUpdate.cpp	394	3	2	0	0	1	17			named
-406	src/unk/O004B68B6.cpp	390	2	0	0	0	2	390			unk
-407	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/AODHordeContain.cpp	389	2	1	0	0	1	72			named
-408	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Menus/OptionsMenu.cpp	388	2	0	0	0	2	388			named
-409	src/Code/GameEngine/Source/GameLogic/System/ArmySummaryEntry.cpp	385	6	0	1	0	5	360			named
+406	src/Code/GameEngine/Source/GameLogic/System/ArmySummaryEntry.cpp	391	7	0	1	0	6	366			named
+407	src/unk/O004B68B6.cpp	390	2	0	0	0	2	390			unk
+408	src/Code/GameEngine/Source/GameLogic/Object/Contain/HordeContain/AODHordeContain.cpp	389	2	1	0	0	1	72			named
+409	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Menus/OptionsMenu.cpp	388	2	0	0	0	2	388			named
 410	src/unk/O0050B32D.cpp	385	3	0	0	0	3	385			unk
 411	src/Code/GameEngineDevice/Source/W3DDevice/Common/System/W3DRadar.cpp	381	1	0	0	0	1	381			named
 412	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DDebrisDraw.cpp	380	3	0	0	0	3	380			named
@@ -1139,5 +1139,6 @@ rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match
 1137	src/unk/G0051E2B7.cpp	6	1	0	0	0	1	6			unk
 1138	src/unk/O00200BBA.cpp	6	1	0	0	0	1	6			unk
 1139	src/unk/O0020D4E3.cpp	6	1	0	0	0	1	6			unk
-1140	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDPalantir.cpp	4	1	0	1	0	0	0			named
-1141	src/unk/G001D7520.cpp	3	1	0	1	0	0	0			unk
+1140	src/unk/O00417AB8.cpp	6	1	0	0	0	1	6			unk
+1141	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDPalantir.cpp	4	1	0	1	0	0	0			named
+1142	src/unk/G001D7520.cpp	3	1	0	1	0	0	0			unk

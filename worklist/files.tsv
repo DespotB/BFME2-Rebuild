@@ -1,4 +1,4 @@
-# measured_utc=2026-12-18T15:10:06Z revision=be13714e87 finished_files=1014
+# measured_utc=2026-12-18T20:35:18Z revision=90b010b700 finished_files=1014
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/Common/RTS/MpGameRules.cpp	2	1	160	3	real	0
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
@@ -338,6 +338,7 @@ src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDCommandBu
 src/stlport-4.6/STLport-4.6/src/fstream.cpp	26	8	508	0	none	0
 src/Code/GameEngine/Source/Common/System/DataChunk.cpp	50	8	643	0	real	0
 src/Code/GameEngine/Source/GameClient/Gui/ControlBar/RadialWindowController.cpp	11	8	685	0	real	0
+src/Code/GameEngine/Source/GameLogic/System/ArmySummaryEntry.cpp	20	8	848	0	real	1
 src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder_cell.cpp	26	8	859	0	real	0
 src/Code/GameEngine/Source/GameLogic/System/CrateSystem.cpp	14	8	1023	0	real	7
 src/Code/GameEngine/Source/GameLogic/System/DelayedExperienceLevelGrantSystem.cpp	10	8	1286	0	real	0
@@ -353,7 +354,6 @@ src/Code/GameEngine/Source/GameNetwork/GameSpy/MainMenuUtils.cpp	21	9	3553	2	non
 src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDArmyUnitSwapperMovieClip.cpp	33	9	247	1	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp	63	9	1911	1	real	0
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/AutoResolve/LivingWorldAutoResolveBattleBonus.cpp	12	9	406	0	real	1
-src/Code/GameEngine/Source/GameLogic/System/ArmySummaryEntry.cpp	20	9	854	0	real	1
 src/Code/GameEngine/Source/GameLogic/System/LightPointSystem.cpp	10	9	867	0	real	0
 src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptOnlineQuickMatch.cpp	28	9	6919	0	real	0
 src/Code/GameEngine/Source/Common/INI/inihelp.cpp	47	10	1260	6	real	1
@@ -1843,6 +1843,7 @@ src/unk/G002D9487.cpp	6	5	71	0	address-named	0
 src/unk/G0024A7B0.cpp	92	5	72	0	address-named	0
 src/unk/O00668070.cpp	5	5	72	0	address-named	0
 src/unk/G00007AF3.cpp	5	5	81	0	address-named	0
+src/unk/G00075295.cpp	11	5	87	0	address-named	3
 src/unk/G00658620.cpp	5	5	94	0	address-named	0
 src/unk/G000179B0.cpp	6	5	100	0	address-named	0
 src/unk/G003B93BC.cpp	9	5	101	0	address-named	0
@@ -1901,7 +1902,6 @@ src/unk/G00376CA2.cpp	6	6	66	0	address-named	0
 src/unk/G00094A94.cpp	7	6	68	0	address-named	0
 src/unk/G0033F14C.cpp	7	6	80	0	address-named	0
 src/unk/G002E6A93.cpp	7	6	81	0	address-named	0
-src/unk/G00075295.cpp	11	6	93	0	address-named	3
 src/unk/G00330C05.cpp	6	6	102	0	address-named	0
 src/unk/G001E3478.cpp	10	6	129	0	address-named	0
 src/unk/G0023D0E3.cpp	14	6	190	0	address-named	0
@@ -2110,6 +2110,7 @@ src/unk/O005E187A.cpp	17	16	649	0	address-named	0
 src/unk/O00576F48.cpp	16	16	972	0	address-named	0
 src/unk/O003A7BEA.cpp	21	16	1085	0	address-named	2
 src/unk/O00503D4E.cpp	19	16	1407	0	address-named	0
+src/unk/O00417AB8.cpp	17	16	1416	0	address-named	0
 src/unk/O0008EE9E.cpp	18	16	1663	0	address-named	0
 src/unk/G0002B290.cpp	16	16	1878	0	address-named	0
 src/unk/O003ECCD0.cpp	24	17	1521	4	address-named	2
@@ -2117,7 +2118,6 @@ src/unk/G0055D976.cpp	21	17	3606	2	address-named	0
 src/unk/G005480E8.cpp	18	17	1940	1	address-named	0
 src/unk/G00656C70.cpp	17	17	605	0	address-named	0
 src/unk/O005C3975.cpp	17	17	1172	0	address-named	0
-src/unk/O00417AB8.cpp	17	17	1422	0	address-named	0
 src/unk/O0008FC63.cpp	18	18	795	0	address-named	1
 src/unk/O006A7BF0.cpp	18	18	1435	0	address-named	0
 src/unk/O00528240.cpp	21	18	1516	0	address-named	0
