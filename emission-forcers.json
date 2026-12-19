@@ -4415,7 +4415,7 @@
   }
  ],
  "census_policy_version": 1,
- "comparable_input_digest": "ece85a89581c284f44a54b8ead3a579ba42e8f44b0558e73c53b3580b607f346",
+ "comparable_input_digest": "dc1eab228913c450594933932a275c9449539b50fadcf17f8677f8666a8881c2",
  "comparable_inputs": {
   "baseline_sha256": "f008b587570bad693981dc7218588c81d192a1e064b0f7f861539c51156a7640",
   "census_policy_version": 1,
@@ -4423,9 +4423,9 @@
   "include_tree": "ebba48322d71276e6588c7cffa5442c3d561c28e",
   "retail_data_roots_digest": "0ac1d1f5203e2184633a91b45517abb5c5276604e1ce967df9725404a9a267aa",
   "retained_ref_projection_digest": null,
-  "src_tree": "f597c2f2e7419ead545ceee94b0881f417e13770"
+  "src_tree": "c920f6e4cd798969faede8295e5c35d14ca1340b"
  },
- "content_sha256": "5b3a02c4d61529e7039acd32384d26b352725957579e1e27e904ef83b9d4f96f",
+ "content_sha256": "be1d02933f8d88705cf5a54195ab44d5a2208aeb4a488160c061c20798d146a1",
  "counts": {
   "DEAD_NOOP": 1,
   "LOAD_BEARING_HOLD": 184,
@@ -8460,7 +8460,7 @@
   ],
   [
    "src/Code/GameEngineDevice/Source/MilesAudioDevice/MilesStreamHandleWrapperImplementation.cpp",
-   "ce68daabad2251806fbf71e2330a88b7cba2ff26",
+   "d97aa2c58bb2a95a74e424cbee620b2bab03192b",
    "e98f48ad2e1d67e9e9527e3f21e4df556386159f4727f95ff4adf2e136814ec2",
    "bcb07aeeedca765856e430b6ee252dfbbe44489de8e656d2b938b4dd7defa7ae"
   ],
@@ -8550,7 +8550,7 @@
   ],
   [
    "src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DHordeModelDraw.cpp",
-   "e30f746b426fc48ea6fac10af18afb167a84e1b4",
+   "60436a94f9765045e12a7d535661c6bbb0ffe314",
    "c1b42fcb21f6889c2c100db1464eeb25052a60808c6e228fe5108798b4ffcb00",
    "11d6d46b4dca92caff8663e8c92cf9af927700f6592e1fb708f1a361b9ee42f4"
   ],
@@ -11190,7 +11190,7 @@
   ],
   [
    "src/unk/G0006E153.cpp",
-   "5cec3cf26fce3a61c345b2aeab41e32b801fc1d2",
+   "82245a642dedf3a6f183faea2cac90a3c37a4e07",
    "a9c53d75617e6ca9fdf17f8a280dce9ff2b0ce98bbb3fa536496498a8754ff34",
    "232e6c6c4193552ee4a12785378b342a8c8a746a2a5f069d5bf2ef0fb8226277"
   ],
@@ -11226,7 +11226,7 @@
   ],
   [
    "src/unk/G00075295.cpp",
-   "2a967159de6ea5ce6381bba59f2049ed891ef7ef",
+   "d7eacdc0d95dc1786b6134209a604dfe9bfffb64",
    "a212c95e1b9a0574a24b75a3071ca7974648205768d21f449dc9585d247ececb",
    "fdcee885b047db8f701f65a3d6abfd414f922baaee855daa0d62b46267012d65"
   ],
@@ -12894,8 +12894,8 @@
   ],
   [
    "src/unk/G002C8E52.cpp",
-   "c665f41b24d7d5c3857bc70e86ec7855f0655574",
-   "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "399075594e57955e73e95c1870f758ec548154ca",
+   "f158ffc0317cc62a8e12c5e0048e3b4ecdf186f9c5ae941f435c0abccdabdb25",
    "232e6c6c4193552ee4a12785378b342a8c8a746a2a5f069d5bf2ef0fb8226277"
   ],
   [
@@ -15228,7 +15228,7 @@
   ],
   [
    "src/unk/G004FD9EA.cpp",
-   "53198438f7d4b494ba9c76b2a242f1714fc89ba4",
+   "40b977dfe5ddbac84ac35291f9503098193b81e3",
    "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
    "232e6c6c4193552ee4a12785378b342a8c8a746a2a5f069d5bf2ef0fb8226277"
   ],
@@ -15276,7 +15276,7 @@
   ],
   [
    "src/unk/G005088C8.cpp",
-   "10281e5e1a46bc655684bb0a78ae72d59d63743e",
+   "8e8979de4da25d1068b8ebfa8ad77c11f519539e",
    "e899b2dbbb8644a182869251740191da083e27cb4447df6e4825674269c0458c",
    "232e6c6c4193552ee4a12785378b342a8c8a746a2a5f069d5bf2ef0fb8226277"
   ],
@@ -15780,8 +15780,8 @@
   ],
   [
    "src/unk/G0056B767.cpp",
-   "ffa518aee527e024f65f86c11ddcc63119ce88c4",
-   "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "0894211b8f928054a30cc387510162fa29943462",
+   "c31d1e06ab53f71c3d9a0fee6e1c8017f6652ffc978cd5bde241ff2424d3b5ad",
    "232e6c6c4193552ee4a12785378b342a8c8a746a2a5f069d5bf2ef0fb8226277"
   ],
   [
@@ -20136,7 +20136,7 @@
   ],
   [
    "src/unk/O00417AB8.cpp",
-   "0cc15208769c369062fd4f6217202349017a1eea",
+   "739e1b41f26223327e45f548c34de761694f8feb",
    "c31d1e06ab53f71c3d9a0fee6e1c8017f6652ffc978cd5bde241ff2424d3b5ad",
    "11d6d46b4dca92caff8663e8c92cf9af927700f6592e1fb708f1a361b9ee42f4"
   ],
@@ -23897,17 +23897,17 @@
    "2110882e1f9d57f5c49a669b61775a38aab005a3f43fa34393e6af4d0b98abd8"
   ]
  ],
- "measured_roster_digest": "559c3a21cc30a8f768713e65bd503c531c80d4e94646b4cf61c12c7a38146506",
+ "measured_roster_digest": "90670ecab7d0274f2c3d855050692e75d89f5c609649dffaaa5564587cf51871",
  "nightly_status": "partial",
  "notes": [],
- "object_set_sha256": "a57755964edee300cbc82014f46e6b94f0aa4a4545340fa0554e2792923d39d6",
+ "object_set_sha256": "6de97a1c83d374927763921d7a6b1873d7758c28edeb385b8b18f6ed829418f1",
  "projection": {
   "complete": false,
   "digest": null,
   "reason": "no retained reference-base projection was supplied"
  },
- "revision": "90b010b700defe7e033c54f1d9f153f5484415b2",
+ "revision": "bba88260cbfd8a0c3351ea3ed5a510ab91a2d601",
  "run_attempt": "1",
- "run_id": "50385475551",
+ "run_id": "50532802744",
  "schema": "bfme2-emission-forcers/1"
 }
