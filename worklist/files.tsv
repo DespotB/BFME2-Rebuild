@@ -1,4 +1,4 @@
-# measured_utc=2026-12-19T07:16:13Z revision=4b51b2d187 finished_files=1014
+# measured_utc=2026-12-19T07:19:13Z revision=f2df6f392e finished_files=1014
 file	owned_functions	not_yet_matched	bytes_not_yet_matched	link_referrers_waiting	class_header	tried_not_matching
 src/Code/GameEngine/Source/Common/RTS/MpGameRules.cpp	2	1	160	3	real	0
 src/Code/GameEngine/Source/GameNetwork/LANGameInfo.cpp	27	1	812	3	real	0
@@ -552,9 +552,9 @@ src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldTutorial.cpp	
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldCampaign.cpp	38	34	2624	1	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/GUI/W3DAptAux.cpp	48	34	7089	0	real	0
 src/Code/GameEngine/Source/GameLogic/Object/CreateAHeroHero.cpp	90	35	8955	3	real	3
+src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DHordeModelDraw.cpp	51	35	6666	1	real	0
 src/Code/GameEngineDevice/Source/W3DDevice/GameClient/WorldHeightMap.cpp	84	35	8971	1	real	0
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldScoreKeeper.cpp	40	36	4520	1	real	0
-src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DHordeModelDraw.cpp	51	36	6672	1	real	0
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldScenario.cpp	36	36	2359	0	real	0
 src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldBuilding.cpp	41	37	3056	3	real	0
 src/Code/GameEngine/Source/GameLogic/Object/Contain/OpenContain.cpp	110	39	7593	40	real	3
@@ -1579,6 +1579,7 @@ src/unk/G0049CB5F.cpp	3	3	19	0	address-named	0
 src/unk/G00238D8D.cpp	4	3	20	0	address-named	0
 src/unk/G001EADF0.cpp	14	3	21	0	address-named	0
 src/unk/G0053B8DE.cpp	4	3	21	0	address-named	0
+src/unk/G0006E153.cpp	7	3	22	0	address-named	0
 src/unk/G00406D51.cpp	3	3	22	0	address-named	0
 src/unk/G00042F57.cpp	13	3	24	0	address-named	0
 src/unk/O0057539C.cpp	3	3	24	0	address-named	0
@@ -1609,6 +1610,7 @@ src/unk/G00599F51.cpp	3	3	35	0	address-named	0
 src/unk/G004E729B.cpp	3	3	37	0	address-named	0
 src/unk/G000F0BD7.cpp	4	3	39	0	address-named	0
 src/unk/G001FD190.cpp	3	3	39	0	address-named	0
+src/unk/G004FD9EA.cpp	4	3	39	0	address-named	0
 src/unk/O005D4E63.cpp	3	3	40	0	address-named	0
 src/unk/G006E0020.cpp	4	3	42	0	address-named	0
 src/unk/O000A1664.cpp	6	3	42	0	address-named	0
@@ -1738,7 +1740,6 @@ src/unk/G0053997D.cpp	4	4	26	0	address-named	0
 src/unk/G0031A9CE.cpp	4	4	30	0	address-named	0
 src/unk/G006DBB20.cpp	19	4	30	0	address-named	2
 src/unk/G00513819.cpp	4	4	31	0	address-named	0
-src/unk/G0006E153.cpp	7	4	32	0	address-named	0
 src/unk/G0008E112.cpp	6	4	34	0	address-named	0
 src/unk/G00373C81.cpp	4	4	35	0	address-named	0
 src/unk/G002C5803.cpp	4	4	36	0	address-named	0
@@ -1749,7 +1750,6 @@ src/unk/G002CEF80.cpp	4	4	42	0	address-named	0
 src/unk/G002A98F2.cpp	4	4	43	0	address-named	0
 src/unk/G0037E15E.cpp	4	4	44	0	address-named	0
 src/unk/G004E9FFD.cpp	4	4	44	0	address-named	0
-src/unk/G004FD9EA.cpp	4	4	45	0	address-named	0
 src/unk/G0044E5B8.cpp	4	4	47	0	address-named	0
 src/unk/O000A08F1.cpp	7	4	48	0	address-named	0
 src/unk/G003915EA.cpp	4	4	50	0	address-named	0
