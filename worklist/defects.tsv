@@ -1,4 +1,4 @@
-# measured_utc=2026-12-19T10:19:54Z revision=a3ece2baa1760724e541c24f15f6138c7831436c defect_tus=1145 defect_bytes=804594 wrong_reference=356 misnamed=217 partial=101 unproven_match=4209 unproven_unmeasured=0 forcers=historical(90b010b700de)
+# measured_utc=2026-12-19T10:19:57Z revision=bba88260cbfd8a0c3351ea3ed5a510ab91a2d601 defect_tus=1146 defect_bytes=804612 wrong_reference=356 misnamed=217 partial=101 unproven_match=4211 unproven_unmeasured=0 forcers=historical(90b010b700de)
 rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match	unproven_match_bytes	partial_min_pct	forcer_holds	category
 1	src/Code/Libraries/Source/Apt/AptActionInterpreter.cpp	18886	58	0	0	0	58	18886			named
 2	src/nbench/Benchmark/nbench1.c	15297	42	0	0	0	42	15297			named
@@ -1116,32 +1116,33 @@ rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match
 1114	src/Code/Libraries/Source/WWVegas/WWLib/thread.cpp	15	1	0	0	0	1	15			named
 1115	src/unk/G0008523A.cpp	15	1	0	0	0	1	15			unk
 1116	src/unk/O00104D97.cpp	13	1	0	1	0	0	0			unk
-1117	src/Code/GameEngine/Source/GameLogic/System/DelayedExperienceLevelGrantSystem.cpp	12	1	0	0	0	1	12			named
-1118	src/Code/GameEngineDevice/Source/MilesAudioDevice/MilesAudioCache.cpp	12	1	0	0	0	1	12			named
-1119	src/unk/O0008FC63.cpp	12	1	0	1	0	0	0			unk
-1120	src/unk/G001F34F6.cpp	11	1	0	0	0	1	11			unk
-1121	src/unk/G003B94CD.cpp	11	1	0	0	0	1	11			unk
-1122	src/Code/GameEngine/Source/GameLogic/AI/GroupOrders/MoveToGroupOrder.cpp	10	1	0	0	0	1	10			named
-1123	src/Code/Libraries/Source/WWVegas/WW3D2/fxshadergeometry.cpp	10	1	0	0	0	1	10			named
-1124	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMessageBoxMovieClip.cpp	8	1	0	0	0	1	8			named
-1125	src/Code/GameEngine/Source/Common/Audio/GameAudio.cpp	7	1	0	0	0	1	7			named
-1126	src/Code/GameEngine/Source/GameLogic/Object/WeaponEffects/ProjectileNugget.cpp	7	1	0	1	0	0	0			named
-1127	src/unk/G0006577F.cpp	7	1	0	0	1	0	0	34.5		unk
-1128	src/unk/G000D1A9A.cpp	7	1	0	0	0	1	7			unk
-1129	src/Code/GameEngine/Source/GameClient/LivingWorld/LivingWorld.cpp	6	1	0	1	0	0	0			named
-1130	src/fesl/source/hubsingle.cpp	6	1	0	0	0	1	6			named
-1131	src/unk/G000E0E64.cpp	6	1	0	0	0	1	6			unk
-1132	src/unk/G00171522.cpp	6	1	0	0	0	1	6			unk
-1133	src/unk/G001EF348.cpp	6	1	0	0	0	1	6			unk
-1134	src/unk/G00215C48.cpp	6	1	0	0	0	1	6			unk
-1135	src/unk/G0029A23E.cpp	6	1	0	0	0	1	6			unk
-1136	src/unk/G002C8E52.cpp	6	1	0	0	0	1	6			unk
-1137	src/unk/G00376D10.cpp	6	1	0	0	0	1	6			unk
-1138	src/unk/G004FD9EA.cpp	6	1	0	0	0	1	6			unk
-1139	src/unk/G0051E2B7.cpp	6	1	0	0	0	1	6			unk
-1140	src/unk/G0056B767.cpp	6	1	0	0	0	1	6			unk
-1141	src/unk/O00200BBA.cpp	6	1	0	0	0	1	6			unk
-1142	src/unk/O0020D4E3.cpp	6	1	0	0	0	1	6			unk
-1143	src/unk/O00417AB8.cpp	6	1	0	0	0	1	6			unk
-1144	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDPalantir.cpp	4	1	0	1	0	0	0			named
-1145	src/unk/G001D7520.cpp	3	1	0	1	0	0	0			unk
+1117	src/unk/O00417AB8.cpp	12	2	0	0	0	2	12			unk
+1118	src/Code/GameEngine/Source/GameLogic/System/DelayedExperienceLevelGrantSystem.cpp	12	1	0	0	0	1	12			named
+1119	src/Code/GameEngineDevice/Source/MilesAudioDevice/MilesAudioCache.cpp	12	1	0	0	0	1	12			named
+1120	src/Code/GameEngineDevice/Source/MilesAudioDevice/MilesStreamHandleWrapperImplementation.cpp	12	1	0	0	0	1	12			named
+1121	src/unk/O0008FC63.cpp	12	1	0	1	0	0	0			unk
+1122	src/unk/G001F34F6.cpp	11	1	0	0	0	1	11			unk
+1123	src/unk/G003B94CD.cpp	11	1	0	0	0	1	11			unk
+1124	src/Code/GameEngine/Source/GameLogic/AI/GroupOrders/MoveToGroupOrder.cpp	10	1	0	0	0	1	10			named
+1125	src/Code/Libraries/Source/WWVegas/WW3D2/fxshadergeometry.cpp	10	1	0	0	0	1	10			named
+1126	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMessageBoxMovieClip.cpp	8	1	0	0	0	1	8			named
+1127	src/Code/GameEngine/Source/Common/Audio/GameAudio.cpp	7	1	0	0	0	1	7			named
+1128	src/Code/GameEngine/Source/GameLogic/Object/WeaponEffects/ProjectileNugget.cpp	7	1	0	1	0	0	0			named
+1129	src/unk/G0006577F.cpp	7	1	0	0	1	0	0	34.5		unk
+1130	src/unk/G000D1A9A.cpp	7	1	0	0	0	1	7			unk
+1131	src/Code/GameEngine/Source/GameClient/LivingWorld/LivingWorld.cpp	6	1	0	1	0	0	0			named
+1132	src/fesl/source/hubsingle.cpp	6	1	0	0	0	1	6			named
+1133	src/unk/G000E0E64.cpp	6	1	0	0	0	1	6			unk
+1134	src/unk/G00171522.cpp	6	1	0	0	0	1	6			unk
+1135	src/unk/G001EF348.cpp	6	1	0	0	0	1	6			unk
+1136	src/unk/G00215C48.cpp	6	1	0	0	0	1	6			unk
+1137	src/unk/G0029A23E.cpp	6	1	0	0	0	1	6			unk
+1138	src/unk/G002C8E52.cpp	6	1	0	0	0	1	6			unk
+1139	src/unk/G00376D10.cpp	6	1	0	0	0	1	6			unk
+1140	src/unk/G004FD9EA.cpp	6	1	0	0	0	1	6			unk
+1141	src/unk/G0051E2B7.cpp	6	1	0	0	0	1	6			unk
+1142	src/unk/G0056B767.cpp	6	1	0	0	0	1	6			unk
+1143	src/unk/O00200BBA.cpp	6	1	0	0	0	1	6			unk
+1144	src/unk/O0020D4E3.cpp	6	1	0	0	0	1	6			unk
+1145	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDPalantir.cpp	4	1	0	1	0	0	0			named
+1146	src/unk/G001D7520.cpp	3	1	0	1	0	0	0			unk
