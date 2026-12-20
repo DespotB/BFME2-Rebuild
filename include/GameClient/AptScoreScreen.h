@@ -54,6 +54,7 @@ public:
 	void objectiveChecked(int index, char *result, bool skip);	// Apt query "objectiveChecked%d"
 	void InitGadgets(const char *name, void *argument, GameWindow *window);
 	void heroVetUpgrade(int index, char *result, bool skip);	// Apt query "heroVetUpgrade%d"
+	virtual WindowMsgHandledType input(unsigned int, unsigned int, unsigned int) { return MSG_IGNORED; }	// primary slot 1: the screen takes no input of its own
 	virtual bool aptSlot11() { return false; }		// primary slot 11: the screen's default answer
 	virtual void rva0051BF2D();						// primary slot 12: finishes the screen once the +0x284 flag was already set
 	virtual void aptSlot13() {}						// primary slot 13: nothing to do
