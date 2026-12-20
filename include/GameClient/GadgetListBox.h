@@ -146,7 +146,6 @@ struct TextAndColor
 	UnicodeString string;	// +0x0
 	int color;				// +0x4
 
-	TextAndColor() : color(0) {}
 	~TextAndColor() {}
 };
 
