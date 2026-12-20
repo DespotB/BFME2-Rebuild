@@ -170,7 +170,9 @@ void CompositeRenderObjClass::Update_Obj_Space_Bounding_Volumes(void)
 	robj->Get_Obj_Space_Bounding_Sphere(ObjSphere);
 	robj->Get_Obj_Space_Bounding_Box(obj_aabox);
 	robj->Release_Ref();
-	box.Init(obj_aabox);
+	// Retail inlines MinMaxAABoxClass::Init here, so it is written out.
+	box.MinCorner = obj_aabox.Center - obj_aabox.Extent;
+	box.MaxCorner = obj_aabox.Center + obj_aabox.Extent;
 
 	for (i = 1; i < Get_Num_Sub_Objects(); i++) {
 		robj = Get_Sub_Object(i);
