@@ -63,6 +63,11 @@ SiegeEngineContain::SiegeEngineContain(Thing *thing, const ModuleData *moduleDat
 }
 
 // FUNCTION: BFME2 0x0047C2F2 size=48 name=?redeployOccupants@SiegeEngineContain@@QAEXXZ evidence=N:ledger tier=B hypothesis:name:invented
+void SiegeEngineContain::redeployOccupants()
+{
+	rva00463A4D(m_units, &m_redeployAssignments);
+	TransportContain::redeployOccupants();
+}
 
 // FUNCTION: BFME2 0x0047C322 size=464 name=?xfer@SiegeEngineContain@@MAEXPAVXfer@@@Z evidence=N:ledger tier=B hypothesis:name:invented
 void SiegeEngineContain::xfer(Xfer *xfer)
