@@ -11,9 +11,14 @@ judge = [sys.executable, "tools/judge/bin/judge.py"]
 for line in Path(".github/diag/targets.txt").read_text().splitlines():
     if not line.strip():
         continue
-    tu, *rvas = line.split()
-    print(f"\n===== {tu}", flush=True)
-    subprocess.run(judge + ["HEAD", tu], env=env)
+    words = line.split()
+    rev = "HEAD"
+    if len(words[0]) == 40 and all(c in "0123456789abcdef" for c in words[0]):
+        rev = words.pop(0)
+        subprocess.run(["git", "fetch", "-q", "origin", rev])
+    tu, *rvas = words
+    print(f"\n===== {rev} {tu}", flush=True)
+    subprocess.run(judge + [rev, tu], env=env)
     for rva in rvas:
         print(f"\n----- {tu} --diff {rva}", flush=True)
-        subprocess.run(judge + ["HEAD", tu, "--diff", rva], env=env)
+        subprocess.run(judge + [rev, tu, "--diff", rva], env=env)
