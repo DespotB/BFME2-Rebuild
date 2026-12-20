@@ -13,8 +13,8 @@ class TransitionGroup;
 class GameWindow;
 // A style's INI parser (retail 0x001DCAED calls it with the Transition field's four parse arguments).
 typedef INIFieldParseProc WindowTransitionFactory;
-// Keyed by int with STLport's own hash, like the name key map: load() converts each NameKeyType to an int temporary.
-typedef _STL::hash_map<int,WindowTransitionFactory,_STL::hash<int>,_STL::equal_to<int> > WindowTransitionMap;
+// Keyed by name key with the engine's rts::hash, like the other name key maps.
+typedef _STL::hash_map<NameKeyType,WindowTransitionFactory,rts::hash<NameKeyType>,_STL::equal_to<NameKeyType> > WindowTransitionMap;
 // One window of a transition group (retail allocation 0x18: parseWindow 0x001DCB2F news 0x18 and runs 0x001DBC61).
 // Members from init 0x001DBD24 (name key at +8, window at +0xC, the frame delay copied to +0x14) and update 0x001DBACA
 // (transition at +0x10). Zero Hour's TransitionWindow keeps the style in the object and builds the transition in init;
