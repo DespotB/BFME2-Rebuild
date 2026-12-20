@@ -67,7 +67,7 @@ static inline float Fast_Sin(float val)
 	return (1.0f - frac) * _FastSinTable[idx0] + frac * _FastSinTable[idx1];
 }
 
-static inline float Fast_Cos(float val)
+inline float WWMath::Fast_Cos(float val)
 {
 	val += (WWMATH_PI * 0.5f);
 	FloatBits scaled;
@@ -408,7 +408,7 @@ void PointGroupClass::_Init()
 	float angle = 0.0f;
 	float angle_step = (WWMATH_PI * 2.0f) / 256.0f;
 	for (i = 0; i < 256; i++) {
-		float c = Fast_Cos(angle);
+		float c = WWMath::Fast_Cos(angle);
 		float s = Fast_Sin(angle);
 		for (j = 0; j < 3; j++) {
 			_TriVertexLocationOrientationTable[i][j].X = tri_locs[j].X * c - tri_locs[j].Y * s;

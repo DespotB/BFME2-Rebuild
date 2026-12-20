@@ -40,6 +40,7 @@ public:
 		return val;
 	}
 	static int Float_To_Int_Floor(const Real &f);
+	static Real Fast_Cos(Real val);		// inline (WWMath/wwmath.h); out-of-line copy 0x00179950
 	static Real Floor(Real val);		// inline (WWMath/wwmath.h): retail calls the CRT floor with the float widened (mapper.cpp 0x001822E0)
 
 	// Westwood's integer-mask fabs: retail clears the sign bit of the float's
