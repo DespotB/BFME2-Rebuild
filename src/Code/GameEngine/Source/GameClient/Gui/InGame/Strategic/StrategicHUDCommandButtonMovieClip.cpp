@@ -107,11 +107,12 @@ void StrategicHUD::CommandButtonMovieClip::Impl::SetImage(const Image *image)
 // FUNCTION: BFME2 0x005E0E99 size=72 name=?rva005E0E99@Rva005E1008@@QAEX_N@Z evidence=?:placeholder tier=B hypothesis:K
 void StrategicHUD::CommandButtonMovieClip::Impl::SetEnabled(bool enabled)
 {
-	if (enabled != m_enabled)
+	bool desired = enabled;
+	if (desired != m_enabled)
 	{
 		if (m_initialized)
 			Rva005277D9Fire(g_bfmeAptWindowManager, m_level, m_name.str(), "Enable", &enabled);
-		m_enabled = enabled;
+		m_enabled = desired;
 	}
 }
 
