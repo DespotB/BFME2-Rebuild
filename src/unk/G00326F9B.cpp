@@ -32,7 +32,7 @@ UnicodeString GadgetListBoxGetTextAndColor(GameWindow *listbox, int *color, int 
 	pos.m_second = row;
 	TheWindowManager->winSendSystemMsg(listbox, 0x401a, (unsigned int)&pos, (unsigned int)&tAndC);
 	*color = tAndC.color;
-	return tAndC.string;
+	return tAndC;
 }
 
 // FUNCTION: BFME2 0x00327074 size=37 name=?GadgetListBoxGetText@@YA?AVUnicodeString@@PAVGameWindow@@HH@Z evidence=N:ledger tier=B hypothesis:mm1-gap-unit
