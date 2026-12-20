@@ -61,6 +61,8 @@ const float *Rva0007B776SelectFloatAddress(const float *a, const float *b)
 void (PlaneClass::*PlaneClassSetNormalPoint)(const Vector3 &, const Vector3 &) = &PlaneClass::Set;
 
 // FUNCTION: BFME2 0x0007B81F size=50 name=?Length@Vector2@@QBEMXZ evidence=N:ledger tier=B hypothesis:K
+// Retail keeps an uncalled out-of-line copy of the header inline; taking its address emits it.
+float (Vector2::*Vector2LengthMember)() const = &Vector2::Length;
 
 // FUNCTION: BFME2 0x0007B851 size=63 name=?distance2D@@YAMPBURva0007B851Point@@0@Z evidence=N:ledger tier=B hypothesis:K
 float distance2D(const Vector2 *a, const Vector2 *b)
