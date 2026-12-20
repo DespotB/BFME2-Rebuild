@@ -24,7 +24,7 @@ typedef char BoredUpdate_base_size[(sizeof(UpdateModule) == 0x20) ? 1 : -1];
 class Gen_00291BB0 : public UpdateModule
 {
 public:
-	Gen_00291BB0(Thing *thing, const ModuleData *moduleData) : UpdateModule(thing, moduleData) {}
+	__forceinline Gen_00291BB0(Thing *thing, const ModuleData *moduleData) : UpdateModule(thing, moduleData) {}
 	UnsignedByte bfmeTick();
 
 public:
