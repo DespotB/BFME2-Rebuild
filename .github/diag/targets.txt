@@ -1,5 +1,1 @@
-src/Code/Libraries/Source/WWVegas/WW3D2/part_ldr.cpp 0x001B1770 0x001B1350 0x001B1FD0
-src/Code/GameEngine/Source/GameClient/Gui/GameWindowTransitions.cpp 0x001DCBC3 0x001DC6E4
-src/Code/GameEngine/Source/GameLogic/Object/ExperienceTracker.cpp 0x0039B438 0x0039B57F
-src/Code/GameEngine/Source/GameLogic/Object/Update/LargeGroupBonusUpdate.cpp 0x004900B1
-src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/Draw/W3DProjectileStreamDraw.cpp 0x000D1370
+d9db41f4dbf69b2d292664608c27b9ecb2a9a0d9 src/Code/Libraries/Source/WWVegas/WWLib/ffactory.cpp 0x00613750
