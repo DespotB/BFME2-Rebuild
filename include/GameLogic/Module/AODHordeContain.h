@@ -51,9 +51,10 @@ public:
 	virtual NameKeyType getModuleNameKey() const;
 	virtual void onContaining(Object *obj, Bool wasSelected);
 	virtual ~AODHordeContain();
+	virtual void loadPostProcess();
 	// AODHordeContain's own primary slots 39..42 (after HordeContain's 31..38).
-	virtual void aodSlot39(void *) {}
-	virtual void aodSlot40(void *) {}
+	virtual void aodSlot39(Int) {}
+	virtual void aodSlot40(Int) {}
 	virtual Bool aodSlot41(Int) { return false; }
 	virtual void moveToPosition(const Coord3D *position, CommandSourceType cmdSource);
 

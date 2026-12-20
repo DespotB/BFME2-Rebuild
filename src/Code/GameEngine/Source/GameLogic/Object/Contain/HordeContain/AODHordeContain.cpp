@@ -130,6 +130,12 @@ AODHordeContain::AODHordeContain(Thing *thing, const ModuleData *moduleData) :
 	}
 }
 
+// Retail's slot 1 is a five-byte jump to HordeContain's loadPostProcess.
+void AODHordeContain::loadPostProcess()
+{
+	HordeContain::loadPostProcess();
+}
+
 void AODHordeContain::moveToPosition(const Coord3D *position, CommandSourceType cmdSource)
 {
 	getObject()->getAI()->aiMoveToPosition(position, cmdSource);
