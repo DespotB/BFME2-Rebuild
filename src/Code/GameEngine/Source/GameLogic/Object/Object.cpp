@@ -366,6 +366,18 @@ Weapon *Object::findWaypointFollowingCapableWeapon()
 
 // FUNCTION: BFME2 0x0028AEF5 size=54 name=?getAmmoPipShowingInfo@Object@@QBE_NPAPAXPAI@Z evidence=N:ledger tier=A
 
+Bool Object::getAmmoPipShowingInfo(Int &numTotal, Int &numFull) const
+{
+	const Weapon *w = m_weaponSet.findAmmoPipShowingWeapon();
+	if (w)
+	{
+		numTotal = w->getTemplate()->m_clipSize;
+		numFull = w->getRemainingAmmo(true);
+		return true;
+	}
+	return false;
+}
+
 // FUNCTION: BFME2 0x0028AF2B size=31 name=?getAbleToUseWeaponAgainstTarget@Object@@QBE?AW4CanAttackResult@@W4AbleToAttackType@@PBV1@PBVCoord3D@@W4CommandSourceType@@@Z evidence=X:retail PE exports class Coord3D: ??0Matrix4D@@QAE@ABVCoord3D@@@Z tier=A
 CanAttackResult Object::getAbleToUseWeaponAgainstTarget(AbleToAttackType attackType, const Object *victim, const Coord3D *pos, CommandSourceType commandSource) const
 {
