@@ -75,7 +75,7 @@ static const char s_boredUpdateFile[] = "C:\\projects\\bfme2patch103\\bfme2\\Cod
 
 // FUNCTION: BFME2 0x00496791 size=98 name=??0BoredUpdate@@QAE@PAVThing@@PBVModuleData@@@Z evidence=N:ledger tier=A
 BoredUpdate::BoredUpdate(Thing *thing, const ModuleData *moduleData) :
-	UpdateModule(thing, moduleData)
+	Gen_00291BB0(thing, moduleData)
 {
 	const BoredUpdateModuleData *data = getBoredUpdateModuleData();
 	m_unk0x20 = 0;
@@ -83,11 +83,11 @@ BoredUpdate::BoredUpdate(Thing *thing, const ModuleData *moduleData) :
 }
 
 
-Bool BoredUpdate::tickScanDelay()
+UnsignedByte Gen_00291BB0::bfmeTick()
 {
 	if (m_unk0x20 == 0)
 	{
-		m_unk0x20 = getBoredUpdateModuleData()->m_scanDelayTime;
+		m_unk0x20 = ((const BoredUpdateModuleData *)m_moduleData)->m_scanDelayTime;
 		return true;
 	}
 	m_unk0x20--;
@@ -109,7 +109,7 @@ UpdateSleepTime BoredUpdate::update()
 				allowed = false;
 			else
 				allowed = true;
-			if (tickScanDelay() && allowed)
+			if (bfmeTick() && allowed)
 			{
 				if (data->m_boredFilter.isValid())
 				{

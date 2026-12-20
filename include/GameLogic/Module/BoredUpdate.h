@@ -19,7 +19,19 @@ class BoredUpdateModuleData;
 // UpdateModule ends at 0x20; this class's members follow it.
 typedef char BoredUpdate_base_size[(sizeof(UpdateModule) == 0x20) ? 1 : -1];
 
-class BoredUpdate : public UpdateModule
+// The scan-delay countdown shared by the bored scan modules: the counter sits right
+// after UpdateModule and reloads from the module data when it runs out.
+class Gen_00291BB0 : public UpdateModule
+{
+public:
+	Gen_00291BB0(Thing *thing, const ModuleData *moduleData) : UpdateModule(thing, moduleData) {}
+	UnsignedByte bfmeTick();
+
+public:
+	UnsignedInt m_unk0x20;                         // +0x20; xfer UnsignedInt
+};
+
+class BoredUpdate : public Gen_00291BB0
 {
 public:
 	BoredUpdate(Thing *thing, const ModuleData *moduleData);
@@ -28,14 +40,11 @@ public:
 	virtual NameKeyType getModuleNameKey() const;
 	virtual const char *GetSnapshotName() const;
 	const char *name() const;
-	Bool tickScanDelay();
 	const BoredUpdateModuleData *getBoredUpdateModuleData() const { return (const BoredUpdateModuleData *)m_moduleData; }
 
 protected:
 	virtual void xfer(Xfer *xfer);
 
-public:
-	UnsignedInt m_unk0x20;                         // +0x20; xfer UnsignedInt
 protected:
 	virtual void loadPostProcess() { UpdateModule::loadPostProcess(); }	// retail slot 0x00497805: a jmp to UpdateModule's, ICF-folded across classes
 public:
