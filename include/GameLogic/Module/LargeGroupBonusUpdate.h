@@ -68,8 +68,6 @@ public:
 	Bool m_unk0x28;                                // +0x28; xfer Bool
 	Bool m_unk0x29;                                // +0x29; xfer Bool
 	Bool m_unk0x2A;                                // +0x2A; xfer Bool
-protected:
-	virtual void loadPostProcess() { UpdateModule::loadPostProcess(); }	// retail slot 1 0x00497805: a jmp to UpdateModule's
 };
 // SIZE 0x2C
 typedef char LargeGroupBonusUpdate_size[(sizeof(LargeGroupBonusUpdate) == 0x2C) ? 1 : -1];
