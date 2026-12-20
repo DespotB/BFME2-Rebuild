@@ -83,6 +83,7 @@ public:
 	virtual void orderSlavesToGoIdle(CommandSourceType cmdSource);
 	virtual void onDelete();												// (public: UAE)
 	virtual void disable();																// 0x0045F37D
+	virtual void upgradeImplementation();												// 0x0045F393 (public in retail)
 	virtual void rva0045FD9F();
 	virtual Bool rva00498802();														// 0x00498802 (shared byte getter)
 	virtual void rva004601CC();
@@ -110,7 +111,6 @@ protected:
 	virtual void performUpgradeFX();													// 0x0045F46A
 	// UpgradeMux slot 8 (0x004B471F) calls slot 9 with false to clear the executed flag.
 	virtual void upgradeRemovalImplementation() { setUpgradeExecuted(false); }
-	virtual void upgradeImplementation();												// 0x0045F393
 	virtual Bool requiresAllActivationUpgrades() const;								// 0x0045F479
 	virtual Bool requiresAllConflictingUpgrades() const;								// 0x0045F483
 	virtual void processUpgradeRemoval() { ((const SpawnBehaviorModuleData *)getModuleData())->m_upgradeMuxData.muxDataProcessUpgradeRemoval(getObject()); }	// slot 15: retail 0x0045F46A, ICF-folded with performUpgradeFX (both call the mux data's `ret 4` 0x0047A69C)
