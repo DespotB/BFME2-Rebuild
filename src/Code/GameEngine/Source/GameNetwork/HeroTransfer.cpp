@@ -1,4 +1,4 @@
-// cl: /O1 /arch:SSE -Ireference/shims/bfmealloc_alloconly /D_STLP_USE_STATIC_LIB
+// cl: /O1 /arch:SSE -Ireference/shims/bfmealloc_alloconly /D_STLP_USE_STATIC_LIB /D_CRTIMP=
 // stlport46
 #include <vector>
 #include "Common/GameType.h"
