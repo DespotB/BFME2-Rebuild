@@ -107,7 +107,7 @@ int Rva0051C05CDwordField::get() const
 }
 
 // FUNCTION: BFME2 0x0051C139 size=69 name=?rva0051C139@Rva0051CBC6@@QAEHXZ evidence=?:placeholder tier=A
-int AptScoreScreen::rva0051C139()
+int AptScoreScreen::invokeCallback()
 {
 	switch (m_step)
 	{
