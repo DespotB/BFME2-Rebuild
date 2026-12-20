@@ -33,7 +33,7 @@ struct EvaDelayedReport {
 struct EvaDelayedReportLess {
     bool operator()(const EvaDelayedReport &a, const EvaDelayedReport &b) const { return a.m_frame < b.m_frame; }
 };
-typedef _STL::hash_map<AsciiString, int, rts::hash<AsciiString>, rts::equal_to<AsciiString> > EvaNameMap;
+typedef _STL::hash_map<AsciiString, int, rts::hash<AsciiString>, _STL::equal_to<AsciiString> > EvaNameMap;
 #endif
 // The MiscEvaData block INI::parseMiscEvaData fills; its constructor is out of line.
 struct MiscEvaData {
