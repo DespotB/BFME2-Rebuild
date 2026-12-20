@@ -238,7 +238,8 @@ void SpawnBehavior::onDie(const DamageInfo *damageInfo)
 	Object *dying = getObject();
 	if (!data->m_dieMuxData.isDieApplicable(dying, damageInfo))
 		return;
-	for (_STL::list<Int>::iterator slaveId = m_slaves.begin(); slaveId != m_slaves.end(); ++slaveId) {
+	_STL::list<Int>::iterator slaveId;
+	for (slaveId = m_slaves.begin(); slaveId != m_slaves.end(); ++slaveId) {
 		Object *slave = TheGameLogic->findObjectByID((ObjectID)*slaveId);
 		if (slave) {
 			SlavedUpdateInterface *slaved = 0;
@@ -253,7 +254,7 @@ void SpawnBehavior::onDie(const DamageInfo *damageInfo)
 		}
 	}
 	if (data->m_spawnedRequireSpawner) {
-		_STL::list<Int>::iterator slaveId = m_slaves.begin();
+		slaveId = m_slaves.begin();
 		while (slaveId != m_slaves.end()) {
 			Object *slave = TheGameLogic->findObjectByID((ObjectID)*slaveId);
 			++slaveId;
@@ -506,7 +507,8 @@ void SpawnBehavior::onSpawnDeath(ObjectID deadSlave, DamageInfo *damageInfo)
 // FUNCTION: BFME2 0x0045FD9F size=84 name=?rva0045FD9F@SpawnBehavior@@UAEXXZ evidence=?:placeholder
 void SpawnBehavior::rva0045FD9F()
 {
-	for (_STL::list<Int>::iterator slaveId = m_slaves.begin(); slaveId != m_slaves.end(); ++slaveId) {
+	_STL::list<Int>::iterator slaveId;
+	for (slaveId = m_slaves.begin(); slaveId != m_slaves.end(); ++slaveId) {
 		Object *slave = TheGameLogic->findObjectByID((ObjectID)*slaveId);
 		if (slave) {
 			SlavedUpdateInterface *slaved = 0;
@@ -524,7 +526,8 @@ void SpawnBehavior::rva0045FD9F()
 // FUNCTION: BFME2 0x0045FDF3 size=87 name=?onDamage@SpawnBehavior@@UAEXPAVDamageInfo@@@Z evidence=N:ledger
 void SpawnBehavior::onDamage(DamageInfo *damageInfo)
 {
-	for (_STL::list<Int>::iterator slaveId = m_slaves.begin(); slaveId != m_slaves.end(); ++slaveId) {
+	_STL::list<Int>::iterator slaveId;
+	for (slaveId = m_slaves.begin(); slaveId != m_slaves.end(); ++slaveId) {
 		Object *slave = TheGameLogic->findObjectByID((ObjectID)*slaveId);
 		if (slave) {
 			SlavedUpdateInterface *slaved = 0;
@@ -542,12 +545,11 @@ void SpawnBehavior::onDamage(DamageInfo *damageInfo)
 // FUNCTION: BFME2 0x0045FE4A size=80 name=?rva0045FE4A@SpawnBehavior@@UAEHP6AHPAVObject@@PAX@Z1@Z evidence=?:placeholder
 Int SpawnBehavior::rva0045FE4A(Int (*callback)(Object *, void *), void *userData)
 {
-	_STL::list<Int>::iterator slaveId = m_slaves.begin();
-	while (slaveId != m_slaves.end()) {
-		Object *slave = TheGameLogic->findObjectByID((ObjectID)*slaveId);
+	Object *slave;
+	for (_STL::list<Int>::iterator slaveId = m_slaves.begin(); slaveId != m_slaves.end(); ++slaveId) {
+		slave = TheGameLogic->findObjectByID((ObjectID)*slaveId);
 		if (slave && Rva004A1828Get(slave) && !callback(slave, userData))
 			return 0;
-		++slaveId;
 	}
 	return 1;
 }
