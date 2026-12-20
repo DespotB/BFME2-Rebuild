@@ -1,4 +1,4 @@
-# measured_utc=2026-12-20T01:31:30Z revision=9fcb4ec7a0 total_unmatched_tus=2227 top_unmatched_bytes=2454345 total_unmatched_bytes=3441853
+# measured_utc=2026-12-20T01:34:45Z revision=e38f97b5a5 total_unmatched_tus=2227 top_unmatched_bytes=2454332 total_unmatched_bytes=3441840
 rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_bytes	has_zh_counterpart	category
 1	src/unk/O001BD670.cpp	99434	99434	0.0	122	11476	no	unk
 2	src/Code/GameEngine/Source/GameLogic/Pathfinder/pathfinder.cpp	66361	89546	25.9	172	4605	yes	named
@@ -131,8 +131,8 @@ rank	tu	unmatched_bytes	total_bytes	matched_pct	unwritten_funcs	largest_func_byt
 129	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DFloorBuffer.cpp	6174	6305	2.1	29	875	no	named
 130	src/unk/O00421744.cpp	6167	6880	10.4	32	845	no	unk
 131	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DShader/W3DScreenBWZoomFilter.cpp	6142	8841	30.5	11	1526	yes	named
-132	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMyHero.cpp	6123	7795	21.4	23	1155	no	named
-133	src/unk/O00681200.cpp	6116	6116	0.0	30	674	no	unk
+132	src/unk/O00681200.cpp	6116	6116	0.0	30	674	no	unk
+133	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMyHero.cpp	6110	7795	21.6	23	1155	no	named
 134	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/W3DShroud.cpp	6109	6858	10.9	29	1026	yes	named
 135	src/Code/GameEngine/Source/GameLogic/System/LivingWorld/LivingWorldBattle.cpp	6084	7309	16.8	57	527	no	named
 136	src/unk/O000A47DE.cpp	6081	6299	3.5	19	2330	no	unk
