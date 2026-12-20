@@ -214,7 +214,6 @@ void View::setHeightAboveGround(Real height)
 // FUNCTION: BFME2 0x0025EF23 size=206 name=?bfmeTailBFG@BfmeThingBFG@@QAEXXZ evidence=N:ledger tier=B hypothesis:cohesion
 void View::bfmeTailBFG()
 {
-	m_minZoom = 0.2f;
 	m_originX = 0;
 	m_originY = 0;
 	m_pos.x = 0.0f;
@@ -224,6 +223,7 @@ void View::bfmeTailBFG()
 	m_cameraLockDrawableID = INVALID_DRAWABLE_ID;
 	m_maxZoom = 1.0f;
 	m_zoom = 1.0f;
+	m_minZoom = 0.2f;
 	m_okToAdjustHeight = false;
 	m_defaultAngle = 0.0f;
 	m_defaultPitchAngle = 0.0f;
