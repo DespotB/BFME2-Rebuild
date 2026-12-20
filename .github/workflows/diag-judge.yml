@@ -1,0 +1,66 @@
+name: Scratch judge diagnostics
+
+on:
+  push:
+    branches:
+      - diag-judge
+
+permissions: {}
+
+concurrency:
+  group: bfme2-diag-judge-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  precheck:
+    name: Gate + VC++ 7.1 pre-check on fork
+    if: github.repository != 'Open-BFME/BFME2-Rebuild'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - name: Check out fork branch
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Fetch upstream main
+        shell: bash
+        run: |
+          set -euo pipefail
+          git remote add upstream https://github.com/Open-BFME/BFME2-Rebuild.git 2>/dev/null || git remote set-url upstream https://github.com/Open-BFME/BFME2-Rebuild.git
+          git fetch --quiet upstream main
+          if [ "$(git symbolic-ref --short -q HEAD || true)" != "main" ]; then
+            git branch -f main upstream/main
+          fi
+
+      - name: Cache verified VC++ 7.1 toolchain
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: |
+            ~/.cache/bfme2-rebuild
+            ~/.config/bfme2-rebuild
+            ~/.cache/bfme2-judge
+          key: bfme2-vc71-toolchain-v1-${{ hashFiles('docs/compiler-image.md', 'tools/local_check/setup_toolchain.py') }}
+          restore-keys: |
+            bfme2-vc71-toolchain-v1-
+
+      - name: Install Wine (32-bit) for cl.exe 13.10.3077
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo dpkg --add-architecture i386
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends wine wine32:i386
+
+      - name: Verify or fetch VC++ 7.1 toolchain
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 tools/local_check/setup_toolchain.py
+
+      - name: Judge with --diff on listed rows
+        shell: bash
+        run: python3 .github/diag/diag.py
