@@ -195,6 +195,7 @@ public:
 	virtual void vslot57();													// 57
 	virtual void vslot58(Bool a);											// 58
 	virtual void vslot59(void *a);											// 59
+	virtual Bool vslot60();												// 60: forwards to the slot 30 of the object at +4
 	virtual void vslot61();													// 61
 
 	// ObjectDrawInterface (table 0x007CC588): every slot is this class's
