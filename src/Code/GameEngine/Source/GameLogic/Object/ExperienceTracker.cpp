@@ -98,7 +98,7 @@ Int ExperienceTracker::getOwnGuysDieAward(const Object *killer) const
 }
 
 // FUNCTION: BFME2 0x0039AD0B size=58 name=?xfer@Rva0039AE75@@MAEXPAVXfer@@@Z evidence=?:placeholder
-void ExperienceTrackerScalar::xfer(Xfer *xfer)
+void Rva0039AE75::xfer(Xfer *xfer)
 {
 	Xfer::Version version(1, 1);
 	*xfer == version;
@@ -159,7 +159,7 @@ Bool ExperienceTracker::rva0039AE04() const
 	return isTrainable() || tracker->m_experienceSink != INVALID_ID;
 }
 
-ExperienceTrackerScalar::ExperienceTrackerScalar(const ExperienceTracker *tracker) :
+Rva0039AE75::Rva0039AE75(const ExperienceTracker *tracker) :
 	m_tracker(tracker),
 	m_scalar(1.0f),
 	m_baseRank(1),
@@ -169,7 +169,7 @@ ExperienceTrackerScalar::ExperienceTrackerScalar(const ExperienceTracker *tracke
 }
 
 // FUNCTION: BFME2 0x0039AE92 size=42 name=?indexFor@Rva0039AE75@@ABEHH@Z evidence=?:placeholder
-Int ExperienceTrackerScalar::indexFor(Int rank) const
+Int Rva0039AE75::indexFor(Int rank) const
 {
 	Int index = rank - m_baseRank;
 	if (index <= 0)
@@ -195,7 +195,7 @@ ExperienceTracker::ExperienceTracker(const ThingTemplate *thingTemplate) :
 	m_templateNameKey((NameKeyType)0)
 {
 	m_templateNameKey = TheNameKeyGenerator->nameToKey(thingTemplate->getName());
-	m_helper = new ExperienceTrackerScalar(this);
+	m_helper = new Rva0039AE75(this);
 }
 
 // FUNCTION: BFME2 0x0039AF76 size=37 name=?rva0039AF76@Rva0039AF76@@QAEXABVAsciiString@@@Z evidence=?:placeholder
@@ -266,7 +266,7 @@ void ExperienceTrackerObject::xfer(Xfer *xfer)
 }
 
 // FUNCTION: BFME2 0x0039B145 size=42 name=?bfmeAt@Rva0039AE75@@QBEMH@Z evidence=?:placeholder
-Real ExperienceTrackerScalar::getScalarForRank(Int rank) const
+Real Rva0039AE75::bfmeAt(Int rank) const
 {
 	if (m_scalarTable->m_scalars.size() == 0)
 		return 1.0f;
@@ -292,16 +292,16 @@ void ExperienceTracker::addExperience(Real amount, Bool useRankScalar, Bool useS
 }
 
 // FUNCTION: BFME2 0x0039B1E2 size=23 name=?bfmeUpdate@BfmeThingEFC@@QAEXH@Z evidence=N:ledger
-void ExperienceTrackerScalar::setBaseRank(Int rank)
+void Rva0039AE75::bfmeUpdate(Int rank)
 {
 	m_baseRank = rank;
-	m_scalar = getScalarForRank(rank);
+	m_scalar = bfmeAt(rank);
 }
 
 // FUNCTION: BFME2 0x0039B1F9 size=19 name=?rva0039B1F9@BfmeThingEFC@@QAEXXZ evidence=?:placeholder
-void ExperienceTrackerScalar::updateScalarFromRank()
+void Rva0039AE75::updateScalarFromRank()
 {
-	m_scalar = getScalarForRank(m_tracker->m_unk0x24);
+	m_scalar = bfmeAt(m_tracker->m_unk0x24);
 }
 
 // FUNCTION: BFME2 0x0039B20C size=27 name=?rva0039B20C@Rva0039B20C@@QAEXPAX@Z evidence=?:placeholder
@@ -317,7 +317,7 @@ void ExperienceTracker::setRank(Int rank)
 // FUNCTION: BFME2 0x0039B227 size=31 name=?rva0039B227@Rva0039B20C@@QAEXH@Z evidence=?:placeholder
 void ExperienceTracker::setScalarBaseRank(Int rank)
 {
-	m_helper->setBaseRank(rank);
+	m_helper->bfmeUpdate(rank);
 	if (m_unk0x24 == rank)
 		m_unk0x20 = false;
 }
@@ -415,7 +415,7 @@ void ExperienceTracker::rva0039B3D1(Real experience, Bool updateBaseRank)
 	m_currentExperience = experience;
 	Int rank = gainLevelsForExperience(tracker->m_showLevelEffects);
 	if (updateBaseRank && rank != 0 && rank != m_helper->m_baseRank)
-		m_helper->setBaseRank(rank);
+		m_helper->bfmeUpdate(rank);
 }
 
 // FUNCTION: BFME2 0x0039B438 size=128 name=?rva0039B438@ExperienceTracker@@QAEXABVAsciiString@@_N@Z evidence=?:placeholder

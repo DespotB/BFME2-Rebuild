@@ -43,11 +43,11 @@ class Xfer;
 // tracker has above a base rank. SIZE 0x14. Real name unknown. Its own table
 // (0x00C1AD60) has three slots, so it is not a Snapshot. The constructor
 // 0x0039AE30 finds the scalar table the template names (+0x9C).
-class ExperienceTrackerScalar
+class Rva0039AE75
 {
 public:
-	ExperienceTrackerScalar(const ExperienceTracker *tracker);			// 0x0039AE30
-	virtual ~ExperienceTrackerScalar() {}								// slot 0, 0x0039AE75
+	Rva0039AE75(const ExperienceTracker *tracker);
+	virtual ~Rva0039AE75() {}								// slot 0
 	virtual void loadPostProcess() {}									// slot 1 (folded empty body)
 protected:
 	virtual void xfer(Xfer *xfer);										// slot 2, 0x0039AD0B
@@ -55,8 +55,8 @@ protected:
 private:
 	Int indexFor(Int rank) const;										// 0x0039AE92
 public:
-	Real getScalarForRank(Int rank) const;								// 0x0039B145 the scalar for the rank (1.0 without scalars)
-	void setBaseRank(Int rank);											// 0x0039B1E2 (the ledger names it bfmeUpdate on ExperienceTracker; retail passes the +0x2C object)
+	Real bfmeAt(Int rank) const;										// the scalar for the rank (1.0 without scalars)
+	void bfmeUpdate(Int rank);											// sets the base rank and the scalar for it
 	void updateScalarFromRank();										// 0x0039B1F9 updates the scalar from the tracker's rank
 
 	const ExperienceTracker *m_tracker;									// 0x04
@@ -123,7 +123,7 @@ public:
 	Bool m_unk0x20;														// 0x20
 	Int m_unk0x24;														// 0x24
 	Int m_unk0x28;														// 0x28
-	ExperienceTrackerScalar *m_helper;									// 0x2C
+	Rva0039AE75 *m_helper;												// 0x2C
 	NameKeyType m_templateNameKey;										// 0x30
 };
 // SIZE 0x34
@@ -131,7 +131,7 @@ public:
 typedef char ExperienceTracker_off_m_currentExperience[(offsetof(ExperienceTracker, m_currentExperience) == 0x10) ? 1 : -1];
 typedef char ExperienceTracker_off_m_templateNameKey[(offsetof(ExperienceTracker, m_templateNameKey) == 0x30) ? 1 : -1];
 typedef char ExperienceTracker_size[(sizeof(ExperienceTracker) == 0x34) ? 1 : -1];
-typedef char ExperienceTrackerScalar_size[(sizeof(ExperienceTrackerScalar) == 0x14) ? 1 : -1];
+typedef char Rva0039AE75_size[(sizeof(Rva0039AE75) == 0x14) ? 1 : -1];
 
 // The tracker of one object. SIZE 0x40.
 class ExperienceTrackerObject : public ExperienceTracker
