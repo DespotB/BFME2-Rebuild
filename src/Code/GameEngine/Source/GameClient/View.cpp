@@ -236,9 +236,9 @@ void View::bfmeTailBFG()
 	m_snapCameraToTarget = false;
 	m_guardBandBias.x = 0.0f;
 	m_guardBandBias.y = 0.0f;
+	m_unk0x8C.zero();
 	m_unk0x84 = false;
 	m_unk0x88 = INVALID_ID;
-	m_unk0x8C.zero();
 	m_unk0x98 = 0.0f;
 	m_unk0x9C = 1.0f;
 	m_cameraOffsetScale = 1.0f;
