@@ -874,7 +874,8 @@ ScriptGroup::ScriptGroup() :
 // FUNCTION: BFME2 0x003B40FA size=6 name=?GetSnapshotName@ScriptGroup@@MBEPBDXZ evidence=N:ledger tier=A
 const char *ScriptGroup::GetSnapshotName() const
 {
-	return "ScriptGroup";
+	static const char snapshotName[] = "ScriptGroup";
+	return snapshotName;
 }
 
 // FUNCTION: BFME2 0x003B410E size=57 name=??0ScriptGroup@@QAE@PBV0@@Z evidence=N:ledger tier=A
@@ -2080,13 +2081,12 @@ void ScriptList::commit()
 // FUNCTION: BFME2 0x003B6975 size=166 name=?WriteGroupDataChunk@@YAXAAVDataChunkOutput@@PAVScriptList@@PAVScriptGroup@@@Z evidence=N:ledger tier=A
 void WriteGroupDataChunk(DataChunkOutput &chunkWriter, ScriptList *list, ScriptGroup *links)
 {
-	static const char groupLabel[] = "ScriptGroup";
 	for (ScriptGroupLink *link = (ScriptGroupLink *)links; link; link = link->m_next)
 	{
 		if (list->skipGroup(link))
 			continue;
 		ScriptGroup *group = list->captureGroup(link);
-		chunkWriter.openDataChunk((char *)groupLabel, 3);
+		chunkWriter.openDataChunk("ScriptGroup", 3);
 		chunkWriter.writeAsciiString(list->m_groups.m_entries[link->m_index].m_name);
 		chunkWriter.writeByte(group->m_isActive);
 		chunkWriter.writeByte(group->m_isSubroutine);
