@@ -2086,7 +2086,7 @@ void WriteGroupDataChunk(DataChunkOutput &chunkWriter, ScriptList *list, ScriptG
 		if (list->skipGroup(link))
 			continue;
 		ScriptGroup *group = list->captureGroup(link);
-		chunkWriter.openDataChunk(groupLabel, 3);
+		chunkWriter.openDataChunk((char *)groupLabel, 3);
 		chunkWriter.writeAsciiString(list->m_groups.m_entries[link->m_index].m_name);
 		chunkWriter.writeByte(group->m_isActive);
 		chunkWriter.writeByte(group->m_isSubroutine);
