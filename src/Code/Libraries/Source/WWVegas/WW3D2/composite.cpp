@@ -186,7 +186,8 @@ void CompositeRenderObjClass::Update_Obj_Space_Bounding_Volumes(void)
 		robj->Release_Ref();
 	}
 
-	ObjBox.Init(box);
+	ObjBox.Center = (box.MaxCorner + box.MinCorner) * 0.5f;
+	ObjBox.Extent = (box.MaxCorner - box.MinCorner) * 0.5f;
 
 	Invalidate_Cached_Bounding_Volumes();
 
