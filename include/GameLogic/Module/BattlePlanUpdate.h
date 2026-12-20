@@ -50,7 +50,7 @@
 #include "GameLogic/Module/SpecialPowerUpdateInterface.h"
 #include "Common/AsciiString.h"
 #include "Common/GameAudio.h"
-#include "Common/AudioEventRef.h"
+#include "Common/OpaqueRefElement4.h"
 
 class Thing;
 class ModuleData;
@@ -132,7 +132,7 @@ public:
 	Bool m_invalidSettings;                                // +0x3C; xfer Bool
 	Bool m_centeringTurret;                                // +0x3D; xfer Bool
 	BattlePlanBonuses *m_bonuses;                  // +0x40
-	PooledAudioEventRTSRef m_unk0x44[16];          // +0x44..+0x84 (4-byte refcounted audio refs: onObjectCreated assigns them through OpaqueRefElement4::operator= 0x00239099; the eh vector stubs are its constructor 0x00726BE6 and destructor 0x0050F149)
+	OpaqueRefElement4 m_unk0x44[16];          // +0x44..+0x84 (sixteen four-byte refcounted handles; onObjectCreated assigns them through the out-of-line operator=)
 	AudioHandle m_audioHandle;                     // +0x84; 1 in the constructor
 	ObjectID m_visionObjectID;                            // +0x88; xfer ObjectID
 };

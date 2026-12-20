@@ -27,7 +27,7 @@
 #include "GameLogic/Module/ModuleData.h"
 #include "Common/AsciiString.h"
 #include "Common/BitFlags.h"
-#include "Common/AudioEventRef.h"
+#include "Common/OpaqueRefElement4.h"
 
 class INI;
 class MultiIniFieldParse;
@@ -45,19 +45,19 @@ public:
 	UnsignedInt m_holdTheLinePlanAnimationTime;            // +0x10 HoldTheLinePlanAnimationTime; duration, frames
 	UnsignedInt m_searchAndDestroyPlanAnimationTime;       // +0x14 SearchAndDestroyPlanAnimationTime; duration, frames
 	UnsignedInt m_transitionIdleTime;                      // +0x18 TransitionIdleTime; duration, frames
-	PooledAudioEventRTSRef m_bombardmentPlanUnpackSoundName; // +0x1C BombardmentPlanUnpackSoundName; INI::parseAudioEventRTS (4-byte refcounted ref)
-	PooledAudioEventRTSRef m_bombardmentPlanPackSoundName; // +0x20 BombardmentPlanPackSoundName; INI::parseAudioEventRTS (4-byte refcounted ref)
+	OpaqueRefElement4 m_bombardmentPlanUnpackSoundName; // +0x1C BombardmentPlanUnpackSoundName; INI::parseAudioEventRTS (4-byte refcounted handle)
+	OpaqueRefElement4 m_bombardmentPlanPackSoundName; // +0x20 BombardmentPlanPackSoundName; INI::parseAudioEventRTS (4-byte refcounted handle)
 	AsciiString m_bombardmentMessageLabel;                 // +0x24 BombardmentMessageLabel
-	PooledAudioEventRTSRef m_bombardmentAnnouncementName; // +0x28 BombardmentAnnouncementName; INI::parseAudioEventRTS (4-byte refcounted ref)
-	PooledAudioEventRTSRef m_searchAndDestroyPlanUnpackSoundName; // +0x2C SearchAndDestroyPlanUnpackSoundName; INI::parseAudioEventRTS (4-byte refcounted ref)
-	PooledAudioEventRTSRef m_searchAndDestroyPlanIdleLoopSoundName; // +0x30 SearchAndDestroyPlanIdleLoopSoundName; INI::parseAudioEventRTS (4-byte refcounted ref)
-	PooledAudioEventRTSRef m_searchAndDestroyPlanPackSoundName; // +0x34 SearchAndDestroyPlanPackSoundName; INI::parseAudioEventRTS (4-byte refcounted ref)
+	OpaqueRefElement4 m_bombardmentAnnouncementName; // +0x28 BombardmentAnnouncementName; INI::parseAudioEventRTS (4-byte refcounted handle)
+	OpaqueRefElement4 m_searchAndDestroyPlanUnpackSoundName; // +0x2C SearchAndDestroyPlanUnpackSoundName; INI::parseAudioEventRTS (4-byte refcounted handle)
+	OpaqueRefElement4 m_searchAndDestroyPlanIdleLoopSoundName; // +0x30 SearchAndDestroyPlanIdleLoopSoundName; INI::parseAudioEventRTS (4-byte refcounted handle)
+	OpaqueRefElement4 m_searchAndDestroyPlanPackSoundName; // +0x34 SearchAndDestroyPlanPackSoundName; INI::parseAudioEventRTS (4-byte refcounted handle)
 	AsciiString m_searchAndDestroyMessageLabel;            // +0x38 SearchAndDestroyMessageLabel
-	PooledAudioEventRTSRef m_searchAndDestroyAnnouncementName; // +0x3C SearchAndDestroyAnnouncementName; INI::parseAudioEventRTS (4-byte refcounted ref)
-	PooledAudioEventRTSRef m_holdTheLinePlanUnpackSoundName; // +0x40 HoldTheLinePlanUnpackSoundName; INI::parseAudioEventRTS (4-byte refcounted ref)
-	PooledAudioEventRTSRef m_holdTheLinePlanPackSoundName; // +0x44 HoldTheLinePlanPackSoundName; INI::parseAudioEventRTS (4-byte refcounted ref)
+	OpaqueRefElement4 m_searchAndDestroyAnnouncementName; // +0x3C SearchAndDestroyAnnouncementName; INI::parseAudioEventRTS (4-byte refcounted handle)
+	OpaqueRefElement4 m_holdTheLinePlanUnpackSoundName; // +0x40 HoldTheLinePlanUnpackSoundName; INI::parseAudioEventRTS (4-byte refcounted handle)
+	OpaqueRefElement4 m_holdTheLinePlanPackSoundName; // +0x44 HoldTheLinePlanPackSoundName; INI::parseAudioEventRTS (4-byte refcounted handle)
 	AsciiString m_holdTheLineMessageLabel;                 // +0x48 HoldTheLineMessageLabel
-	PooledAudioEventRTSRef m_holdTheLineAnnouncementName; // +0x4C HoldTheLineAnnouncementName; INI::parseAudioEventRTS (4-byte refcounted ref)
+	OpaqueRefElement4 m_holdTheLineAnnouncementName; // +0x4C HoldTheLineAnnouncementName; INI::parseAudioEventRTS (4-byte refcounted handle)
 	UnsignedInt m_battlePlanChangeParalyzeTime;            // +0x50 BattlePlanChangeParalyzeTime; duration, frames
 	KindOfMaskType m_validMemberKindOf;                    // +0x54 ValidMemberKindOf; BitFlags<218>
 	KindOfMaskType m_invalidMemberKindOf;                  // +0x70 InvalidMemberKindOf; BitFlags<218>
