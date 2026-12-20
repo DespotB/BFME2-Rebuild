@@ -105,7 +105,7 @@ void StrategicHUD::CommandButtonMovieClip::Impl::SetImage(const Image *image)
 }
 
 // FUNCTION: BFME2 0x005E0E99 size=72 name=?rva005E0E99@Rva005E1008@@QAEX_N@Z evidence=?:placeholder tier=B hypothesis:K
-void StrategicHUD::CommandButtonMovieClip::Impl::SetEnabled(bool enabled)
+void StrategicHUD::CommandButtonMovieClip::Impl::SetEnabled(const bool enabled)
 {
 	if (enabled != m_enabled)
 	{
