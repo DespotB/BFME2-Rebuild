@@ -383,8 +383,8 @@ Bool CastleBehavior::canUnpack(Bool checkTimer)
 // FUNCTION: BFME2 0x003962E7 size=42 name=?rva003962E7@Rva003962E7@@QAE_NHH@Z evidence=?:placeholder
 Bool CastleBehavior::rva003962E7(Int key, Int)
 {
-	_STL::map<Int, Object *>::iterator end = m_A0.end();
-	for (_STL::map<Int, Object *>::iterator it = m_A0.begin(); it != end; ++it)
+	_STL::map<Int, UnsignedInt>::iterator end = m_A0.end();
+	for (_STL::map<Int, UnsignedInt>::iterator it = m_A0.begin(); it != end; ++it)
 	{
 		if (it->first != key)
 			return true;

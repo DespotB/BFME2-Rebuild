@@ -158,7 +158,7 @@ public:
 	_STL::set<ObjectID> m_8C;					// 0x8C the owned-object set
 	AsciiString m_98;							// 0x98
 	Int m_9C;									// 0x9C
-	_STL::map<Int, Object *> m_A0;				// 0xA0 the packed-object map
+	_STL::map<Int, UnsignedInt> m_A0;				// 0xA0 the packed-object map
 };
 // SIZE 0xB0
 
