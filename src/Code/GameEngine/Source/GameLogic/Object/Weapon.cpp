@@ -456,9 +456,8 @@ Real WeaponTemplate::rva002C98E2(const Object *source) const
 	Real modifier = 1.0f;
 	if (const_cast<Object *>(source)->rva0028C149(7, &modifier, 0))
 		multiplier = modifier + 1.0f;
-	const Real &garrisonMultiplier = TheWritableGlobalData->m_garrisonedRangeMultiplier;
-	if (garrisonMultiplier >= 0.0f && source->testStatus(OBJECT_STATUS_INSIDE_GARRISON))
-		multiplier = garrisonMultiplier * multiplier;
+	if (TheWritableGlobalData->m_garrisonedRangeMultiplier >= 0.0f && source->testStatus(OBJECT_STATUS_INSIDE_GARRISON))
+		multiplier *= TheWritableGlobalData->m_garrisonedRangeMultiplier;
 	return multiplier;
 }
 
