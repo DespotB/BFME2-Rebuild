@@ -251,11 +251,11 @@ public:
 	virtual Bool vslot44(Int a, void *b);									// 44
 	virtual void vslot45();													// 45
 	virtual void vslot46();													// 46
-	virtual Bool vslot47(Int *a, void *b) { return true; }					// 47: the shared `mov al,1; ret 8` 0x0050B5F1
+	virtual Bool vslot47(Int *a, void *b);					// 47: the shared `mov al,1; ret 8` 0x0050B5F1
 	virtual void vslot48(Int a) const;										// 48
 
 	// Slot 63 is public: the ledger spells W3DTankDraw's and W3DTruckDraw's overrides UAE.
-	virtual void onRenderObjRecreated() {}									// 63: the shared `ret`; W3DTruckDraw and W3DTankDraw override it (map names, Zero Hour's)
+	virtual void onRenderObjRecreated();									// 63: the shared `ret`; W3DTruckDraw and W3DTankDraw override it (map names, Zero Hour's)
 
 protected:
 	virtual ~W3DScriptedModelDraw();										// 0x000C79C9
