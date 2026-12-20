@@ -6,8 +6,9 @@
 
 #include "Common/AsciiString.h"
 
-struct AssetList
+class AssetList
 {
+public:
 	AssetList &operator<<(const AsciiString &name);
 };
 
