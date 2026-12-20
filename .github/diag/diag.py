@@ -12,6 +12,14 @@ for line in Path(".github/diag/targets.txt").read_text().splitlines():
     if not line.strip():
         continue
     words = line.split()
+    if words[0] == "precheck":
+        sha = words[1]
+        subprocess.run(["git", "fetch", "-q", "origin", sha])
+        print(f"\n===== precheck {sha}", flush=True)
+        done = subprocess.run([sys.executable, "tools/local_check/precheck.py", "--base", "upstream/main",
+                               "--head", sha, "--backend", "host"])
+        print(f"PRECHECK_EXIT {done.returncode}", flush=True)
+        continue
     rev = "HEAD"
     if len(words[0]) == 40 and all(c in "0123456789abcdef" for c in words[0]):
         rev = words.pop(0)
