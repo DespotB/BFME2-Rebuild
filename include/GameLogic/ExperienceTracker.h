@@ -131,7 +131,7 @@ public:
 typedef char ExperienceTracker_off_m_currentExperience[(offsetof(ExperienceTracker, m_currentExperience) == 0x10) ? 1 : -1];
 typedef char ExperienceTracker_off_m_templateNameKey[(offsetof(ExperienceTracker, m_templateNameKey) == 0x30) ? 1 : -1];
 typedef char ExperienceTracker_size[(sizeof(ExperienceTracker) == 0x34) ? 1 : -1];
-typedef char Rva0039AE75_size[(sizeof(Rva0039AE75) == 0x14) ? 1 : -1];
+typedef char ExperienceTrackerHelper_size[(sizeof(Rva0039AE75) == 0x14) ? 1 : -1];
 
 // The tracker of one object. SIZE 0x40.
 class ExperienceTrackerObject : public ExperienceTracker
