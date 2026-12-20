@@ -38,7 +38,7 @@
 #ifndef BFME2_WWLIB_VECTOR_H
 #define BFME2_WWLIB_VECTOR_H
 
-#include <new>
+#include <new.h>
 
 template <class T> class VectorClass
 {
