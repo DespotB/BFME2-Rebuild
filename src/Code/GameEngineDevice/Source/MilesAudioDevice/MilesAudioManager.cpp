@@ -15,6 +15,7 @@
 #include "GameClient/ProjectedShadowManager.h"
 #include "MilesAudioDevice/MilesAudioManager.h"
 #include "GameClient/View.h"
+#include "GameClient/VideoPlayer.h"
 #include "GameClient/LivingWorld.h"
 #include "GameClient/Display.h"
 #include "Common/ICoord2D.h"
@@ -1015,7 +1016,7 @@ void MilesAudioManager::unselectProvider()
 // FUNCTION: BFME2 0x00053B63 size=62 name=?createListener@MilesAudioManager@@QAEXXZ evidence=N:ledger tier=A
 void MilesAudioManager::createListener()
 {
-	if (isOn(AudioAffect_Sound3D) && isProviderSelected())
+	if (isOn(4) && isProviderSelected())
 	{
 		m_listener = AIL_open_3D_listener(m_provider3D[m_selectedProvider].id);
 		m_listenerPositionInvalid = true;
