@@ -50,6 +50,7 @@ private:
 	bool Already_Loaded_DIG(void) { return LoadedDIG; }
 	void Notify_Loaded_DIG_Chunk(bool onoff) { LoadedDIG = onoff; }
 
+	int Add_Texture(TextureClass *tex);
 	int Add_Shader(ShaderClass shader);
 	int Add_Vertex_Material(VertexMaterialClass *vmat);
 	void Add_Legacy_Material(ShaderClass shader, VertexMaterialClass *vmat, const TextureAsset &tex);
