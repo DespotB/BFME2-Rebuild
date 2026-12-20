@@ -2,10 +2,22 @@
 #include "Common/SubsystemLegend.h"
 #include "Common/GameMemory.h"
 
-// Retail releases the list head node through the game's own deallocator, so the
-// list base destructor frees it with freeBlock after clearing the entries.
+// Retail releases every list node through the game's own deallocator, so the
+// list base frees the entries and the head node with freeBlock.
 namespace _STL
 {
+template <> void _List_base<IniLoadFileList, allocator<IniLoadFileList> >::clear()
+{
+	_List_node<IniLoadFileList> *__cur = (_List_node<IniLoadFileList> *)_M_node._M_data->_M_next;
+	while (__cur != _M_node._M_data) {
+		_List_node<IniLoadFileList> *__tmp = __cur;
+		__cur = (_List_node<IniLoadFileList> *)__cur->_M_next;
+		_Destroy(&__tmp->_M_data);
+		freeBlock(__tmp);
+	}
+	_M_node._M_data->_M_next = _M_node._M_data;
+	_M_node._M_data->_M_prev = _M_node._M_data;
+}
 template <> _List_base<IniLoadFileList, allocator<IniLoadFileList> >::~_List_base()
 {
 	clear();
