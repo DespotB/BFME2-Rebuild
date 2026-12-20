@@ -297,6 +297,11 @@ Bool WorkerAIUpdate::getUnknownFlag() const
 	return m_unk0x4BD;
 }
 
+Int WorkerAIUpdate::getNumberBoxes() const
+{
+	return m_carriedSupplyBoxes;
+}
+
 // FUNCTION: BFME2 0x004A9B85 size=10 name=?get@Rva004A9B85PtrChaseField@@QBEHXZ evidence=?:placeholder tier=A
 Int WorkerAIUpdate::getMaxBoxes() const
 {
