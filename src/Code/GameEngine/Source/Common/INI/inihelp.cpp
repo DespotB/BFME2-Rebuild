@@ -11,6 +11,7 @@ extern "C" __declspec(dllimport) int __cdecl _strcmpi(const char *, const char *
 extern "C" __declspec(dllimport) double __cdecl ceil(double);
 }
 #include "Common/INI.h"
+#include "Common/GameMemory.h"
 #include "Common/Science.h"
 #include "GameLogic/Damage.h"
 #include "Common/INIException.h"
@@ -20,6 +21,16 @@ extern "C" __declspec(dllimport) double __cdecl ceil(double);
 #include "Common/SpecialPowerTemplate.h"
 
 extern SpecialPowerStore *TheSpecialPowerStore;
+
+// Retail releases the science list buffers through the game's own free, a direct call.
+namespace _STL
+{
+template <> _Vector_base<ScienceType, allocator<ScienceType> >::~_Vector_base()
+{
+	if (_M_start)
+		freeBlock(_M_start);
+}
+}
 
 #include "Common/Errors.h"
 extern FXListStore *TheFXListStore;
