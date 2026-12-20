@@ -80,6 +80,9 @@ public:
 
 	// SupplyTruckAIInterface (+0x3E8; bodies take the interface as this)
 	virtual Int getNumberBoxes() const;										// SupplyTruckAIInterface slot 0
+	virtual Bool isAvailableForSupplying() const;
+	virtual ObjectID getPreferredDockID() const;
+	virtual Int unknownQuery18();
 	virtual Int getMaxBoxes() const;										// SupplyTruckAIInterface slot 1
 	virtual Bool loseOneBox();
 	virtual Bool gainOneBox(Int remainingStock);								// SupplyTruckAIInterface slot 3

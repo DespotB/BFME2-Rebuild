@@ -297,6 +297,21 @@ Bool WorkerAIUpdate::getUnknownFlag() const
 	return m_unk0x4BD;
 }
 
+Bool WorkerAIUpdate::isAvailableForSupplying() const
+{
+	return true;
+}
+
+ObjectID WorkerAIUpdate::getPreferredDockID() const
+{
+	return m_unk0x4A4;
+}
+
+Int WorkerAIUpdate::unknownQuery18()
+{
+	return m_unk0x4B8;
+}
+
 Int WorkerAIUpdate::getNumberBoxes() const
 {
 	return m_carriedSupplyBoxes;
