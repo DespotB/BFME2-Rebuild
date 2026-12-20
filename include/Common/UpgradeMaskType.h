@@ -32,15 +32,8 @@ struct UpgradeMaskType
 	Bool rva00406F9C(const UpgradeMaskType *other) const;
 	// 0x002AA292 (map ?rva002AA292@Rva002AA292@@QBE_NPBH@Z, evidence=?:placeholder): true when every bit set in `other` is also set in this mask; UpgradeMux::wouldUpgrade 0x004CE2B0 calls it on the key mask for the "requires all" case
 	Bool hasAllBitsOf(const UpgradeMaskType *other) const;
-	Bool any() const
-	{
-		for (UnsignedInt i = 0; i < 0x20; ++i)
-		{
-			if (m_bits[i] != 0)
-				return true;
-		}
-		return false;
-	}
+	// 0x000454A6 (map STLport's _Base_bitset<1024>::_M_is_any): true when any word of the mask is non-zero
+	Bool any() const;
 	// 0x004CE3B9 (map: ?rva004CE3B9@Rva004CE3B9@@QAEABVAsciiString@@XZ): the name of the lowest upgrade in the mask (found through TheUpgradeCenter->findUpgradeByMaskIndex), the empty string when none is set; UnpauseSpecialPowerUpgrade 0x004B555F tail-jumps to it with its TriggeredBy mask
 	const AsciiString &getFirstUpgradeName() const;
 	// 0x004B3FDC (map: ?notContains@Rva00406F9C@@QAEHPBX@Z): the negation of rva00406F9C on the same mask (ObjectCreationUpgrade.cpp's rows)
