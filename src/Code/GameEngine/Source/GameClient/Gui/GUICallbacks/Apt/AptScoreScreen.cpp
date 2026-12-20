@@ -217,7 +217,7 @@ void _bfme_closeAptScreen(const AsciiString &name);
 
 AptScoreScreen::~AptScoreScreen()
 {
-	_bfme_closeAptScreen(AsciiString("AptScoreScreen::~AptScoreScreen"));
+	_bfme_closeAptScreen(AsciiString("AptScoreScreen::InitGadgets"));
 	if (m_mode == 0 && TheShell != 0)
 		TheShell->rva0035BF4C(false);
 	g_00E04914 = 0;
