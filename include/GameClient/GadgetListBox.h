@@ -141,13 +141,11 @@ WindowMsgHandledType GadgetListBoxSystem(GameWindow *, unsigned int, unsigned in
 int GadgetListBoxAddEntryText(GameWindow *, UnicodeString, int, int, int, bool);	// 0x00326BEC
 void GadgetListBoxSetListLength(GameWindow *, int);	// 0x00326E21
 // The record the get-text message (0x401A) fills in by address: the cell's string and its color.
-struct TextAndColor
+typedef struct _TextAndColor
 {
 	UnicodeString string;	// +0x0
 	int color;				// +0x4
-
-	~TextAndColor() {}
-};
+} TextAndColor;
 
 UnicodeString GadgetListBoxGetTextAndColor(GameWindow *, int *, int, int);	// 0x00326FBC
 UnicodeString GadgetListBoxGetText(GameWindow *, int, int);	// 0x00327074
