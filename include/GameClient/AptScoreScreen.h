@@ -55,7 +55,7 @@ public:
 	void InitGadgets(const char *name, void *argument, GameWindow *window);
 	void heroVetUpgrade(int index, char *result, bool skip);	// Apt query "heroVetUpgrade%d"
 	virtual WindowMsgHandledType input(unsigned int, unsigned int, unsigned int) { return MSG_IGNORED; }	// primary slot 1: the screen takes no input of its own
-	virtual int aptSlot11() { return 0; }		// primary slot 11: the screen's default answer
+	virtual int aptSlot11();							// primary slot 11: retail shares a return-zero body here
 	virtual void rva0051BF2D();						// primary slot 12: finishes the screen once the +0x284 flag was already set
 	virtual void aptSlot13() {}						// primary slot 13: nothing to do
 	virtual int invokeCallback();						// Runs the pending step (transition reset, close, or campaign review) and clears it
