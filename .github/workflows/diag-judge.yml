@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - diag-judge
+      - 'diag/**'
 
 permissions: {}
 
