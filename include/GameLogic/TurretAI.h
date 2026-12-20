@@ -108,8 +108,8 @@ private:
 };
 
 
-// The turret states (Zero Hour's TurretAI.h). Every concrete state's xfer is the shared version-only body 0x00544AB3 except
-// IdleScan's. State name hashes are the constructors' pushes (0x004D7B98 and its neighbours).
+// The turret states (Zero Hour's TurretAI.h). Idle and Hold xfer the version and their +0x20 word (the shared body 0x00544AB3), Aim and Recenter xfer the version only,
+// IdleScan xfers its angle. State name hashes are the constructors' pushes (0x004D7B98 and its neighbours).
 class TurretState : public State
 {
 protected:
@@ -125,7 +125,7 @@ public:
 	virtual StateReturnType update();						// 0x004D88F6
 	virtual const char *GetSnapshotName() const;			// 0x004D7BB9
 protected:
-	virtual void xfer(Xfer *xfer) { xfer->Version1(); }		// the shared 0x00544AB3
+	virtual void xfer(Xfer *xfer) { xfer->Version1(); *xfer == m_nextIdleScan; }		// the shared 0x00544AB3
 private:
 	void resetIdleScan();									// 0x004D839A
 	UnsignedInt m_nextIdleScan;								// +0x20
@@ -177,7 +177,7 @@ public:
 	virtual StateReturnType update();						// 0x004D8935
 	virtual const char *GetSnapshotName() const;			// 0x004D7C51
 protected:
-	virtual void xfer(Xfer *xfer) { xfer->Version1(); }
+	virtual void xfer(Xfer *xfer) { xfer->Version1(); *xfer == m_timestamp; }	// the shared 0x00544AB3
 private:
 	UnsignedInt m_timestamp;								// +0x20
 };
