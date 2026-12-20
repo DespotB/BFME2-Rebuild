@@ -11,7 +11,7 @@
 #include "GameClient/InGameHelpBox.h"
 #include "GameClient/InGameSimpleHelp.h"
 
-void Rva005277D9Fire(AptPlayer *player, int level, const char *target, const char *method, bool *arg);
+void Rva005277D9Fire(AptPlayer *player, int level, const char *target, const char *method, const bool *arg);
 
 // FUNCTION: BFME2 0x005E0CC7 size=36 name=?rva005E0CC7@Rva005E0CC7@@QAEXXZ evidence=?:placeholder tier=B hypothesis:K
 
