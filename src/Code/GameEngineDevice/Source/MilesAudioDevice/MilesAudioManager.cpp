@@ -23,6 +23,10 @@
 #include "GameLogic/GameLogic.h"
 #include "GameLogic/Object.h"
 extern "C" __declspec(dllimport) long __stdcall InterlockedDecrement(volatile long *);
+extern "C" __declspec(dllimport) unsigned long __stdcall AIL_open_3D_listener(unsigned long);
+extern "C" __declspec(dllimport) void __stdcall AIL_close_3D_listener(unsigned long);
+extern "C" __declspec(dllimport) void __stdcall AIL_close_3D_provider(unsigned long);
+extern "C" __declspec(dllimport) int __stdcall AIL_set_3D_speaker_type(unsigned long, int);
 extern Real MSEC_PER_CLIENTFRAME_REAL;
 
 // The reverb room types by name, indexed by their type value.
@@ -974,6 +978,19 @@ void MilesAudioManager::getScreenToTerrainPositions(ScreenToTerrainSet *position
 // FUNCTION: BFME2 0x0005333F size=19 name=?rva0005333F@Rva0005333FHolder@@QAEXXZ evidence=?:placeholder tier=A
 
 // FUNCTION: BFME2 0x00053352 size=121 name=?unselectProvider@MilesAudioManager@@AAEXXZ evidence=N:ledger tier=A
+void MilesAudioManager::unselectProvider()
+{
+	if (!isProviderSelected())
+		return;
+	if (TheVideoPlayer)
+		TheVideoPlayer->notifyVideoPlayerOfNewProvider(false);
+	if (m_headphonesForced)
+		AIL_set_3D_speaker_type(m_provider3D[m_selectedProvider].id, m_selectedSpeakerType);
+	AIL_close_3D_listener(m_listener);
+	m_listener = 0;
+	AIL_close_3D_provider(m_provider3D[m_selectedProvider].id);
+	m_selectedProvider = PROVIDER_ERROR;
+}
 
 // FUNCTION: BFME2 0x000533CB size=125 name=?rva000533CB@MilesAudioManager@@UAEXXZ evidence=?:placeholder tier=A
 
@@ -996,6 +1013,14 @@ void MilesAudioManager::getScreenToTerrainPositions(ScreenToTerrainSet *position
 // FUNCTION: BFME2 0x00053AFA size=105 name=?rva00053AFA@MilesAudioManager@@QAEXPAX@Z evidence=?:placeholder tier=A
 
 // FUNCTION: BFME2 0x00053B63 size=62 name=?createListener@MilesAudioManager@@QAEXXZ evidence=N:ledger tier=A
+void MilesAudioManager::createListener()
+{
+	if (isOn(AudioAffect_Sound3D) && isProviderSelected())
+	{
+		m_listener = AIL_open_3D_listener(m_provider3D[m_selectedProvider].id);
+		m_listenerPositionInvalid = true;
+	}
+}
 
 // FUNCTION: BFME2 0x00053BA1 size=320 name=?shouldPlayLocally@MilesAudioManager@@QAE_NPBVAudioEventRTS@@@Z evidence=N:ledger tier=A
 

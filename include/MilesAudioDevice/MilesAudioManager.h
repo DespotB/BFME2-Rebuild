@@ -108,6 +108,7 @@ public:
 	int getAvailable2DSamples() const;
 	int getAvailable3DSamples() const;
 	bool isProviderSelected() const;
+	void createListener();
 	unsigned int getSelectedProvider() const;
 	AudioHandle nextHandle();
 	void advanceMusicTrack(int previous);
@@ -184,11 +185,18 @@ private:
 	unsigned int m_providerCount; // 0x9CC
 	unsigned int m_selectedProvider; // 0x9D0
 	Mutex m_mutex;
-	char m_postMutexPad[0xb3c - 0x9dc];
+	char m_postMutexPad[0x9e0 - 0x9dc];
+	unsigned long m_listener; // 0x9E0
+	char m_postListenerPad[0xb3c - 0x9e4];
 	int m_activeMusicSystem[3];
 	char m_lateFields2[0xbe4 - 0xb48];
 	int m_reverbRoomType;
-	char m_trailingFields[0xc08 - 0xbe8];
+	char m_preSpeakerTypePad[0xbf0 - 0xbe8];
+	unsigned int m_selectedSpeakerType; // 0xBF0
+	char m_trailingFields[0xc08 - 0xbf4];
+
+private:
+	void unselectProvider();
 
 protected:
 	virtual void loadPostProcess();
