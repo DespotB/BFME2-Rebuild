@@ -127,7 +127,7 @@ public:
 	virtual void Set_Freeze_Random(int onoff);							// slot 39: 0x001B1660
 	virtual void Set_Disable_Sorting(int onoff);						// slot 40: 0x001B1680
 	virtual void Set_End_Caps(int onoff);								// slot 41: 0x001B16A0
-	virtual void Set_Subdivision_Levels(int lvl);						// slot 42: 0x001B16C0
+	virtual void set(int lvl);									// slot 42
 	virtual void Set_Noise_Amplitude(float k);							// slot 43: 0x001B16D0
 	virtual void Set_Merge_Abort_Factor(float k);						// slot 44: 0x001B16F0
 	virtual void Set_Texture_Tile_Factor(float k);						// slot 45: 0x001B1710

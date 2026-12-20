@@ -1283,7 +1283,7 @@ void ParticleEmitterDefClass::Set_End_Caps(int onoff)
 }
 
 // FUNCTION: BFME2 0x001B16C0 size=13 name=?set@Rva001B16C0DwordSlot@@QAEXH@Z evidence=?:placeholder tier=B hypothesis:cohesion
-void ParticleEmitterDefClass::Set_Subdivision_Levels(int lvl)
+void ParticleEmitterDefClass::set(int lvl)
 {
 	m_LineProperties.SubdivisionLevel = lvl;
 }
