@@ -28,7 +28,6 @@ struct FieldParse;
 
 struct FontDesc
 {
-	~FontDesc() {}
 	FontDesc();									// 0x00376900
 	FontDesc &operator=(const FontDesc &other);	// 0x002216DD
 
