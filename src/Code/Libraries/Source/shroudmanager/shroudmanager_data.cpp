@@ -272,6 +272,18 @@ void ShroudManagerImpl::RevealMapForPlayer(Int playerIndex)
 }
 
 // FUNCTION: BFME2 0x0073B410 size=74 name=?RevealMapForPlayerPermanently@ShroudManagerImpl@@QAEXH@Z evidence=N:ledger tier=B hypothesis:K
+void ShroudManagerImpl::RevealMapForPlayerPermanently(Int playerIndex)
+{
+	if (playerIndex < 0 || playerIndex >= MAX_PLAYER_COUNT)
+		return;
+
+	ShroudManagerCell *cell = m_cells;
+	ShroudManagerCell *end = cell + m_cellsHigh * m_cellsWide;
+	for (; cell != end; ++cell)
+	{
+		cell->AddLooker(this, playerIndex);
+	}
+}
 
 // FUNCTION: BFME2 0x0073B460 size=10 name=?setEnabled_Rva0073B460@ShroudManagerImpl@@QAEX_N@Z evidence=?:placeholder tier=B hypothesis:K
 void ShroudManagerImpl::setEnabled(Bool enabled)
