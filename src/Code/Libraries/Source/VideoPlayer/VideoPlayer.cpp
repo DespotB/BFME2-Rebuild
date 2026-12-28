@@ -154,6 +154,26 @@ void VideoPlayer::removeVideo(Video *videoToRemove)
 }
 
 // FUNCTION: BFME2 0x00689FD0 size=270 name=?addVideo@VideoPlayer@@UAEXPAUVideo@@@Z evidence=N:ledger
+void VideoPlayer::addVideo(Video *videoToAdd)
+{
+	for (std::vector<Video>::iterator it = s_videosAvailableForPlay.begin(); it != s_videosAvailableForPlay.end(); ++it)
+	{
+		if (compareInternalNames(it->m_internalName, videoToAdd->m_internalName) == 0)
+		{
+			it->m_filename.set(videoToAdd->m_filename);
+			it->m_internalName.set(videoToAdd->m_internalName);
+			it->m_commentForWB.set(videoToAdd->m_commentForWB);
+			it->m_hasSubtitles = videoToAdd->m_hasSubtitles;
+			it->m_volume = videoToAdd->m_volume;
+			it->m_isDefault = videoToAdd->m_isDefault;
+			it->m_subtitleManager = videoToAdd->m_subtitleManager;
+			return;
+		}
+	}
+
+	// That internal name is new, so add an entry at the back.
+	s_videosAvailableForPlay.push_back(*videoToAdd);
+}
 
 
 
