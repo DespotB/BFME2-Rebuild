@@ -13,11 +13,13 @@
 #include "GameClient/MouseThreadClass.h"
 #include "GameClient/W3DDisplay.h"
 #include "GameClient/W3DScene.h"
+#include "GameClient/InGameUI.h"
 #include "GameNetwork/GameSpy/BuddyThread.h"
 #include "WW3D2/RenderObjClass.h"
 #include "WW3D2/HLodClass.h"
 #include "WW3D2/hanim.h"
 #include "WW3D2/CameraClass.h"
+#include <math.h>
 #include "WW3D2/dxwrapper.h"
 
 // Zero Hour's inline setter; this unit expands it in place while another unit holds the out-of-line copy.
@@ -170,6 +172,33 @@ void W3DMouse::init()
 }
 
 // FUNCTION: BFME2 0x0009910E size=245 name=?setCursorDirection@W3DMouse@@AAEXW4MouseCursor@Mouse@@@Z evidence=N:ledger tier=B hypothesis:cohesion
+void W3DMouse::setCursorDirection(MouseCursor cursor)
+{
+	Coord2D offset;
+	// Directional cursors need a different image for each scroll direction.
+	if (m_cursorInfo[cursor].numDirections > 1 && TheInGameUI && TheInGameUI->isScrolling())
+	{
+		offset = TheInGameUI->getScrollAmount();
+		if (offset.x || offset.y)
+		{
+			const double twoPi = 6.28318530717958647692;
+			offset.normalize();
+			Real theta = atan2(offset.y, offset.x);
+			theta = fmod(theta + twoPi, twoPi);
+			Int numDirections = m_cursorInfo[m_currentCursor].numDirections;
+			// Frame 0 points right and the frames continue clockwise.
+			m_directionFrame = (Int)(theta / (twoPi / (Real)numDirections) + 0.5f);
+			if (m_directionFrame >= numDirections)
+				m_directionFrame = 0;
+		}
+		else
+		{
+			m_directionFrame = 0;
+		}
+	}
+	else
+		m_directionFrame = 0;
+}
 
 // FUNCTION: BFME2 0x0009921F size=145 name=?initPolygonAssets@W3DMouse@@AAEXXZ evidence=N:ledger tier=B hypothesis:cohesion
 void W3DMouse::initPolygonAssets()
