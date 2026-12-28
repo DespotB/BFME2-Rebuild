@@ -893,7 +893,8 @@ void GarrisonContain::recalcApparentControllingPlayer()
 // FUNCTION: BFME2 0x00479643 size=217 name=?update@GarrisonContain@@UAE?AW4UpdateSleepTime@@XZ evidence=N:ledger tier=B hypothesis:K
 UpdateSleepTime GarrisonContain::update()
 {
-	const GarrisonContainModuleData *modData = static_cast<const GarrisonContainModuleData *>(getModuleData());
+	const ModuleData *moduleData = getModuleData();
+	const GarrisonContainModuleData *modData = static_cast<const GarrisonContainModuleData *>(moduleData);
 
 	OpenContain::update();
 
