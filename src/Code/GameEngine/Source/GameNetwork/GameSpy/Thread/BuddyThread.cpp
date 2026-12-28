@@ -10,7 +10,9 @@
 // Edges: left=unknown-rows right=unknown-rows; proof_first=false
 // Hypothesis rules: hypothesis:K, hypothesis:cohesion
 #include "GameNetwork/GameSpy/BuddyThread.h"
+#include "GameNetwork/GameSpy/PeerThread.h"
 #include <mbstring.h>
+#include <string.h>
 
 static inline void copyBuddyText(char *destination, const char *source)
 {
@@ -20,6 +22,8 @@ static inline void copyBuddyText(char *destination, const char *source)
 }
 // .bss 0x00A05FBC, after PingThread.cpp's ThePinger (Zero Hour's BuddyThread.cpp global).
 GameSpyBuddyMessageQueueInterface *TheGameSpyBuddyMessageQueue = 0;
+// Zero Hour's PeerRequest order puts the logout request second; PeerThread.h does not list it yet.
+enum { PEERREQUEST_LOGOUT = 1 };
 // Set by the account listener while the buddy thread waits for its EA Online login.
 static Bool s_accountLoginReady = false;
 static Bool s_accountLoginFailed = false;
@@ -216,6 +220,102 @@ Bool GameSpyBuddyMessageQueue::getResponse(BuddyResponse &resp)
 // FUNCTION: BFME2 0x005511E5 size=160 name=?requestCallback@BuddyThreadClass@@QAEXPAVGPConnection@@PAUGPRecvBuddyRequestArg@@@Z evidence=N:ledger tier=A
 
 // FUNCTION: BFME2 0x005513E9 size=1093 name=?errorCallback@BuddyThreadClass@@QAEXPAVGPConnection@@PAUGPErrorArg@@@Z evidence=N:ledger tier=A
+void BuddyThreadClass::errorCallback(GPConnection *, GPErrorArg *arg)
+{
+	m_lastErrorCode = arg->errorCode;
+
+	char errorCodeString[256];
+	char resultString[256];
+
+#define RESULT(x) case x: strcpy(resultString, #x); break;
+	switch (arg->result)
+	{
+		RESULT(GP_NO_ERROR)
+		RESULT(GP_MEMORY_ERROR)
+		RESULT(GP_PARAMETER_ERROR)
+		RESULT(GP_NETWORK_ERROR)
+		RESULT(GP_SERVER_ERROR)
+	default:
+		strcpy(resultString, "Unknown result!");
+	}
+#undef RESULT
+
+#define ERRORCODE(x) case x: strcpy(errorCodeString, #x); break;
+	switch (arg->errorCode)
+	{
+		ERRORCODE(GP_GENERAL)
+		ERRORCODE(GP_PARSE)
+		ERRORCODE(GP_NOT_LOGGED_IN)
+		ERRORCODE(GP_BAD_SESSKEY)
+		ERRORCODE(GP_DATABASE)
+		ERRORCODE(GP_NETWORK)
+		ERRORCODE(GP_FORCED_DISCONNECT)
+		ERRORCODE(GP_CONNECTION_CLOSED)
+		ERRORCODE(GP_LOGIN)
+		ERRORCODE(GP_LOGIN_TIMEOUT)
+		ERRORCODE(GP_LOGIN_BAD_NICK)
+		ERRORCODE(GP_LOGIN_BAD_EMAIL)
+		ERRORCODE(GP_LOGIN_BAD_PASSWORD)
+		ERRORCODE(GP_LOGIN_BAD_PROFILE)
+		ERRORCODE(GP_LOGIN_PROFILE_DELETED)
+		ERRORCODE(GP_LOGIN_CONNECTION_FAILED)
+		ERRORCODE(GP_LOGIN_SERVER_AUTH_FAILED)
+		ERRORCODE(GP_NEWUSER)
+		ERRORCODE(GP_NEWUSER_BAD_NICK)
+		ERRORCODE(GP_NEWUSER_BAD_PASSWORD)
+		ERRORCODE(GP_NEWUSER_UNIQUENICK_INUSE)
+		ERRORCODE(GP_UPDATEUI)
+		ERRORCODE(GP_UPDATEUI_BAD_EMAIL)
+		ERRORCODE(GP_NEWPROFILE)
+		ERRORCODE(GP_NEWPROFILE_BAD_NICK)
+		ERRORCODE(GP_NEWPROFILE_BAD_OLD_NICK)
+		ERRORCODE(GP_UPDATEPRO)
+		ERRORCODE(GP_UPDATEPRO_BAD_NICK)
+		ERRORCODE(GP_ADDBUDDY)
+		ERRORCODE(GP_ADDBUDDY_BAD_FROM)
+		ERRORCODE(GP_ADDBUDDY_BAD_NEW)
+		ERRORCODE(GP_ADDBUDDY_ALREADY_BUDDY)
+		ERRORCODE(GP_AUTHADD)
+		ERRORCODE(GP_AUTHADD_BAD_FROM)
+		ERRORCODE(GP_AUTHADD_BAD_SIG)
+		ERRORCODE(GP_STATUS)
+		ERRORCODE(GP_BM)
+		ERRORCODE(GP_BM_NOT_BUDDY)
+		ERRORCODE(GP_GETPROFILE)
+		ERRORCODE(GP_GETPROFILE_BAD_PROFILE)
+		ERRORCODE(GP_DELBUDDY)
+		ERRORCODE(GP_DELBUDDY_NOT_BUDDY)
+		ERRORCODE(GP_DELPROFILE)
+		ERRORCODE(GP_DELPROFILE_LAST_PROFILE)
+		ERRORCODE(GP_SEARCH)
+		ERRORCODE(GP_SEARCH_CONNECTION_FAILED)
+	default:
+		strcpy(errorCodeString, "Unknown error code!");
+	}
+#undef ERRORCODE
+
+	if (arg->fatal == GP_FATAL && arg->errorCode != GP_LOGIN_BAD_NICK && arg->errorCode != GP_LOGIN_BAD_EMAIL)
+	{
+		BuddyResponse errorResponse;
+		errorResponse.buddyResponseType = arg->errorCode == GP_FORCED_DISCONNECT ?
+			BuddyResponse::BUDDYRESPONSE_ACCOUNT_DISCONNECT : BuddyResponse::BUDDYRESPONSE_DISCONNECT;
+		errorResponse.result = arg->result;
+		errorResponse.arg.error.errorCode = arg->errorCode;
+		errorResponse.arg.error.fatal = arg->fatal;
+		strncpy(errorResponse.arg.error.errorString, arg->errorString, MAX_BUDDY_CHAT_LEN);
+		errorResponse.arg.error.errorString[MAX_BUDDY_CHAT_LEN - 1] = 0;
+		strncpy(errorResponse.arg.error.errorString, errorCodeString, MAX_BUDDY_CHAT_LEN - 1);
+		m_isConnecting = m_isConnected = false;
+		TheGameSpyBuddyMessageQueue->addResponse(errorResponse);
+		if (m_isDeleting)
+		{
+			PeerRequest req;
+			req.peerRequestType = PEERREQUEST_LOGOUT;
+			TheGameSpyPeerMessageQueue->addRequest(req);
+			m_isDeleting = false;
+		}
+	}
+}
 
 // FUNCTION: BFME2 0x00551988 size=126 name=??1GameSpyBuddyMessageQueue@@UAE@XZ evidence=N:ledger tier=A
 GameSpyBuddyMessageQueue::~GameSpyBuddyMessageQueue()
