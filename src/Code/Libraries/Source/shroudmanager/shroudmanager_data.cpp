@@ -257,6 +257,19 @@ void PartitionDirtyListOwner::prependDirtyModule(PartitionData *node)
 // FUNCTION: BFME2 0x0073B350 size=87 name=?bfmeReleaseABI@@YGXPAX@Z evidence=N:ledger tier=B hypothesis:K
 
 // FUNCTION: BFME2 0x0073B3B0 size=83 name=?RevealMapForPlayer@ShroudManagerImpl@@QAEXH@Z evidence=N:ledger tier=B hypothesis:K
+void ShroudManagerImpl::RevealMapForPlayer(Int playerIndex)
+{
+	if (playerIndex < 0 || playerIndex >= MAX_PLAYER_COUNT)
+		return;
+
+	ShroudManagerCell *cell = m_cells;
+	ShroudManagerCell *end = cell + m_cellsHigh * m_cellsWide;
+	for (; cell != end; ++cell)
+	{
+		cell->AddLooker(this, playerIndex);
+		cell->updatePlayerCells008FC3B0(this, playerIndex);
+	}
+}
 
 // FUNCTION: BFME2 0x0073B410 size=74 name=?RevealMapForPlayerPermanently@ShroudManagerImpl@@QAEXH@Z evidence=N:ledger tier=B hypothesis:K
 
