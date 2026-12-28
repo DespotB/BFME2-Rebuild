@@ -12,6 +12,7 @@
 #include "GameClient/MouseThreadClass.h"
 #include "GameClient/W3DDisplay.h"
 #include "GameClient/W3DScene.h"
+#include "GameNetwork/GameSpy/BuddyThread.h"
 #include "WW3D2/RenderObjClass.h"
 #include "WW3D2/HLodClass.h"
 #include "WW3D2/hanim.h"
@@ -190,6 +191,15 @@ void W3DMouse::initPolygonAssets()
 // FUNCTION: BFME2 0x000998EA size=35 name=?set@Rva0009990D@@QAEXPAX@Z evidence=?:placeholder tier=B hypothesis:cohesion
 
 // FUNCTION: BFME2 0x0009990D size=26 name=?clear@Rva0009990D@@QAEXXZ evidence=?:placeholder tier=B hypothesis:cohesion
+// The mouse thread's lock holder: the pointer is cleared before the lock is destroyed.
+template <class T>
+inline void OwnedLockPtr<T>::clear()
+{
+	T *lock = m_lock;
+	m_lock = 0;
+	delete lock;
+}
+static OwnedLockPtr<MutexClass::LockClass> threadLock;
 
 // FUNCTION: BFME2 0x00099927 size=139 name=??1W3DMouse@@UAE@XZ evidence=N:ledger tier=B hypothesis:cohesion
 
