@@ -5,6 +5,7 @@ on:
     branches:
       - diag-judge
       - 'diag/**'
+  workflow_dispatch:
 
 permissions: {}
 
