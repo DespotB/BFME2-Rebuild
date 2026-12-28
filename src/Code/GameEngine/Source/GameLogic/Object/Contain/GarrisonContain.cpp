@@ -891,6 +891,35 @@ void GarrisonContain::recalcApparentControllingPlayer()
 }
 
 // FUNCTION: BFME2 0x00479643 size=217 name=?update@GarrisonContain@@UAE?AW4UpdateSleepTime@@XZ evidence=N:ledger tier=B hypothesis:K
+UpdateSleepTime GarrisonContain::update()
+{
+	const GarrisonContainModuleData *modData = (const GarrisonContainModuleData *)getModuleData();
+
+	OpenContain::update();
+
+	const ContainedItemsList &containList = getContainList().toList();
+	for (ContainedItemsList::const_iterator it = containList.begin(); it != containList.end(); )
+	{
+		Object *contained = *it;
+		++it;
+
+		if (contained->isEffectivelyDead())
+		{
+			removeFromContain(contained, false);
+			contained->m_occlusionDelayFrame = TheGameLogic->getFrame() + BfmeLogicFramesPerSecond * 1000;
+		}
+	}
+
+	removeInvalidObjectsFromGarrisonPoints();
+	addValidObjectsToGarrisonPoints();
+	trackTargets();
+	healObjects();
+
+	if (modData->m_mobileGarrison && getObject()->isMobile() == TRUE)
+		moveObjectsWithMe();
+
+	return UPDATE_SLEEP_NONE;
+}
 
 // FUNCTION: BFME2 0x0047971C size=115 name=?rva0047971C@AICommandInterface@@QAEXABVRva0035149F@@PAVObject@@W4CommandSourceType@@@Z evidence=?:placeholder tier=B hypothesis:Z
 
