@@ -311,6 +311,7 @@ public:
 	Bool didEnter(PolygonTrigger *trigger);		// 0x0028D718
 	Bool didExit(PolygonTrigger *trigger);		// 0x0028D757
 	Real rva002972B1(Real range);			// 0x002972B1 the threat a unit poses within range
+	void rva00295844(Real range);
 	void AddCreateAHeroSpecialPowerUpgrade(UnpauseSpecialPowerUpgrade *upgrade);	// records the upgrade module's tag once
 	// 0x0006F039 (COMDAT in W3DScene.cpp, 17 link referrers): the masked one-bit test of the model
 	// conditions (`and eax,[esi+edx*4+0x10C]; neg; sbb`). Out of line in retail; the map's name

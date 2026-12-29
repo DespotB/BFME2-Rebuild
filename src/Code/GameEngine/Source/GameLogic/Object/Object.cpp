@@ -3960,6 +3960,12 @@ void Object::doCommandButtonAtPosition(const CommandButton *commandButton, const
 // FUNCTION: BFME2 0x0029725B size=86 name=?bfmeApplyABG@BfmeK1094@@QAEXPAX0@Z evidence=N:ledger tier=A
 
 // FUNCTION: BFME2 0x002972B1 size=45 name=?rva002972B1@Object@@QAEMM@Z evidence=?:placeholder tier=A
+Real Object::rva002972B1(Real range)
+{
+	if (m_nearbyThreatCacheUntilFrame < TheGameLogic->getFrame())
+		rva00295844(range);
+	return m_cachedNearbyThreat;
+}
 
 // FUNCTION: BFME2 0x002972DE size=130 name=?AddCreateAHeroSpecialPowerUpgrade@Object@@QAEXPAVRva004B555F@@@Z evidence=N:ledger tier=A
 
