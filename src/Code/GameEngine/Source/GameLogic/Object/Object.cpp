@@ -1528,6 +1528,17 @@ const char *ObjectWeaponStatusHelper::GetSnapshotName() const
 // FUNCTION: BFME2 0x0028CBFD size=127 name=?rva0028CBFD@Rva0028CBFD@@QAEXXZ evidence=?:placeholder tier=A
 
 // FUNCTION: BFME2 0x0028CC7C size=61 name=?rva0028CC7C@Object@@QAE_NH@Z evidence=?:placeholder tier=A
+Bool Object::rva0028CC7C(Int value)
+{
+	if (m_containedBy)
+	{
+		ContainModuleInterface *contain = m_containedBy->m_contain;
+		HordeContainInterface *horde = contain ? contain->getHordeContainInterface() : 0;
+		if (horde && !horde->canEngageInMelee(this, value))
+			return false;
+	}
+	return true;
+}
 
 // FUNCTION: BFME2 0x0028CCB9 size=253 name=?adjustVictim@Object@@QAEPAV1@PAV1@_NH@Z evidence=N:ledger tier=A
 // The horde that holds this object picks the unit that answers an attack by owner; the object itself when it is in no horde.
