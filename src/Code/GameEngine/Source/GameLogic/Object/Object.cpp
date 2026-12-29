@@ -655,6 +655,15 @@ Bool Object::rva0028B3A6() const
 }
 
 // FUNCTION: BFME2 0x0028B3D7 size=58 name=?rva0028B3D7@Object@@QBEXXZ evidence=?:placeholder tier=A
+void Object::rva0028B3D7() const
+{
+	for (BehaviorModule **b = m_behaviors; *b; ++b)
+	{
+		UpgradeModuleInterface *upgrade = (*b)->getUpgrade();
+		if (upgrade && upgrade->isSubObjectsUpgrade())
+			upgrade->forceRefreshUpgrade();
+	}
+}
 
 // FUNCTION: BFME2 0x0028B411 size=52 name=?isInside@Object@@QAE_NPAVPolygonTrigger@@@Z evidence=N:ledger tier=A
 Bool Object::isInside(PolygonTrigger *trigger)
