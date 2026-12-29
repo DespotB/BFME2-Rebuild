@@ -29,6 +29,7 @@ public:
 
 	void rva000CF2CF();
 	void rva000CF4AE(bool hidden);
+	void rva000CF4C2(bool hidden);
 
 protected:
 	virtual const char *GetSnapshotName() const;

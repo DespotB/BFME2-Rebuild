@@ -67,6 +67,13 @@ void W3DFloorDraw::rva000CF4AE(bool hidden)
 }
 
 // FUNCTION: BFME2 0x000CF4C2 size=20 name=?rva000CF4C2@W3DFloorDraw@@QAEX_N@Z evidence=?:placeholder
+void W3DFloorDraw::rva000CF4C2(bool hidden)
+{
+	if (hidden != m_hiddenByDrawState) {
+		m_hiddenByDrawState = hidden;
+		rva000CF2CF();
+	}
+}
 
 // FUNCTION: BFME2 0x000CF4D6 size=45 name=?Rva000CF4D6Construct@@YAXPAUTreeKey00242F5E@@ABU1@@Z evidence=?:placeholder tier=B hypothesis:mm1-held-object-same-path
 
