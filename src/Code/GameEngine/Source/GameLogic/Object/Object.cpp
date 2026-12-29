@@ -105,6 +105,8 @@ static inline Bool anyIntersectionWith(const DisabledMaskType &mask, const Disab
 	return that.test(&mask);
 }
 
+// The command option bit of TheCommandOptionNames entry ALLOW_ROCK_TARGET.
+enum { COMMAND_OPTION_ALLOW_ROCK_TARGET = 0x00200000 };
 // setDisabled 0x00291C9B disables until this frame.
 enum { FOREVER = 0x3FFFFFFF };
 // healCompletely 0x0028FF9E heals by this amount (float 0x00BFBC84).
@@ -3042,6 +3044,20 @@ void Object::rva0029130C(Int value)
 // FUNCTION: BFME2 0x002917E8 size=79 name=?rva002917E8@Rva002917E8@@QAE_NXZ evidence=?:placeholder tier=A
 
 // FUNCTION: BFME2 0x00291837 size=60 name=?rva00291837@Object@@QBE_NXZ evidence=?:placeholder tier=A
+Bool Object::rva00291837() const
+{
+	const CommandSet *commandSet = TheControlBar->findCommandSet(*rva00290E67());
+	if (commandSet)
+	{
+		for (Int i = 0; i < 32; i++)
+		{
+			const CommandButton *button = commandSet->getCommandButton(i);
+			if (button && (button->getOptions() & COMMAND_OPTION_ALLOW_ROCK_TARGET))
+				return true;
+		}
+	}
+	return false;
+}
 
 // FUNCTION: BFME2 0x00291873 size=163 name=?fireCurrentWeapon@Object@@QAEXPAV1@H@Z evidence=N:ledger tier=A
 void Object::fireCurrentWeapon(Object *target, Int victimID)
