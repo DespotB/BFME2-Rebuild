@@ -940,6 +940,21 @@ ObjectID Object::getLastDamageSourceID() const
 }
 
 // FUNCTION: BFME2 0x0028B875 size=49 name=?rva0028B875@Object@@QBEHXZ evidence=?:placeholder tier=A
+Int Object::rva0028B875() const
+{
+	BodyModuleInterface *body = m_body;
+	if (body)
+	{
+		const DamageInfo *damageInfo = body->getLastDamageInfo();
+		if (damageInfo && damageInfo->in.m_sourcePlayerMask)
+		{
+			Player *player = ThePlayerList->getPlayerFromMask(damageInfo->in.m_sourcePlayerMask);
+			if (player)
+				return player->getPlayerIndex();
+		}
+	}
+	return 0;
+}
 
 // FUNCTION: BFME2 0x0028B8A6 size=185 name=?rva0028B8A6@Object@@QAEX_N@Z evidence=?:placeholder tier=A
 
