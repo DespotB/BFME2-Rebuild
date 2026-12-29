@@ -179,6 +179,10 @@ Locomotor *Object::getCurrentLocomotor() const
 }
 
 // FUNCTION: BFME2 0x0028AC62 size=27 name=?rva0028AC62@Object@@QBE_NXZ evidence=?:placeholder tier=A
+Bool Object::rva0028AC62() const
+{
+	return getCurrentLocomotor() ? getCurrentLocomotor()->m_template->m_scalesWalls : false;
+}
 
 // FUNCTION: BFME2 0x0028AC7D size=35 name=?rva0028AC7D@Object@@QBEMXZ evidence=?:placeholder tier=A
 
