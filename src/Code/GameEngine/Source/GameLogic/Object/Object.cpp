@@ -3013,6 +3013,15 @@ AsciiString Object::ShroudGetName()
 // FUNCTION: BFME2 0x00290FC9 size=183 name=?bfmeAskBIC@BfmeSubBIC@@QAEHXZ evidence=N:ledger tier=A
 
 // FUNCTION: BFME2 0x00291080 size=55 name=?rva00291080@Object@@QAEX_N@Z evidence=?:placeholder tier=A
+void Object::rva00291080(Bool set)
+{
+	if (set)
+		setStatus(OBJECT_STATUS_CHANTING, true);
+	else
+		setStatus(OBJECT_STATUS_CHANTING, false);
+	if (m_containedBy && (m_containedBy->getTemplate()->m_kindof.m_bits[KINDOF_HORDE >> 5] & (1u << (KINDOF_HORDE & 31))))
+		m_containedBy->rva00291080(set);
+}
 
 // FUNCTION: BFME2 0x002910B7 size=225 name=?rva002910B7@Rva00291198Host@@QAEXPAURva00291198Dest@@@Z evidence=?:placeholder tier=A
 

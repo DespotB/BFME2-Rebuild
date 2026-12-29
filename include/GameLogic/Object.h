@@ -365,6 +365,7 @@ protected:
 	void setID(ObjectID id);					// 0x0028B532 (IAE): re-keys the GameLogic lookup table
 public:
 	void rva0028B95F();							// 0x0028B95F: sets +0x48C and stamps the frame at +0x490
+	void rva00291080(Bool set);
 	Bool rva0028CC7C(Int value);
 	Int rva0028C173() const;
 	Int rva0028B875() const;
