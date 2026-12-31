@@ -58,6 +58,9 @@
 
 extern KindOfMaskType KINDOFMASK_NONE;	// 0x00DFEFA4
 
+// Another unit supplies the append to the special object ids.
+extern template void _STL::list<int>::push_back(const int &);
+
 // 0x00A033D0 (.bss; map: g_00E033D0, read by 0x0044F881 and 0x004502CE): the frame count that times the capture release condition.
 extern Int g_00E033D0;
 
