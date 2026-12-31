@@ -268,6 +268,15 @@ void Rva0038454E::reset()
 }
 
 // FUNCTION: BFME2 0x00553FDD size=64 name=?reset@Rva003844D7@@UAEXXZ evidence=?:placeholder tier=B hypothesis:cohesion
+void Rva003844D7::reset()
+{
+	Rva00553E47StatsCore::reset();
+	m_intStats.clear();
+	m_shortStats[0].clear();
+	m_shortStats[1].clear();
+	m_floatStats[0].clear();
+	m_floatStats[1].clear();
+}
 
 // FUNCTION: BFME2 0x0055401D size=61 name=?bfmeErase@Gen_00654130@@QAEXPAX@Z evidence=N:ledger tier=B hypothesis:cohesion
 
