@@ -69,6 +69,9 @@ extern const StaticNameKey TheKey_playerFaction;
 #include "GameClient/CommandButton.h"
 #include "Common/ThingFactory.h"
 
+// Another unit supplies the assignment of a science list.
+extern template _STL::vector<ScienceType> &_STL::vector<ScienceType>::operator=(const _STL::vector<ScienceType> &);
+
 Int localApplyBattlePlanBonusesToObject(Object *obj, void *userData);	// 0x002AC7E6, below
 
 // The player's team prototypes (+0x32C).
