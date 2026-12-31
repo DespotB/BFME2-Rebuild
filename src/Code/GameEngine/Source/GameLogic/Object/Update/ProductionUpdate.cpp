@@ -40,6 +40,9 @@ static const UnsignedInt activelyConstructing = 73;
 
 extern KindOfMaskType KINDOFMASK_NONE;
 
+// Another unit supplies the append to the pending type names.
+extern template void _STL::vector<AsciiString>::push_back(const AsciiString &);
+
 // FUNCTION: BFME2 0x0049CB82 size=4 name=?get@Rva0049CB82LeaField@@QBEPAXXZ evidence=?:placeholder tier=B hypothesis:K
 
 // FUNCTION: BFME2 0x0049CB86 size=4 name=?get@Rva0049CB86LeaField@@QBEPAXXZ evidence=?:placeholder tier=B hypothesis:K
